@@ -1,12 +1,22 @@
-# Cloudflare Pages + Functions configuration for Michigan Vineyards.
-# Static HTML lives at the project root (no build step).
+# Local / Wrangler CLI config for Michigan Vineyards Pages Functions.
+#
+# Intentionally NO pages_build_output_dir here. Adding that key makes this file
+# the production source of truth for Cloudflare Pages Git deploys — including
+# D1 bindings — and a placeholder database_id would fail the preview build.
+# Keep dashboard build settings (no build command, output at project root) so
+# the live site and PR previews deploy even before D1 / secrets exist.
+#
+# After you create the real D1 database, bind it in the Cloudflare dashboard
+# as `DB` (Settings → Functions → D1 bindings). Optionally then add a real
+# [[d1_databases]] entry + pages_build_output_dir if you want wrangler.toml
+# to own production config.
+
 name = "michiganvineyards"
 compatibility_date = "2026-12-15"
-pages_build_output_dir = "."
 
-# D1 binding name must be `DB` (used in functions/api/submit.js and functions/admin.js).
-# After creating the database, replace database_id with the real UUID from:
-#   npx wrangler d1 create michiganvineyards-forms
+# Local D1 only (used by `wrangler pages dev` / `wrangler d1 … --local`).
+# The all-zero database_id is a local placeholder and must NOT be used for
+# production Pages config (see note above).
 [[d1_databases]]
 binding = "DB"
 database_name = "michiganvineyards-forms"
@@ -14,12 +24,14 @@ database_id = "00000000-0000-0000-0000-000000000000"
 preview_database_id = "local-michiganvineyards-forms"
 migrations_dir = "migrations"
 
-# Non-secret defaults (override in the Cloudflare dashboard if needed).
-# Secrets (set via dashboard or `wrangler pages secret put`):
+# Non-secret local defaults. Set the same names in the Pages dashboard for
+# production/preview. Do NOT set ALERT_FROM here — it must be an address on a
+# verified Resend domain (configure in the dashboard only).
+#
+# Secrets (dashboard or `wrangler pages secret put`):
 #   RESEND_API_KEY, ADMIN_PASSWORD
-# Optional vars:
-#   ALERT_TO (default nickperez@gmail.com)
-#   ALERT_FROM (must be on a verified Resend domain)
+# Vars:
+#   ALERT_TO (default nickperez@gmail.com if unset)
+#   ALERT_FROM (required for alerts; verified Resend domain)
 [vars]
 ALERT_TO = "nickperez@gmail.com"
-ALERT_FROM = "Michigan Vineyards <alerts@michiganvineyards.com>"

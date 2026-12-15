@@ -42,53 +42,55 @@ Then open the URL `serve` prints (usually http://localhost:3000).
 
 Direct Upload originally (not Git-connected). Re-deploy from this repo after connecting the project to GitHub if you want Git-based deploys.
 
-Config lives in `wrangler.toml` (`pages_build_output_dir = "."`). Pages Functions under `functions/` handle SEO helpers plus form submit (`POST /api/submit`) and the password-protected submissions admin (`GET /admin`).
+Pages Functions under `functions/` handle SEO helpers plus form submit (`POST /api/submit`) and the password-protected submissions admin (`GET /admin`).
+
+`wrangler.toml` is for **local Wrangler / D1 migrations only**. It deliberately omits `pages_build_output_dir` so Git-connected Pages keeps using the dashboard build settings (no build command, static files at the project root). That way PR previews and production keep deploying even before D1 or Resend secrets exist. Until those are configured, `/api/submit` returns a friendly error (no fake success).
 
 ### Forms (D1 + Resend)
 
-Visitor forms (contact, advertise, newsletter, winery claim) POST to `/api/submit`. Submissions are stored in D1, then an alert email is sent via [Resend](https://resend.com/). If email fails after a successful store, the visitor still sees success and the error is logged.
+Visitor forms (contact, advertise, newsletter, winery claim) POST to `/api/submit`. When `DB`, `RESEND_API_KEY`, and `ALERT_FROM` are set: store in D1 first, then send a Resend alert. If the email send fails after a successful store, the visitor still sees success and the error is logged. If any of those are missing, the endpoint returns an error and the form shows a plain friendly message.
 
 **1. Create the D1 database and apply the migration**
 
 ```bash
 npx wrangler d1 create michiganvineyards-forms
-# Copy the database_id into wrangler.toml (replace the placeholder UUID)
+# Note the database_id from the output (do not commit a fake UUID into
+# pages_build_output_dir production config).
 
 npx wrangler d1 migrations apply michiganvineyards-forms --remote
 # Local preview:
 npx wrangler d1 migrations apply michiganvineyards-forms --local
 ```
 
-**2. Bind D1 on the Pages project**
+**2. Bind D1 on the Pages project (dashboard)**
 
-In the Cloudflare dashboard: **Workers & Pages → michiganvineyards → Settings → Functions → D1 database bindings**
+**Workers & Pages → michiganvineyards → Settings → Functions → D1 database bindings**
 
-- Binding name: `DB` (must match `wrangler.toml`)
+- Binding name: `DB`
 - Database: `michiganvineyards-forms`
+- Apply to Production and Preview as needed
 
-Or rely on `wrangler.toml` when deploying with Wrangler / Git integration.
-
-**3. Set secrets and vars**
+**3. Set secrets and vars (dashboard)**
 
 | Name | Kind | Purpose |
 |------|------|---------|
 | `RESEND_API_KEY` | secret | Resend API key |
 | `ADMIN_PASSWORD` | secret | Password for HTTP Basic auth on `/admin` (any username) |
-| `ALERT_TO` | var | Alert recipient (default `nickperez@gmail.com`) |
-| `ALERT_FROM` | var | From address on a **verified Resend domain** (e.g. `Michigan Vineyards <alerts@michiganvineyards.com>`) |
+| `ALERT_TO` | var | Alert recipient (defaults to `nickperez@gmail.com` if unset) |
+| `ALERT_FROM` | var | **Required.** From address on a **verified Resend domain** (never hardcode an unverified `@michiganvineyards.com` address). Example once verified: `Michigan Vineyards <onboarding@resend.dev>` for testing, or your own verified domain sender. |
 
 ```bash
 npx wrangler pages secret put RESEND_API_KEY --project-name michiganvineyards
 npx wrangler pages secret put ADMIN_PASSWORD --project-name michiganvineyards
 ```
 
-Set `ALERT_TO` / `ALERT_FROM` under **Settings → Environment variables** (or `[vars]` in `wrangler.toml`).
+Set `ALERT_TO` and `ALERT_FROM` under **Settings → Environment variables** for Production and Preview. Leave `ALERT_FROM` out of `wrangler.toml`.
 
 **4. Local Functions preview**
 
 ```bash
+npx wrangler d1 migrations apply michiganvineyards-forms --local
 npx wrangler pages dev . --d1=DB=local-michiganvineyards-forms
-# or: npx wrangler pages dev . --local
 ```
 
 Open `/admin` and use Basic auth with the password you set. Admin responses send `Cache-Control: no-store`, are marked `noindex`, and are excluded from `robots.txt` / `sitemap.xml`.

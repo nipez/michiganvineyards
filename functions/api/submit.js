@@ -103,14 +103,24 @@ export async function onRequestPost(context) {
   const err = validate(type, fields);
   if (err) return json({ ok: false, error: err }, 400);
 
+  // Fail closed when backend is not configured yet (preview / pre-setup).
+  // Visitors see a friendly error instead of a fake success.
+  if (!env.DB) {
+    console.error('[forms] D1 binding DB is missing');
+    return json({ ok: false, error: 'Something went wrong. Please try again later.' }, 503);
+  }
+  if (!env.RESEND_API_KEY) {
+    console.error('[forms] RESEND_API_KEY is not set');
+    return json({ ok: false, error: 'Something went wrong. Please try again later.' }, 503);
+  }
+  if (!env.ALERT_FROM) {
+    console.error('[forms] ALERT_FROM is not set (must be on a verified Resend domain)');
+    return json({ ok: false, error: 'Something went wrong. Please try again later.' }, 503);
+  }
+
   const page = truncate(body.page || request.headers.get('referer') || '', FIELD_LIMITS.page);
   const id = crypto.randomUUID();
   const createdAt = new Date().toISOString();
-
-  if (!env.DB) {
-    console.error('[forms] D1 binding DB is missing');
-    return json({ ok: false, error: 'Something went wrong. Please try again later.' }, 500);
-  }
 
   try {
     await env.DB.prepare(
@@ -131,6 +141,8 @@ export async function onRequestPost(context) {
     claim: `Winery claim: ${fields.winery || 'unknown'}`,
   };
 
+  // Store first. If Resend fails transiently after store, still return success
+  // (config presence was already checked above).
   const alert = await sendResendAlert(env, {
     subject: subjectMap[type] || `Form: ${type}`,
     text: buildAlertText(type, fields, { id, createdAt, page }),

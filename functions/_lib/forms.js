@@ -103,10 +103,14 @@ export function timingSafeEqual(a, b) {
 export async function sendResendAlert(env, { subject, text, replyTo }) {
   const apiKey = env.RESEND_API_KEY;
   const to = env.ALERT_TO || 'nickperez@gmail.com';
-  const from = env.ALERT_FROM || 'Michigan Vineyards <alerts@michiganvineyards.com>';
+  const from = env.ALERT_FROM;
   if (!apiKey) {
     console.error('[forms] RESEND_API_KEY is not set; skipping alert email');
     return { ok: false, error: 'missing_api_key' };
+  }
+  if (!from) {
+    console.error('[forms] ALERT_FROM is not set; skipping alert email');
+    return { ok: false, error: 'missing_from' };
   }
   try {
     const res = await fetch('https://api.resend.com/emails', {

@@ -1335,8 +1335,8 @@ footer {
 <div class="newsletter-inner">
   <h2>Stay Connected to Michigan Wine Country</h2>
   <p>Weekly updates on new wines, seasonal events, winery openings, and curated guides from every corner of the state.</p>
-  <form class="newsletter-form" onsubmit="return false;">
-    <input type="email" placeholder="Enter your email address"/>
+  <form class="newsletter-form" data-form-type="newsletter" data-success-message="You're on the list. Thanks for signing up.">
+    <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address"/>
     <button type="submit">Subscribe</button>
   </form>
 </div>
@@ -1433,5 +1433,6 @@ document.querySelectorAll('.seasonal-stat-card').forEach((el, i) => {
   el.style.transitionDelay = `${i * 0.12}s`;
 });
 </script>
+<script src="/scripts/forms.js" defer></script>
 </body>
 </html>

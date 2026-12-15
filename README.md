@@ -42,6 +42,67 @@ Then open the URL `serve` prints (usually http://localhost:3000).
 
 Direct Upload originally (not Git-connected). Re-deploy from this repo after connecting the project to GitHub if you want Git-based deploys.
 
+Config lives in `wrangler.toml` (`pages_build_output_dir = "."`). Pages Functions under `functions/` handle SEO helpers plus form submit (`POST /api/submit`) and the password-protected submissions admin (`GET /admin`).
+
+### Forms (D1 + Resend)
+
+Visitor forms (contact, advertise, newsletter, winery claim) POST to `/api/submit`. Submissions are stored in D1, then an alert email is sent via [Resend](https://resend.com/). If email fails after a successful store, the visitor still sees success and the error is logged.
+
+**1. Create the D1 database and apply the migration**
+
+```bash
+npx wrangler d1 create michiganvineyards-forms
+# Copy the database_id into wrangler.toml (replace the placeholder UUID)
+
+npx wrangler d1 migrations apply michiganvineyards-forms --remote
+# Local preview:
+npx wrangler d1 migrations apply michiganvineyards-forms --local
+```
+
+**2. Bind D1 on the Pages project**
+
+In the Cloudflare dashboard: **Workers & Pages → michiganvineyards → Settings → Functions → D1 database bindings**
+
+- Binding name: `DB` (must match `wrangler.toml`)
+- Database: `michiganvineyards-forms`
+
+Or rely on `wrangler.toml` when deploying with Wrangler / Git integration.
+
+**3. Set secrets and vars**
+
+| Name | Kind | Purpose |
+|------|------|---------|
+| `RESEND_API_KEY` | secret | Resend API key |
+| `ADMIN_PASSWORD` | secret | Password for HTTP Basic auth on `/admin` (any username) |
+| `ALERT_TO` | var | Alert recipient (default `nickperez@gmail.com`) |
+| `ALERT_FROM` | var | From address on a **verified Resend domain** (e.g. `Michigan Vineyards <alerts@michiganvineyards.com>`) |
+
+```bash
+npx wrangler pages secret put RESEND_API_KEY --project-name michiganvineyards
+npx wrangler pages secret put ADMIN_PASSWORD --project-name michiganvineyards
+```
+
+Set `ALERT_TO` / `ALERT_FROM` under **Settings → Environment variables** (or `[vars]` in `wrangler.toml`).
+
+**4. Local Functions preview**
+
+```bash
+npx wrangler pages dev . --d1=DB=local-michiganvineyards-forms
+# or: npx wrangler pages dev . --local
+```
+
+Open `/admin` and use Basic auth with the password you set. Admin responses send `Cache-Control: no-store`, are marked `noindex`, and are excluded from `robots.txt` / `sitemap.xml`.
+
+### Optional: forward hello@ to your inbox
+
+The site no longer uses `mailto:hello@…` for claims (that address bounces without an MX record). To receive mail at `hello@michiganvineyards.com` later:
+
+1. In Cloudflare DNS for `michiganvineyards.com`, add MX records for **Email Routing** (or your mail provider).
+2. Cloudflare Dashboard → **Email → Email Routing** → enable routing → create address `hello@michiganvineyards.com` → destination `nickperez@gmail.com`.
+3. Confirm the Gmail destination address when Cloudflare sends the verification email.
+
+Do **not** point Resend’s sending domain MX at Email Routing in a way that breaks Resend; use Resend’s documented DNS (SPF/DKIM) for the send domain, and Email Routing only for inbound addresses you want to receive.
+
 ## IndexNow
 
 Search engines that support [IndexNow](https://www.indexnow.org/) are notified when production URLs change.

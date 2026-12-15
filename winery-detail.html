@@ -589,7 +589,10 @@ Open today · 11am–6pm
 <section class="newsletter"><div class="newsletter-inner">
 <h2>Michigan Wine Country Updates</h2>
 <p>Seasonal guides, new winery openings, events, and curated itineraries.</p>
-<form class="newsletter-form" onsubmit="return false;"><input type="email" placeholder="Enter your email address"/><button type="submit">Subscribe</button></form>
+<form class="newsletter-form" data-form-type="newsletter" data-success-message="You're on the list. Thanks for signing up.">
+    <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address"/>
+    <button type="submit">Subscribe</button>
+  </form>
 </div></section>
 
 <footer><div class="footer-inner">
@@ -605,27 +608,28 @@ Open today · 11am–6pm
 <!-- Claim Modal -->
 <div class="claim-overlay" id="claimOverlay" onclick="if(event.target===this)closeClaimModal();">
 <div class="claim-modal">
-<div id="claimForm">
+<form id="claimForm" data-form-type="claim" data-success-target="#claimSuccess" data-winery="Mari Vineyards">
 <div class="claim-modal-header">
 <div>
 <h2>Claim Your Listing</h2>
 <p>Verify your ownership to update your winery's information.</p>
 </div>
-<button class="claim-close" onclick="closeClaimModal();" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+<button type="button" class="claim-close" onclick="closeClaimModal();" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
 </div>
 <div class="claim-modal-body">
 <div class="claim-winery-name">
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-Mari Vineyards — Old Mission Peninsula
+<span id="claimWineryLabel">Mari Vineyards — Old Mission Peninsula</span>
 </div>
+<input type="hidden" name="winery" id="claimWineryInput" value="Mari Vineyards"/>
 <div class="claim-row">
 <div class="claim-field">
-<label>Your Name</label>
-<input type="text" placeholder="Full name" required/>
+<label for="claimName">Your Name</label>
+<input id="claimName" type="text" name="name" placeholder="Full name" required autocomplete="name"/>
 </div>
 <div class="claim-field">
-<label>Your Role</label>
-<select>
+<label for="claimRole">Your Role</label>
+<select id="claimRole" name="role" required>
 <option value="" disabled selected>Select your role</option>
 <option>Owner</option>
 <option>General Manager</option>
@@ -636,26 +640,27 @@ Mari Vineyards — Old Mission Peninsula
 </div>
 </div>
 <div class="claim-field">
-<label>Email Address</label>
-<input type="email" placeholder="you@wineryname.com" required/>
+<label for="claimEmail">Email Address</label>
+<input id="claimEmail" type="email" name="email" placeholder="you@wineryname.com" required autocomplete="email"/>
 </div>
 <div class="claim-field">
-<label>Phone Number</label>
-<input type="tel" placeholder="(231) 555-0000"/>
+<label for="claimPhone">Phone Number <span style="text-transform:none;letter-spacing:0;font-weight:400;">(optional)</span></label>
+<input id="claimPhone" type="tel" name="phone" placeholder="(231) 555-0000" autocomplete="tel"/>
 </div>
 <div class="claim-field">
-<label>What would you like to update?</label>
-<textarea placeholder="Let us know what information needs correcting — hours, description, photos, contact info, etc."></textarea>
+<label for="claimMessage">What would you like to update?</label>
+<textarea id="claimMessage" name="message" placeholder="Hours, description, photos, contact info, etc."></textarea>
 </div>
-<button class="claim-submit" onclick="submitClaim();">Submit Claim Request</button>
-<div class="claim-note">We'll verify your identity and get back to you within 1–2 business days. No cost, no obligation.</div>
+<button type="submit" class="claim-submit">Submit Claim Request</button>
+<p class="claim-note" data-keep-on-success>We'll verify your identity and get back to you within 1–2 business days. No cost, no obligation.</p>
+<p data-form-status role="status" style="margin-top:10px;font-size:.86rem;"></p>
 </div>
-</div>
+</form>
 <div id="claimSuccess" class="claim-success" style="display:none;">
 <div class="claim-success-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
 <h3>Claim Request Submitted</h3>
-<p>Thanks! We'll review your request and reach out within 1–2 business days to verify your ownership and help you update your listing.</p>
-<button class="claim-submit" onclick="closeClaimModal();" style="max-width:200px;margin:20px auto 0;">Done</button>
+<p>Thanks. We'll review your request and reach out within 1–2 business days.</p>
+<button type="button" class="claim-submit" onclick="closeClaimModal();" style="max-width:200px;margin:20px auto 0;">Done</button>
 </div>
 </div>
 </div>
@@ -702,10 +707,6 @@ function openClaimModal() {
 function closeClaimModal() {
   document.getElementById('claimOverlay').classList.remove('active');
   document.body.style.overflow = '';
-}
-function submitClaim() {
-  document.getElementById('claimForm').style.display = 'none';
-  document.getElementById('claimSuccess').style.display = '';
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeClaimModal(); });
 
@@ -848,5 +849,6 @@ const WINERIES = [{"name":"Chateau Grand Traverse","region":"Old Mission","type"
 
 })();
 </script>
+<script src="/scripts/forms.js" defer></script>
 </body>
 </html>

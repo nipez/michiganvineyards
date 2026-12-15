@@ -1,0 +1,25 @@
+# Cloudflare Pages + Functions configuration for Michigan Vineyards.
+# Static HTML lives at the project root (no build step).
+name = "michiganvineyards"
+compatibility_date = "2026-12-15"
+pages_build_output_dir = "."
+
+# D1 binding name must be `DB` (used in functions/api/submit.js and functions/admin.js).
+# After creating the database, replace database_id with the real UUID from:
+#   npx wrangler d1 create michiganvineyards-forms
+[[d1_databases]]
+binding = "DB"
+database_name = "michiganvineyards-forms"
+database_id = "00000000-0000-0000-0000-000000000000"
+preview_database_id = "local-michiganvineyards-forms"
+migrations_dir = "migrations"
+
+# Non-secret defaults (override in the Cloudflare dashboard if needed).
+# Secrets (set via dashboard or `wrangler pages secret put`):
+#   RESEND_API_KEY, ADMIN_PASSWORD
+# Optional vars:
+#   ALERT_TO (default nickperez@gmail.com)
+#   ALERT_FROM (must be on a verified Resend domain)
+[vars]
+ALERT_TO = "nickperez@gmail.com"
+ALERT_FROM = "Michigan Vineyards <alerts@michiganvineyards.com>"

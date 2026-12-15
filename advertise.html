@@ -732,7 +732,7 @@ footer { background: var(--charcoal); padding: 80px 40px 40px; color: rgba(245,2
     <div class="section-title">Let's Talk About Your Goals</div>
     <div class="section-subtitle">Tell us about your business and we'll follow up within 24 hours with a custom proposal.</div>
   </div>
-  <form class="form-grid" style="max-width: 700px; margin-left: auto; margin-right: auto;" onsubmit="handleSubmit(event)">
+  <form class="form-grid" style="max-width: 700px; margin-left: auto; margin-right: auto;" data-form-type="advertise" data-success-message="Thanks. Your inquiry was sent. We usually reply within one business day.">
     <div class="form-group">
       <label for="name">Your Name</label>
       <input type="text" id="name" name="name" placeholder="Jane Smith" required/>
@@ -746,8 +746,8 @@ footer { background: var(--charcoal); padding: 80px 40px 40px; color: rgba(245,2
       <input type="text" id="business" name="business" placeholder="Your Winery or Business"/>
     </div>
     <div class="form-group">
-      <label for="type">Business Type</label>
-      <select id="type" name="type">
+      <label for="business_type">Business Type</label>
+      <select id="business_type" name="business_type">
         <option value="">Select one…</option>
         <option value="winery">Winery / Vineyard</option>
         <option value="tour">Tour Operator</option>
@@ -904,15 +904,8 @@ window.addEventListener('scroll', () => {
 });
 
 // Form handler
-function handleSubmit(e) {
-  e.preventDefault();
-  const form = e.target;
-  const data = new FormData(form);
-  const name = data.get('name');
-  // In production, this would send to your backend/email service
-  form.innerHTML = '<div style="text-align:center;padding:40px 0;"><div style="font-size:2.4rem;margin-bottom:16px;">✓</div><h3 style="font-family:Playfair Display,serif;font-size:1.4rem;color:var(--forest);margin-bottom:10px;">Thanks, ' + name + '!</h3><p style="color:var(--text-light);font-size:0.92rem;line-height:1.6;">We\'ve received your inquiry and will follow up within one business day.<br/>In the meantime, feel free to explore our <a href="/directory" style="color:var(--gold-warm);">winery directory</a>.</p></div>';
-}
 </script>
 
+<script src="/scripts/forms.js" defer></script>
 </body>
 </html>

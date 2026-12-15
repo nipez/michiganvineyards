@@ -476,8 +476,8 @@ footer{background:var(--charcoal);padding:80px 40px 40px;color:rgba(245,240,232,
 <section class="newsletter">
   <h3>Never Miss a Michigan Wine Event</h3>
   <p>Get seasonal event roundups, early-bird tickets, and insider tips delivered to your inbox.</p>
-  <form class="newsletter-form" onsubmit="event.preventDefault();this.innerHTML='<p style=\'color:var(--forest);font-weight:500;padding:14px 0;\'>✓ You\'re on the list! Watch for our next event roundup.</p>';">
-    <input type="email" placeholder="Your email address" required aria-label="Email address"/>
+  <form class="newsletter-form" data-form-type="newsletter" data-success-message="You're on the list. Watch for our next event roundup.">
+    <input type="email" name="email" placeholder="Your email address" required aria-label="Email address"/>
     <button type="submit">Subscribe</button>
   </form>
 </section>
@@ -1006,5 +1006,6 @@ document.getElementById('pastToggle').addEventListener('click', () => {
 readFiltersFromURL();
 renderEvents();
 </script>
+<script src="/scripts/forms.js" defer></script>
 </body>
 </html>

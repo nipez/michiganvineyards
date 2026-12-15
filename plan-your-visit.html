@@ -649,7 +649,10 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 <section class="newsletter"><div class="newsletter-inner">
 <h2>Trip Planning Made Easy</h2>
 <p>Seasonal guides, new winery openings, and curated itineraries delivered to your inbox.</p>
-<form class="newsletter-form" onsubmit="return false;"><input type="email" placeholder="Enter your email address"/><button type="submit">Subscribe</button></form>
+<form class="newsletter-form" data-form-type="newsletter" data-success-message="You're on the list. Thanks for signing up.">
+    <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address"/>
+    <button type="submit">Subscribe</button>
+  </form>
 </div></section>
 
 <footer><div class="footer-inner">
@@ -693,5 +696,6 @@ document.querySelectorAll('.qs-card, .season-card, .log-card, .tip-card').forEac
   observer.observe(el);
 });
 </script>
+<script src="/scripts/forms.js" defer></script>
 </body>
 </html>

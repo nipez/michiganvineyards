@@ -12,11 +12,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="stylesheet" href="/fonts/inter.css"/>
+
 <title>Ciccone Vineyard &amp; Winery — Old Mission | MichiganVineyards.com</title>
 <meta content="Visit Ciccone Vineyard &amp; Winery on Old Mission Peninsula, a narrow strip of land stretching into Grand Traverse Bay north of Traverse City. Known for Dolcetto, Pinot Grigio, Cabernet Franc. Hours, directions, wines, and more." name="description"/>
 <link rel="canonical" href="https://michiganvineyards.com/wineries/ciccone-vineyard-and-winery"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
@@ -28,17 +28,17 @@
   --charcoal:#2C2420;--text:#3A3330;--text-light:#7A7068;--white:#FEFCF9;
 }
 html{scroll-behavior:smooth;font-size:18px;}
-body{font-family:'Outfit',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
+body{font-family:'Inter', sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
 .top-bar{background:var(--forest-deep);color:var(--sage-light);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;padding:9px 0;text-align:center;}
 .top-bar a{color:var(--gold-light);text-decoration:none;}.top-bar a:hover{text-decoration:underline;}
 nav{position:sticky;top:0;z-index:100;background:rgba(254,252,249,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(27,58,45,0.06);transition:box-shadow 0.3s;}
 nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .nav-inner{max-width:1340px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:72px;}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
-.logo-icon{width:36px;height:36px;background:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;}.logo-icon::after{content:'🍇';font-size:17px;}
+.logo-icon{width:36px;height:36px;background:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;}.logo-icon::after{content:'';width:10px;height:10px;border:2px solid var(--gold);border-radius:50% 0 50% 50%;transform:rotate(-45deg);display:block;}
 .logo-text{display:flex;flex-direction:column;line-height:1;}
-.logo-main{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;color:var(--forest);}
-.logo-sub{font-family:'Outfit',sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
+.logo-main{font-family:'Inter', sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);}
+.logo-sub{font-family:'Inter', sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
 .nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
 .nav-links a{text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);position:relative;padding:4px 0;transition:color 0.3s;}
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--gold);transition:width 0.3s;}
@@ -55,8 +55,8 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .hero-badge{display:inline-block;padding:5px 14px;border-radius:3px;font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;}
 .hero-badge.region{background:rgba(255,255,255,0.12);color:var(--cream);border:1px solid rgba(255,255,255,0.15);}
 .hero-badge.pick{background:rgba(201,169,110,0.15);color:var(--gold);border:1px solid rgba(201,169,110,0.25);}
-.winery-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:500;color:var(--cream);line-height:1.1;}
-.winery-hero-type{font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:rgba(245,240,232,0.5);margin-top:6px;}
+.winery-hero h1{font-family:'Inter', sans-serif;font-size:clamp(2rem,4vw,3rem);font-weight:800;color:var(--cream);line-height:1.1;}
+.winery-hero-type{font-family:'Inter', sans-serif;font-size:1.05rem;color:rgba(245,240,232,0.5);margin-top:6px;}
 
 .breadcrumbs{max-width:1340px;margin:0 auto;padding:14px 40px;display:flex;gap:8px;align-items:center;font-size:0.8rem;color:var(--text-light);}
 .breadcrumbs a{color:var(--text-light);text-decoration:none;transition:color .3s;}.breadcrumbs a:hover{color:var(--forest);}
@@ -76,8 +76,8 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .grape-card{padding:16px 18px;background:var(--cream);border-radius:8px;border:1px solid transparent;transition:all .25s;}
 .grape-card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(27,58,45,0.08);}
 .grape-card.signature{border-color:rgba(201,169,110,0.3);background:linear-gradient(135deg,rgba(201,169,110,0.06) 0%,var(--cream) 100%);}
-.grape-card.signature .grape-name::after{content:' ★';color:var(--gold);font-size:.7rem;}
-.grape-name{font-family:'Playfair Display',serif;font-size:.95rem;font-weight:600;color:var(--forest);margin-bottom:4px;}
+.grape-card.signature .grape-name::after{content:' ';color:var(--gold);font-size:.7rem;}
+.grape-name{font-family:'Inter', sans-serif;font-size:.95rem;font-weight:600;color:var(--forest);margin-bottom:4px;}
 .grape-note{font-size:.82rem;color:var(--text-light);line-height:1.5;}
 
 .gallery-section{margin-top:40px;}
@@ -96,9 +96,9 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 
 .sidebar-sticky{position:sticky;top:92px;}
 .action-card{background:var(--forest);border-radius:10px;padding:28px;text-align:center;margin-bottom:16px;}
-.action-card h3{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:500;color:var(--cream);margin-bottom:8px;}
+.action-card h3{font-family:'Inter', sans-serif;font-size:1.15rem;font-weight:700;color:var(--cream);margin-bottom:8px;}
 .action-card p{font-size:.88rem;color:rgba(245,240,232,0.5);line-height:1.5;margin-bottom:18px;}
-.action-btn{display:block;padding:13px;border-radius:5px;font-family:'Outfit',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:all .3s;margin-bottom:8px;text-align:center;}
+.action-btn{display:block;padding:13px;border-radius:5px;font-family:'Inter', sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:all .3s;margin-bottom:8px;text-align:center;}
 .action-btn.gold{background:var(--gold);color:var(--forest-deep);}.action-btn.gold:hover{background:var(--gold-light);}
 .action-btn.outline{border:1.5px solid rgba(201,169,110,0.3);color:var(--gold-light);}.action-btn.outline:hover{border-color:var(--gold);}
 .visit-hours{margin:0 0 18px;padding:14px 16px;background:rgba(245,240,232,0.08);border:1px solid rgba(201,169,110,0.28);border-radius:6px;text-align:left;}
@@ -113,7 +113,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .map-link{font-size:.8rem;color:var(--forest);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:4px;margin-top:4px;}
 
 .hours-card{padding:22px;background:var(--cream);border-radius:10px;margin-bottom:16px;}
-.hours-card h4{font-family:'Playfair Display',serif;font-size:.94rem;font-weight:600;color:var(--forest);margin-bottom:12px;}
+.hours-card h4{font-family:'Inter', sans-serif;font-size:.94rem;font-weight:600;color:var(--forest);margin-bottom:12px;}
 .hours-text{font-size:.9rem;color:var(--text);line-height:1.7;}
 
 .nearby-section{margin-top:50px;padding-top:40px;border-top:1px solid rgba(27,58,45,0.06);}
@@ -121,7 +121,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .nearby-card{text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid rgba(27,58,45,0.06);transition:all .3s;}.nearby-card:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(27,58,45,0.1);}
 .nearby-img{height:140px;background-size:cover;background-position:center;}
 .nearby-info{padding:16px;}
-.nearby-info h4{font-family:'Playfair Display',serif;font-size:.95rem;font-weight:600;color:var(--forest);margin-bottom:2px;}
+.nearby-info h4{font-family:'Inter', sans-serif;font-size:.95rem;font-weight:600;color:var(--forest);margin-bottom:2px;}
 .nearby-type{font-size:.78rem;color:var(--text-light);margin-bottom:6px;}
 .nearby-known{font-size:.8rem;color:var(--text-light);}
 
@@ -129,7 +129,7 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 .footer-inner{max-width:1340px;margin:0 auto;}
 
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px;}
-.footer-brand .logo-main{color:var(--cream);font-size:1.2rem;font-family:'Playfair Display',serif;font-weight:600;}
+.footer-brand .logo-main{color:var(--cream);font-size:1.2rem;font-family:'Inter', sans-serif;font-weight:600;}
 .footer-brand .logo-sub{font-size:0.56rem;letter-spacing:0.2em;text-transform:uppercase;}
 .footer-brand p{font-size:0.82rem;line-height:1.7;margin-top:14px;color:rgba(245,240,232,0.4);}
 .footer-col h4{font-size:0.66rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;}
@@ -157,13 +157,13 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 <meta property="og:title" content="Ciccone Vineyard &amp; Winery — Old Mission | MichiganVineyards.com"/>
 <meta property="og:description" content="Visit Ciccone Vineyard &amp;amp; Winery in Suttons Bay, Michigan. Known for Dolcetto, Pinot Grigio, Cabernet Franc. Hours, directions, wines, and more."/>
 <meta property="og:url" content="https://michiganvineyards.com/wineries/ciccone-vineyard-and-winery"/>
-<meta property="og:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta property="og:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Ciccone Vineyard &amp; Winery — Old Mission | MichiganVineyards.com"/>
 <meta name="twitter:description" content="Visit Ciccone Vineyard &amp;amp; Winery in Suttons Bay, Michigan. Known for Dolcetto, Pinot Grigio, Cabernet Franc. Hours, directions, wines, and more."/>
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta name="twitter:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -246,7 +246,7 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 <div class="claim-banner-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
 <div>
 <div class="claim-banner-title">Is this your winery?</div>
-<div class="claim-banner-text">Claim this listing to update your hours, photos, description, and contact info — free of charge. <a href="mailto:hello@michiganvineyards.com?subject=Claim Listing: Ciccone Vineyard &amp; Winery">Claim This Listing →</a></div>
+<div class="claim-banner-text">Claim this listing to update your hours, photos, description, and contact info: free of charge. <a href="mailto:hello@michiganvineyards.com?subject=Claim Listing: Ciccone Vineyard &amp; Winery">Claim This Listing →</a></div>
 </div>
 </div>
 
@@ -303,7 +303,7 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 
 <footer><div class="footer-inner">
 <div class="footer-grid">
-<div class="footer-brand"><div style="display:flex;flex-direction:column;"><span class="logo-main">Michigan Vineyards</span><span class="logo-sub" style="color:var(--gold);">Wine Country Guide</span></div><p>Your complete guide to Michigan wine country. Discover 192 wineries across 11 regions, plan vineyard tours, and explore the best of the Great Lakes State.</p></div>
+<div class="footer-brand"><div style="display:flex;flex-direction:column;"><span class="logo-main">Michigan Vineyards</span><span class="logo-sub" style="color:var(--gold);">Wine Country Guide</span></div><p>Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the best of the Great Lakes State.</p></div>
 <div class="footer-col"><h4>Regions</h4><ul><li><a href="/regions#old-mission">Old Mission Peninsula</a></li><li><a href="/regions#leelanau">Leelanau Peninsula</a></li><li><a href="/regions#lake-michigan-shore">Lake Michigan Shore</a></li><li><a href="/regions#fennville">Fennville</a></li><li><a href="/regions#southeast-michigan">Southeast Michigan</a></li><li><a href="/regions#tip-of-the-mitt">Tip of the Mitt</a></li></ul></div>
 <div class="footer-col"><h4>Explore</h4><ul><li><a href="/directory">All Wineries</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/the-vine">The Vine</a></li><li><a href="/events">Events Calendar</a></li><li><a href="/plan-your-visit">Plan Your Visit</a></li></ul></div>
 <div class="footer-col"><h4>Resources</h4><ul><li><a href="/about">About Us</a></li><li><a href="/advertise">Advertise</a></li><li><a href="/contact">Contact</a></li><li><a href="/sitemap">Sitemap</a></li></ul></div>
@@ -315,5 +315,7 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 const nav=document.getElementById('mainNav');
 window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>10);});
 </script>
+<script src="/scripts/wineries-data.js"></script>
+<script src="/scripts/winery-hero-photo.js"></script>
 </body>
 </html>

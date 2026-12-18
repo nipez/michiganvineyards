@@ -12,11 +12,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="stylesheet" href="/fonts/inter.css"/>
+
 <title>Michigan Wineries Map — Interactive Tasting Room Pins | MichiganVineyards.com</title>
 <meta content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route." name="description"/>
 <link rel="canonical" href="https://michiganvineyards.com/michigan-wineries-map"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
@@ -29,7 +29,7 @@
   --charcoal:#2C2420;--text:#3A3330;--text-light:#7A7068;--white:#FEFCF9;
 }
 html{scroll-behavior:smooth;font-size:17px;}
-body{font-family:'Outfit',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
+body{font-family:'Inter', sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
 svg{flex-shrink:0;}
 
 .top-bar{background:var(--forest-deep);color:var(--sage-light);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;padding:9px 0;text-align:center;}
@@ -40,10 +40,10 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .nav-inner{max-width:1340px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:72px;}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
 .logo-icon{width:36px;height:36px;background:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;}
-.logo-icon::after{content:'🍇';font-size:17px;}
+.logo-icon::after{content:'';width:10px;height:10px;border:2px solid var(--gold);border-radius:50% 0 50% 50%;transform:rotate(-45deg);display:block;}
 .logo-text{display:flex;flex-direction:column;line-height:1;}
-.logo-main{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;color:var(--forest);letter-spacing:-0.01em;}
-.logo-sub{font-family:'Outfit',sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
+.logo-main{font-family:'Inter', sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);letter-spacing:-0.01em;}
+.logo-sub{font-family:'Inter', sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
 .nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
 .nav-links a{text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);position:relative;padding:4px 0;transition:color 0.3s;}
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--gold);transition:width 0.3s;}
@@ -57,9 +57,9 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .map-page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 85% 0%,rgba(201,169,110,0.12) 0%,transparent 55%),radial-gradient(ellipse 50% 50% at 10% 100%,rgba(107,45,62,0.18) 0%,transparent 50%);pointer-events:none;}
 .map-page-hero-inner{max-width:1340px;margin:0 auto;position:relative;z-index:2;}
 .map-page-brand{font-size:0.66rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-light);margin-bottom:10px;}
-.map-page-hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,2.75rem);font-weight:500;line-height:1.15;color:var(--cream);}
-.map-page-hero h1 em{font-style:italic;color:var(--gold-light);}
-.map-page-hero-desc{font-family:'Cormorant Garamond',serif;font-size:clamp(1.02rem,1.6vw,1.18rem);line-height:1.65;color:rgba(245,240,232,0.7);margin-top:10px;max-width:640px;}
+.map-page-hero h1{font-family:'Inter', sans-serif;font-size:clamp(1.9rem,4vw,2.75rem);font-weight:800;line-height:1.15;color:var(--cream);}
+.map-page-hero h1 em{font-style:normal;font-weight:700;color:var(--gold-light);}
+.map-page-hero-desc{font-family:'Inter', sans-serif;font-size:clamp(1.02rem,1.6vw,1.18rem);line-height:1.65;color:rgba(245,240,232,0.7);margin-top:10px;max-width:640px;}
 .map-page-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
 .map-page-actions a{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:4px;font-size:0.74rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;text-decoration:none;transition:all .2s;}
 .btn-gold{background:var(--gold);color:var(--forest-deep);}.btn-gold:hover{background:var(--gold-light);}
@@ -72,7 +72,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .map-stage{max-width:1340px;margin:0 auto;padding:0 40px 12px;}
 .map-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px;}
 .map-toolbar label{font-size:0.72rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-light);}
-.map-toolbar select{padding:8px 32px 8px 12px;border:1px solid rgba(27,58,45,0.12);border-radius:5px;background:var(--white);font-family:'Outfit',sans-serif;font-size:.78rem;color:var(--text);cursor:pointer;outline:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%237A7068' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;}
+.map-toolbar select{padding:8px 32px 8px 12px;border:1px solid rgba(27,58,45,0.12);border-radius:5px;background:var(--white);font-family:'Inter', sans-serif;font-size:.78rem;color:var(--text);cursor:pointer;outline:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%237A7068' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;}
 .map-toolbar select:focus{border-color:var(--gold);}
 .map-status{font-size:.78rem;color:var(--text-light);margin-left:auto;}
 .map-status strong{color:var(--forest);font-weight:600;}
@@ -85,13 +85,13 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .winery-pin span{display:block;width:18px;height:18px;margin:0 auto;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--forest);border:2px solid var(--cream);box-shadow:0 2px 8px rgba(15,36,25,0.35);}
 .winery-pin.featured span{background:var(--burgundy);}
 .winery-pin.pin-active span{background:var(--gold-warm);border-color:var(--white);transform:rotate(-45deg) scale(1.15);}
-.leaflet-popup-content-wrapper{border-radius:8px;padding:0;box-shadow:0 10px 30px rgba(27,58,45,0.16);font-family:'Outfit',sans-serif;}
+.leaflet-popup-content-wrapper{border-radius:8px;padding:0;box-shadow:0 10px 30px rgba(27,58,45,0.16);font-family:'Inter', sans-serif;}
 .leaflet-popup-content{margin:0;min-width:200px;}
 .leaflet-popup-tip{background:var(--white);}
 .leaflet-container a.leaflet-popup-close-button{color:var(--text-light);top:6px;right:6px;}
 .map-popup{padding:14px 16px 16px;}
 .map-popup-region{font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--gold-warm);margin-bottom:4px;}
-.map-popup-name{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--forest);margin-bottom:4px;line-height:1.25;}
+.map-popup-name{font-family:'Inter', sans-serif;font-size:1.05rem;color:var(--forest);margin-bottom:4px;line-height:1.25;}
 .map-popup-meta{font-size:.74rem;color:var(--text-light);margin-bottom:10px;line-height:1.4;}
 .map-popup-link{display:inline-flex;align-items:center;gap:4px;font-size:.74rem;font-weight:600;color:var(--forest);text-decoration:none;letter-spacing:.02em;}
 .map-popup-link:hover{color:var(--gold-warm);}
@@ -100,12 +100,12 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .intro-section{max-width:1340px;margin:0 auto;padding:48px 40px 24px;}
 .intro-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start;}
 .section-tag{font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-warm);margin-bottom:10px;}
-.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.1rem);font-weight:500;color:var(--forest);line-height:1.2;margin-bottom:14px;}
-.intro-copy p{font-family:'Cormorant Garamond',serif;font-size:1.12rem;line-height:1.7;color:var(--text);margin-bottom:14px;}
+.section-title{font-family:'Inter', sans-serif;font-size:clamp(1.6rem,3vw,2.1rem);font-weight:700;color:var(--forest);line-height:1.2;margin-bottom:14px;}
+.intro-copy p{font-family:'Inter', sans-serif;font-size:1.12rem;line-height:1.7;color:var(--text);margin-bottom:14px;}
 .intro-copy a{color:var(--forest);font-weight:500;}
 .intro-copy a:hover{color:var(--gold-warm);}
 .plan-links{background:var(--cream);border:1px solid rgba(27,58,45,0.06);border-radius:10px;padding:24px 26px;}
-.plan-links h2{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--forest);margin-bottom:14px;}
+.plan-links h2{font-family:'Inter', sans-serif;font-size:1.2rem;color:var(--forest);margin-bottom:14px;}
 .plan-links ul{list-style:none;}
 .plan-links li{margin-bottom:10px;}
 .plan-links a{font-size:.9rem;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .2s;}
@@ -113,20 +113,20 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .plan-links a:hover{color:var(--forest);}
 
 .region-jump{max-width:1340px;margin:0 auto;padding:12px 40px 40px;}
-.region-jump h2{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--forest);margin-bottom:8px;}
+.region-jump h2{font-family:'Inter', sans-serif;font-size:1.35rem;color:var(--forest);margin-bottom:8px;}
 .region-jump > p{font-size:.9rem;color:var(--text-light);margin-bottom:18px;max-width:640px;line-height:1.55;}
 .region-chips{display:flex;flex-wrap:wrap;gap:8px;}
-.region-chips a,.region-chips button{display:inline-flex;align-items:center;padding:8px 14px;border-radius:4px;border:1px solid rgba(27,58,45,0.12);background:var(--white);font-family:'Outfit',sans-serif;font-size:.76rem;font-weight:500;color:var(--text);text-decoration:none;cursor:pointer;transition:all .2s;}
+.region-chips a,.region-chips button{display:inline-flex;align-items:center;padding:8px 14px;border-radius:4px;border:1px solid rgba(27,58,45,0.12);background:var(--white);font-family:'Inter', sans-serif;font-size:.76rem;font-weight:500;color:var(--text);text-decoration:none;cursor:pointer;transition:all .2s;}
 .region-chips a:hover,.region-chips button:hover,.region-chips button.active{background:var(--forest);color:var(--cream);border-color:var(--forest);}
 
 .fallback-section{background:var(--cream);border-top:1px solid rgba(27,58,45,0.06);padding:56px 40px 72px;}
 .fallback-inner{max-width:1340px;margin:0 auto;}
 .fallback-header{margin-bottom:32px;max-width:720px;}
-.fallback-header h2{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--forest);margin-bottom:10px;}
-.fallback-header p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.65;color:var(--text);}
+.fallback-header h2{font-family:'Inter', sans-serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--forest);margin-bottom:10px;}
+.fallback-header p{font-family:'Inter', sans-serif;font-size:1.1rem;line-height:1.65;color:var(--text);}
 .fallback-regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px 32px;}
-.fallback-region h3{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--forest);margin-bottom:6px;padding-bottom:8px;border-bottom:1px solid rgba(27,58,45,0.1);}
-.fallback-count{font-family:'Outfit',sans-serif;font-size:.72rem;font-weight:500;color:var(--text-light);margin-left:4px;}
+.fallback-region h3{font-family:'Inter', sans-serif;font-size:1.15rem;color:var(--forest);margin-bottom:6px;padding-bottom:8px;border-bottom:1px solid rgba(27,58,45,0.1);}
+.fallback-count{font-family:'Inter', sans-serif;font-size:.72rem;font-weight:500;color:var(--text-light);margin-left:4px;}
 .fallback-region-links{font-size:.74rem;color:var(--text-light);margin-bottom:10px;}
 .fallback-region-links a{color:var(--forest);text-decoration:none;}.fallback-region-links a:hover{color:var(--gold-warm);}
 .fallback-list{list-style:none;}
@@ -136,11 +136,11 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 
 .newsletter{background:var(--forest);padding:64px 40px;text-align:center;}
 .newsletter-inner{max-width:640px;margin:0 auto;}
-.newsletter h2{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--cream);margin-bottom:10px;}
-.newsletter p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(245,240,232,0.65);margin-bottom:24px;}
+.newsletter h2{font-family:'Inter', sans-serif;font-size:clamp(1.5rem,3vw,2rem);color:var(--cream);margin-bottom:10px;}
+.newsletter p{font-family:'Inter', sans-serif;font-size:1.1rem;color:rgba(245,240,232,0.65);margin-bottom:24px;}
 .newsletter-form{display:flex;gap:8px;max-width:440px;margin:0 auto;}
-.newsletter-form input{flex:1;padding:12px 16px;border:none;border-radius:4px;font-family:'Outfit',sans-serif;font-size:.88rem;}
-.newsletter-form button{padding:12px 20px;background:var(--gold);color:var(--forest-deep);border:none;border-radius:4px;font-family:'Outfit',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;}
+.newsletter-form input{flex:1;padding:12px 16px;border:none;border-radius:4px;font-family:'Inter', sans-serif;font-size:.88rem;}
+.newsletter-form button{padding:12px 20px;background:var(--gold);color:var(--forest-deep);border:none;border-radius:4px;font-family:'Inter', sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;}
 
 footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,0.6);}
 .footer-inner{max-width:1340px;margin:0 auto;}
@@ -172,13 +172,13 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 <meta property="og:title" content="Michigan Wineries Map — Interactive Tasting Room Pins"/>
 <meta property="og:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route."/>
 <meta property="og:url" content="https://michiganvineyards.com/michigan-wineries-map"/>
-<meta property="og:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta property="og:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Michigan Wineries Map — Interactive Tasting Room Pins"/>
 <meta name="twitter:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route."/>
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta name="twitter:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -219,7 +219,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 <section class="map-page-hero">
   <div class="map-page-hero-inner">
     <div class="map-page-brand">Michigan Vineyards</div>
-    <h1>Michigan <em>Wineries Map</em></h1>
+<h1>Michigan <em>Wineries Map</em></h1>
     <p class="map-page-hero-desc">The Michigan wineries map shows 160+ tasting rooms from Old Mission and Leelanau to Lake Michigan Shore, Fennville, and beyond. Filter by region, tap a pin for hours and details, then plan your route.</p>
     <div class="map-page-actions">
       <a class="btn-gold" href="#statewideMap">Explore the map</a>
@@ -262,7 +262,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
   <div class="intro-grid">
     <div class="intro-copy">
       <div class="section-tag">How to Use This Map</div>
-      <h2 class="section-title">How to use the Michigan wineries map</h2>
+<h2 class="section-title">How to use the Michigan wineries map</h2>
       <p>Looking for where Michigan tasting rooms cluster? This Michigan wineries map shows every stop in our <a href="/directory">winery directory</a> — tap a pin for hours, tastings, and directions.</p>
       <p>Start statewide, then filter by region to match a weekend base: Traverse City for <a href="/regions#old-mission">Old Mission</a> and <a href="/regions#leelanau">Leelanau</a>, southwest Michigan for <a href="/fennville">Fennville</a> and <a href="/regions#lake-michigan-shore">Lake Michigan Shore</a>, or Petoskey for <a href="/regions#tip-of-the-mitt">Tip of the Mitt</a>.</p>
       <p>Once you pick a cluster, open the matching <a href="/wine-trails">wine trail</a>, skim <a href="/wine-tours">self-guided wine tours</a>, or build a day on <a href="/plan-your-visit">Plan Your Visit</a>. Prefer filters and search? The full <a href="/directory?view=map">directory map view</a> still supports city, grape, and near-me tools.</p>
@@ -313,7 +313,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
     <p class="fallback-region-links"><a href="/regions#old-mission">Region guide</a> · <a href="/wine-trails/old-mission">Wine trail</a> · <a href="/directory?region=Old%20Mission">Browse directory</a></p>
     <ul class="fallback-list">
       <li><a href="/wineries/2-lads-winery">2 Lads Winery</a> <span class="fallback-city">Traverse City</span></li>
-      <li><a href="/wineries/black-star-farms-old-mission">Black Star Farms — Old Mission</a> <span class="fallback-city">Traverse City</span></li>
+      <li><a href="/wineries/black-star-farms-old-mission">Black Star Farms: Old Mission</a> <span class="fallback-city">Traverse City</span></li>
       <li><a href="/wineries/bonobo-winery">Bonobo Winery</a> <span class="fallback-city">Traverse City</span></li>
       <li><a href="/wineries/bowers-harbor-vineyards">Bowers Harbor Vineyards</a> <span class="fallback-city">Traverse City</span></li>
       <li><a href="/wineries/brys-estate-vineyard-and-winery">Brys Estate Vineyard & Winery</a> <span class="fallback-city">Traverse City</span></li>
@@ -333,7 +333,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
       <li><a href="/wineries/amoritas-vineyards">Amoritas Vineyards</a> <span class="fallback-city">Lake Leelanau</span></li>
       <li><a href="/wineries/aurora-cellars">Aurora Cellars</a> <span class="fallback-city">Lake Leelanau</span></li>
       <li><a href="/wineries/bel-lago-vineyards-and-winery">Bel Lago Vineyards & Winery</a> <span class="fallback-city">Cedar</span></li>
-      <li><a href="/wineries/black-star-farms-leelanau">Black Star Farms — Leelanau</a> <span class="fallback-city">Suttons Bay</span></li>
+      <li><a href="/wineries/black-star-farms-leelanau">Black Star Farms: Leelanau</a> <span class="fallback-city">Suttons Bay</span></li>
       <li><a href="/wineries/blustone-vineyards">Blustone Vineyards</a> <span class="fallback-city">Lake Leelanau</span></li>
       <li><a href="/wineries/boathouse-vineyards">Boathouse Vineyards</a> <span class="fallback-city">Lake Leelanau</span></li>
       <li><a href="/wineries/bos-farmhouse">Bos Farmhouse</a> <span class="fallback-city">Elk Rapids</span></li>
@@ -560,7 +560,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
       <li><a href="/wineries/leighs-garden-winery">Leigh's Garden Winery</a> <span class="fallback-city">Escanaba</span></li>
       <li><a href="/wineries/lume-cannabis-and-pere-marquette-winery">Lume Cannabis & Pere Marquette Winery</a> <span class="fallback-city">Ludington</span></li>
       <li><a href="/wineries/mackinac-trail-winery-manistique">Mackinac Trail Winery - Manistique</a> <span class="fallback-city">Manistique</span></li>
-      <li><a href="/wineries/mackinac-trail-winery-st-ignace">Mackinac Trail Winery — St. Ignace</a> <span class="fallback-city">St. Ignace</span></li>
+      <li><a href="/wineries/mackinac-trail-winery-st-ignace">Mackinac Trail Winery: St. Ignace</a> <span class="fallback-city">St. Ignace</span></li>
       <li><a href="/wineries/northern-sun-winery">Northern Sun Winery</a> <span class="fallback-city">Bark River</span></li>
       <li><a href="/wineries/threefold-vine-winery">Threefold Vine Winery</a> <span class="fallback-city">Garden</span></li>
       <li><a href="/wineries/yooper-winery">Yooper Winery</a> <span class="fallback-city">Menominee</span></li>
@@ -572,13 +572,13 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 
 <section class="newsletter"><div class="newsletter-inner">
   <h2>Michigan Wine Country Updates</h2>
-  <p>Seasonal guides, new winery openings, events, and curated itineraries.</p>
+  <p>Seasonal guides, new winery openings, events, and trip ideas.</p>
   <form class="newsletter-form" onsubmit="return false;"><input type="email" placeholder="Enter your email address"/><button type="submit">Subscribe</button></form>
 </div></section>
 
 <footer><div class="footer-inner">
 <div class="footer-grid">
-<div class="footer-brand"><div style="display:flex;flex-direction:column;"><span style="font-family:'Playfair Display',serif;font-weight:600;font-size:1.3rem;color:var(--cream);">Michigan Vineyards</span><span style="font-size:.56rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:2px;">Wine Country Guide</span></div><p>Your complete guide to Michigan wine country. Discover 160+ wineries across 11 regions, plan vineyard tours, and explore the Great Lakes State.</p></div>
+<div class="footer-brand"><div style="display:flex;flex-direction:column;"><span style="font-family:'Inter', sans-serif;font-weight:600;font-size:1.3rem;color:var(--cream);">Michigan Vineyards</span><span style="font-size:.56rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:2px;">Wine Country Guide</span></div><p>Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the Great Lakes State.</p></div>
 <div class="footer-col"><h4>Regions</h4><ul><li><a href="/regions#old-mission">Old Mission Peninsula</a></li><li><a href="/regions#leelanau">Leelanau Peninsula</a></li><li><a href="/regions#lake-michigan-shore">Lake Michigan Shore</a></li><li><a href="/fennville">Fennville</a></li><li><a href="/regions#tip-of-the-mitt">Tip of the Mitt</a></li></ul></div>
 <div class="footer-col"><h4>Explore</h4><ul><li><a href="/directory">All Wineries</a></li><li><a href="/michigan-wineries-map">Michigan Wineries Map</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/wine-tours">Wine Tours</a></li><li><a href="/plan-your-visit">Plan Your Visit</a></li></ul></div>
 <div class="footer-col"><h4>Resources</h4><ul><li><a href="/about">About</a></li><li><a href="/advertise">Advertise</a></li><li><a href="/contact">Contact</a></li><li><a href="/sitemap">Sitemap</a></li></ul></div>

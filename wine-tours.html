@@ -12,11 +12,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="stylesheet" href="/fonts/inter.css"/>
+
 <title>Michigan Wine Tours — Self-Guided Routes by Region | MichiganVineyards.com</title>
 <meta content="Plan Michigan wine tours by region: Old Mission, Leelanau, Lake Michigan Shore &amp; Fennville, Petoskey / Tip of the Mitt. Self-guided tips, trail links, and tasting-room pages — no fabricated operator listings." name="description"/>
 <link rel="canonical" href="https://michiganvineyards.com/wine-tours"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
@@ -29,7 +29,7 @@
   --omp:#8B5E3C;--lee:#3A6B4A;--lms:#3A5A7A;--fenn:#6A4A7A;--pet:#5A7A5A;
 }
 html{scroll-behavior:smooth;font-size:17px;}
-body{font-family:'Outfit',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
+body{font-family:'Inter', sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
 svg{flex-shrink:0;}
 [id]{scroll-margin-top:96px;}
 
@@ -41,10 +41,10 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .nav-inner{max-width:1340px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:72px;}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
 .logo-icon{width:36px;height:36px;background:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;}
-.logo-icon::after{content:'🍇';font-size:17px;}
+.logo-icon::after{content:'';width:10px;height:10px;border:2px solid var(--gold);border-radius:50% 0 50% 50%;transform:rotate(-45deg);display:block;}
 .logo-text{display:flex;flex-direction:column;line-height:1;}
-.logo-main{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;color:var(--forest);letter-spacing:-0.01em;}
-.logo-sub{font-family:'Outfit',sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
+.logo-main{font-family:'Inter', sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);letter-spacing:-0.01em;}
+.logo-sub{font-family:'Inter', sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
 .nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
 .nav-links a{text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);position:relative;padding:4px 0;transition:color 0.3s;}
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--gold);transition:width 0.3s;}
@@ -55,18 +55,18 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px;}
 
 .page-hero{position:relative;min-height:58vh;display:flex;align-items:flex-end;overflow:hidden;}
-.page-hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1600&h=900&fit=crop&q=80') center/cover no-repeat;background-color:#1B3A2D;transform:scale(1.02);animation:heroDrift 18s ease-in-out infinite alternate;}
+.page-hero-bg{position:absolute;inset:0;background:url('/images/site/sleeping-bear.jpg') center/cover no-repeat;background-color:#1B3A2D;transform:scale(1.02);animation:heroDrift 18s ease-in-out infinite alternate;}
 .page-hero-bg::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,36,25,0.4) 0%,rgba(15,36,25,0.58) 40%,rgba(15,36,25,0.94) 100%);}
 .page-hero-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 50% at 75% 20%,rgba(201,169,110,0.18) 0%,transparent 55%),radial-gradient(ellipse 50% 40% at 15% 75%,rgba(107,45,62,0.2) 0%,transparent 50%);}
 .page-hero-content{position:relative;z-index:2;max-width:1340px;width:100%;margin:0 auto;padding:90px 40px 56px;}
-.page-hero-brand{font-family:'Outfit',sans-serif;font-size:0.68rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-light);margin-bottom:14px;opacity:0;animation:fadeUp .7s .1s forwards;}
+.page-hero-brand{font-family:'Inter', sans-serif;font-size:0.68rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-light);margin-bottom:14px;opacity:0;animation:fadeUp .7s .1s forwards;}
 .page-hero-tag{display:inline-flex;align-items:center;gap:12px;font-size:0.66rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;opacity:0;animation:fadeUp .7s .2s forwards;}
 .page-hero-tag::before,.page-hero-tag::after{content:'';width:28px;height:1px;background:var(--gold);opacity:.5;}
-.page-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.3rem,5vw,3.6rem);font-weight:500;line-height:1.1;color:var(--cream);max-width:820px;opacity:0;animation:fadeUp .7s .35s forwards;}
-.page-hero h1 em{font-style:italic;color:var(--gold-light);}
-.page-hero-desc{font-family:'Cormorant Garamond',serif;font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.65;color:rgba(245,240,232,0.72);margin-top:16px;max-width:580px;opacity:0;animation:fadeUp .7s .5s forwards;}
+.page-hero h1{font-family:'Inter', sans-serif;font-size:clamp(2.3rem,5vw,3.6rem);font-weight:800;line-height:1.1;color:var(--cream);max-width:820px;opacity:0;animation:fadeUp .7s .35s forwards;}
+.page-hero h1 em{font-style:normal;font-weight:700;color:var(--gold-light);}
+.page-hero-desc{font-family:'Inter', sans-serif;font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.65;color:rgba(245,240,232,0.72);margin-top:16px;max-width:580px;opacity:0;animation:fadeUp .7s .5s forwards;}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;opacity:0;animation:fadeUp .7s .65s forwards;}
-.btn-primary,.btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:4px;font-family:'Outfit',sans-serif;font-size:0.78rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;transition:all .25s;}
+.btn-primary,.btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:4px;font-family:'Inter', sans-serif;font-size:0.78rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;transition:all .25s;}
 .btn-primary{background:var(--gold);color:var(--forest-deep);}
 .btn-primary:hover{background:var(--gold-light);transform:translateY(-1px);}
 .btn-secondary{background:transparent;color:var(--cream);border:1px solid rgba(245,240,232,0.35);}
@@ -78,8 +78,8 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 
 .section{max-width:1340px;margin:0 auto;padding:64px 40px;}
 .section-tag{font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-warm);margin-bottom:10px;}
-.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.55rem,2.6vw,2.15rem);font-weight:500;color:var(--forest);line-height:1.2;margin-bottom:10px;}
-.section-subtitle{font-family:'Cormorant Garamond',serif;font-size:1.12rem;color:var(--text-light);line-height:1.65;max-width:680px;}
+.section-title{font-family:'Inter', sans-serif;font-size:clamp(1.55rem,2.6vw,2.15rem);font-weight:700;color:var(--forest);line-height:1.2;margin-bottom:10px;}
+.section-subtitle{font-family:'Inter', sans-serif;font-size:1.12rem;color:var(--text-light);line-height:1.65;max-width:680px;}
 .section-header{margin-bottom:36px;}
 
 .intro-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:40px;align-items:start;}
@@ -97,7 +97,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .tips-inner{max-width:1340px;margin:0 auto;padding:0 40px;}
 .tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
 .tip-item{padding:26px 24px;background:var(--white);border-top:2px solid var(--gold);}
-.tip-item h3{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--forest);margin-bottom:10px;line-height:1.3;}
+.tip-item h3{font-family:'Inter', sans-serif;font-size:1.15rem;color:var(--forest);margin-bottom:10px;line-height:1.3;}
 .tip-item p{font-size:0.9rem;line-height:1.65;color:var(--text-light);}
 .tip-item a{color:var(--forest);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(27,58,45,0.2);}
 .tip-item a:hover{border-bottom-color:var(--gold);}
@@ -106,7 +106,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .region-card{display:flex;flex-direction:column;gap:12px;padding:28px 26px;text-decoration:none;color:inherit;border-bottom:2px solid rgba(27,58,45,0.1);background:linear-gradient(180deg,rgba(27,58,45,0.02) 0%,transparent 100%);transition:transform .25s,border-color .25s,background .25s;}
 .region-card:hover{transform:translateY(-2px);border-bottom-color:var(--accent,var(--gold));background:rgba(27,58,45,0.03);}
 .region-card .rc-tag{font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:var(--accent,var(--gold-warm));}
-.region-card h3{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;color:var(--forest);line-height:1.25;}
+.region-card h3{font-family:'Inter', sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);line-height:1.25;}
 .region-card p{font-size:0.9rem;line-height:1.65;color:var(--text-light);flex:1;}
 .region-card .rc-links{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:4px;}
 .region-card .rc-links a{font-size:0.74rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--forest);text-decoration:none;border-bottom:1px solid rgba(27,58,45,0.2);}
@@ -119,7 +119,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .winery-tile .wt-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;}
 .winery-tile .wt-badge{font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;}
 .winery-tile .wt-city{font-size:0.72rem;color:var(--text-light);letter-spacing:0.04em;}
-.winery-tile h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:600;color:var(--forest);line-height:1.25;}
+.winery-tile h3{font-family:'Inter', sans-serif;font-size:1.2rem;font-weight:600;color:var(--forest);line-height:1.25;}
 .winery-tile .wt-type{font-size:0.82rem;color:var(--text-light);}
 .winery-tile .wt-go{font-size:0.74rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--forest);display:inline-flex;align-items:center;gap:6px;margin-top:10px;}
 .winery-tile:hover .wt-go{color:var(--gold-warm);}
@@ -136,7 +136,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .guided-copy a:hover{border-bottom-color:var(--gold);}
 .partner-box{background:rgba(254,252,249,0.05);border:1px solid rgba(245,240,232,0.12);padding:28px;}
 .partner-box .pb-tag{font-size:0.64rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px;}
-.partner-box h3{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--cream);margin-bottom:10px;}
+.partner-box h3{font-family:'Inter', sans-serif;font-size:1.35rem;color:var(--cream);margin-bottom:10px;}
 .partner-box p{font-size:0.9rem;line-height:1.65;color:rgba(245,240,232,0.55);margin-bottom:18px;}
 .partner-box .pb-actions{display:flex;flex-wrap:wrap;gap:12px;}
 .partner-box .btn-primary{background:var(--gold);color:var(--forest-deep);}
@@ -144,8 +144,8 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 
 .cta-band{padding:70px 40px;background:linear-gradient(135deg,rgba(27,58,45,0.08) 0%,rgba(201,169,110,0.12) 50%,rgba(58,90,122,0.08) 100%);}
 .cta-inner{max-width:900px;margin:0 auto;text-align:center;}
-.cta-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--forest);margin-bottom:12px;}
-.cta-inner p{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--text-light);line-height:1.65;margin-bottom:28px;}
+.cta-inner h2{font-family:'Inter', sans-serif;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--forest);margin-bottom:12px;}
+.cta-inner p{font-family:'Inter', sans-serif;font-size:1.15rem;color:var(--text-light);line-height:1.65;margin-bottom:28px;}
 .cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
 .cta-actions .btn-primary{background:var(--forest);color:var(--cream);}
 .cta-actions .btn-primary:hover{background:var(--forest-light);}
@@ -196,13 +196,13 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 <meta property="og:title" content="Michigan Wine Tours — Self-Guided Routes by Region | MichiganVineyards.com"/>
 <meta property="og:description" content="Plan Michigan wine tours by region: Old Mission, Leelanau, Lake Michigan Shore &amp; Fennville, Petoskey. Self-guided tips, trail links, and tasting-room pages."/>
 <meta property="og:url" content="https://michiganvineyards.com/wine-tours"/>
-<meta property="og:image" content="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1200&h=630&fit=crop&q=80"/>
+<meta property="og:image" content="https://michiganvineyards.com/images/site/sleeping-bear.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Michigan Wine Tours — Self-Guided Routes by Region | MichiganVineyards.com"/>
 <meta name="twitter:description" content="Plan Michigan wine tours by region: Old Mission, Leelanau, Lake Michigan Shore &amp; Fennville, Petoskey. Self-guided tips, trail links, and tasting-room pages."/>
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1200&h=630&fit=crop&q=80"/>
+<meta name="twitter:image" content="https://michiganvineyards.com/images/site/sleeping-bear.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -264,7 +264,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <div class="page-hero-brand">Michigan Vineyards</div>
     <div class="page-hero-tag">Wine Country Touring Guide</div>
     <h1>Michigan <em>wine tours</em>, planned by region</h1>
-    <p class="page-hero-desc">Self-guided routes across Old Mission, Leelanau, Lake Michigan Shore &amp; Fennville, and Petoskey — with practical tips and links to trails, itineraries, and tasting rooms.</p>
+    <p class="page-hero-desc">Self-guided routes across Old Mission, Leelanau, Lake Michigan Shore &amp; Fennville, and Petoskey: with practical tips and links to trails, itineraries, and tasting rooms.</p>
     <div class="hero-cta">
       <a class="btn-primary" href="#by-region">Tour by region</a>
       <a class="btn-secondary" href="/plan-your-visit">Open trip planner</a>
@@ -286,15 +286,15 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
   </div>
   <div class="intro-grid reveal">
     <div class="intro-copy">
-      <p>Michigan wine country stretches from Traverse City’s twin peninsulas to southwest lakeshore towns and the Tip of the Mitt. A “Michigan wine tour” is usually a self-guided string of tasting rooms along a <a href="/wine-trails">wine trail</a> — not a single statewide bus route.</p>
+      <p>Michigan wine country stretches from Traverse City’s twin peninsulas to southwest lakeshore towns and the Tip of the Mitt. A “Michigan wine tour” is usually a self-guided string of tasting rooms along a <a href="/wine-trails">wine trail</a>: not a single statewide bus route.</p>
       <p>Start with the region that matches your base: Traverse City for Old Mission or Leelanau, Saugatuck / Fennville / St. Joseph for Lake Michigan Shore, Petoskey for Tip of the Mitt. Then open the matching trail page and the <a href="/michigan-wineries-map">Michigan wineries map</a> to cluster stops.</p>
       <p>Ready-made day and weekend outlines live on <a href="/plan-your-visit">Plan Your Visit</a>. This page focuses on touring strategy: how many stops, when to reserve, and which trail guides to open next.</p>
     </div>
     <aside class="mode-panel">
       <div class="nest-label">Two ways to tour</div>
       <ul class="mode-list">
-        <li><span class="dot"></span><div><strong>Self-guided</strong> — Drive (or rideshare where available), follow a trail page, and book tasting appointments yourself. Best flexibility across every Michigan region.</div></li>
-        <li><span class="dot"></span><div><strong>Guided (where available)</strong> — A local operator handles transport and pacing. We only list partners we actually host on this site — see <a href="#guided">guided options</a> below.</div></li>
+        <li><span class="dot"></span><div><strong>Self-guided</strong>: Drive (or rideshare where available), follow a trail page, and book tasting appointments yourself. Best flexibility across every Michigan region.</div></li>
+        <li><span class="dot"></span><div><strong>Guided (where available)</strong>: A local operator handles transport and pacing. We only list partners we actually host on this site: see <a href="#guided">guided options</a> below.</div></li>
       </ul>
     </aside>
   </div>
@@ -310,7 +310,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <div class="tips-grid reveal">
       <div class="tip-item">
         <h3>Designated driver first</h3>
-        <p>Three tasting rooms can mean a dozen pours. Assign a sober driver, book a guided tour where one exists, or use rideshare only where coverage is real — rural peninsulas are spotty.</p>
+        <p>Three tasting rooms can mean a dozen pours. Assign a sober driver, book a guided tour where one exists, or use rideshare only where coverage is real: rural peninsulas are spotty.</p>
       </div>
       <div class="tip-item">
         <h3>Tour vs. self-drive</h3>
@@ -326,7 +326,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
       </div>
       <div class="tip-item">
         <h3>Best seasons</h3>
-        <p>May–October is peak. Shoulder months are quieter. Many Traverse City and southwest rooms stay open year-round — confirm winter hours on each listing.</p>
+        <p>May–October is peak. Shoulder months are quieter. Many Traverse City and southwest rooms stay open year-round: confirm winter hours on each listing.</p>
       </div>
       <div class="tip-item">
         <h3>Stay on one map</h3>
@@ -340,13 +340,13 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
   <div class="section-header reveal">
     <div class="section-tag">Tour by Region</div>
     <h2 class="section-title">Where to run a Michigan wine tour</h2>
-    <p class="section-subtitle">Each block links to a trail or region guide — plus the winery directory for that area.</p>
+    <p class="section-subtitle">Each block links to a trail or region guide: plus the winery directory for that area.</p>
   </div>
   <div class="region-grid reveal">
     <article class="region-card" style="--accent:var(--omp);">
       <div class="rc-tag">Traverse City · Old Mission</div>
       <h3>Old Mission Peninsula wine tours</h3>
-      <p>A compact M-37 spine between Grand Traverse Bay’s arms — ideal first-timers’ loop of 3–4 stops with bay views and Riesling-forward flights. Base in Traverse City.</p>
+      <p>A compact M-37 spine between Grand Traverse Bay’s arms: ideal first-timers’ loop of 3–4 stops with bay views and Riesling-forward flights. Base in Traverse City.</p>
       <div class="rc-links">
         <a href="/wine-trails/old-mission">Old Mission trail</a>
         <a href="/directory?region=old-mission&amp;view=map">Directory map</a>
@@ -356,7 +356,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <article class="region-card" style="--accent:var(--lee);">
       <div class="rc-tag">Traverse City · Leelanau</div>
       <h3>Leelanau Peninsula wine tours</h3>
-      <p>Michigan’s densest trail — sparkling specialists, estate rooms, and Sleeping Bear nearby. Pick a north or south cluster rather than trying the whole peninsula in one day.</p>
+      <p>Michigan’s densest trail: sparkling specialists, estate rooms, and Sleeping Bear nearby. Pick a north or south cluster rather than trying the whole peninsula in one day.</p>
       <div class="rc-links">
         <a href="/wine-trails/leelanau">Leelanau trail</a>
         <a href="/directory?region=leelanau&amp;view=map">Directory map</a>
@@ -366,7 +366,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <article class="region-card" style="--accent:var(--lms);">
       <div class="rc-tag">Southwest Michigan</div>
       <h3>Lake Michigan Shore wine tours</h3>
-      <p>Warmer lakeshore AVA for Cabernet Franc and longer-season reds — Baroda, Buchanan, Berrien Springs, Paw Paw. Strong Chicago or Grand Rapids weekend base.</p>
+      <p>Warmer lakeshore AVA for Cabernet Franc and longer-season reds: Baroda, Buchanan, Berrien Springs, Paw Paw. Strong Chicago or Grand Rapids weekend base.</p>
       <div class="rc-links">
         <a href="/wine-trails/lake-michigan-shore">LMS trail</a>
         <a href="/fennville#lake-michigan-shore">LMS guide</a>
@@ -376,7 +376,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <article class="region-card" style="--accent:var(--fenn);">
       <div class="rc-tag">Fennville AVA</div>
       <h3>Fennville &amp; Saugatuck-area tours</h3>
-      <p>Nested AVA north of the broader LMS — sandy soils, whites, sparkling, and cider. Easy day from Holland or Saugatuck; continue south if you want LMS reds.</p>
+      <p>Nested AVA north of the broader LMS: sandy soils, whites, sparkling, and cider. Easy day from Holland or Saugatuck; continue south if you want LMS reds.</p>
       <div class="rc-links">
         <a href="/fennville">Fennville page</a>
         <a href="/directory?region=Fennville&amp;view=map">Directory map</a>
@@ -386,7 +386,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <article class="region-card" style="--accent:var(--pet);">
       <div class="rc-tag">Tip of the Mitt</div>
       <h3>Petoskey wine region tours</h3>
-      <p>Northern frontier tasting — cold-hardy hybrids, meaderies, and Up North scenery around Petoskey and Harbor Springs. Best as a vacation add-on, not a rushed day trip from Detroit.</p>
+      <p>Northern frontier tasting: cold-hardy hybrids, meaderies, and Up North scenery around Petoskey and Harbor Springs. Best as a vacation add-on, not a rushed day trip from Detroit.</p>
       <div class="rc-links">
         <a href="/wine-trails/petoskey">Petoskey trail</a>
         <a href="/directory?region=tip-of-the-mitt&amp;view=map">Directory map</a>
@@ -396,7 +396,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <article class="region-card" style="--accent:var(--forest);">
       <div class="rc-tag">More routes</div>
       <h3>River Raisin &amp; Upper Peninsula</h3>
-      <p>Southeast’s River Raisin trail suits Detroit / Ann Arbor day trips. The U.P. trail is a multi-day road trip, not a single afternoon — plan accordingly.</p>
+      <p>Southeast’s River Raisin trail suits Detroit / Ann Arbor day trips. The U.P. trail is a multi-day road trip, not a single afternoon: plan accordingly.</p>
       <div class="rc-links">
         <a href="/wine-trails/river-raisin">River Raisin</a>
         <a href="/wine-trails/upper-peninsula">U.P. trail</a>
@@ -428,7 +428,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
       </a>
       <a class="winery-tile" href="/wineries/black-star-farms-leelanau">
         <div class="wt-meta"><span class="wt-badge">Leelanau</span><span class="wt-city">Suttons Bay</span></div>
-        <h3>Black Star Farms — Leelanau</h3>
+        <h3>Black Star Farms: Leelanau</h3>
         <div class="wt-type">Estate campus · Wine &amp; spirits</div>
         <span class="wt-go">Winery page <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
       </a>
@@ -486,13 +486,13 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     </div>
     <div class="guided-grid reveal">
       <div class="guided-copy">
-        <p>For Old Mission and Leelanau, <a href="https://traversecitywinetour.com" target="_blank" rel="noopener">Traverse City Wine Tours</a> is the guided partner already featured across this site — hotel pickup, paced tastings, and private options for groups.</p>
+        <p>For Old Mission and Leelanau, <a href="https://traversecitywinetour.com" target="_blank" rel="noopener">Traverse City Wine Tours</a> is the guided partner already featured across this site: hotel pickup, paced tastings, and private options for groups.</p>
         <p>Elsewhere in Michigan, plan a self-guided day with a designated driver using the trail pages and <a href="/plan-your-visit">itineraries</a>. Tour operators interested in partnering can reach us through <a href="/advertise">Advertise</a>.</p>
       </div>
       <aside class="partner-box">
         <div class="pb-tag">Featured partner · Traverse City</div>
         <h3>Traverse City Wine Tours</h3>
-        <p>Guided Old Mission &amp; Leelanau experiences with transport handled. Details, availability, and booking live on their site — not invented here.</p>
+        <p>Guided Old Mission &amp; Leelanau experiences with transport handled. Details, availability, and booking live on their site: not invented here.</p>
         <div class="pb-actions">
           <a class="btn-primary" href="https://traversecitywinetour.com" target="_blank" rel="noopener">Visit partner site</a>
           <a class="btn-secondary" href="/plan-your-visit#tours">Trip planner tours section</a>
@@ -519,7 +519,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
     <div class="footer-grid">
       <div class="footer-brand">
         <div style="display:flex;flex-direction:column;">
-          <span class="logo-main" style="font-family:'Playfair Display',serif;font-weight:600;color:var(--cream);">Michigan Vineyards</span>
+          <span class="logo-main" style="font-family:'Inter', sans-serif;font-weight:600;color:var(--cream);">Michigan Vineyards</span>
           <span class="logo-sub" style="font-size:0.58rem;letter-spacing:0.28em;text-transform:uppercase;margin-top:2px;color:var(--gold);">Wine Country Guide</span>
         </div>
         <p>Your complete guide to Michigan wine country. Discover 192 wineries across 7 wine trails, plan vineyard tours, and explore the Great Lakes State.</p>

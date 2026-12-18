@@ -12,11 +12,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="stylesheet" href="/fonts/inter.css"/>
+
 <title>Michigan Vineyards — Explore Michigan Wine Country</title>
 <link rel="canonical" href="https://michiganvineyards.com/"/>
-<meta content="Your complete guide to Michigan wine country. Discover 192 wineries across 11 regions, plan vineyard tours, and explore the best of Michigan's wine trails." name="description"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<meta content="Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the best of Michigan's wine trails." name="description"/>
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -42,7 +42,7 @@
 }
 
 html { scroll-behavior: smooth; font-size: 17px; }
-body { font-family: 'Outfit', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; }
+body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; }
 svg { flex-shrink: 0; }
 
 /* ===================== TOP BAR ===================== */
@@ -81,20 +81,23 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   overflow: hidden;
 }
 .logo-icon::after {
-  content: '🍇';
-  font-size: 18px;
+  content: '';
   position: relative;
   z-index: 2;
+  width: 12px; height: 12px;
+  border: 2px solid var(--gold);
+  border-radius: 50% 0 50% 50%;
+  transform: rotate(-45deg);
 }
 .logo-text { display: flex; flex-direction: column; line-height: 1; }
-.logo-main {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.4rem; font-weight: 600;
+ .logo-main {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.4rem; font-weight: 700;
   color: var(--forest);
   letter-spacing: -0.01em;
 }
 .logo-sub {
-  font-family: 'Outfit', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.58rem;
   letter-spacing: 0.28em;
   text-transform: uppercase;
@@ -126,13 +129,14 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 
 /* ===================== HERO ===================== */
 .hero {
-  position: relative; min-height: 94vh;
-  display: flex; align-items: center; justify-content: center;
-  text-align: center; overflow: hidden;
+  position: relative; min-height: 88vh;
+  display: flex; align-items: flex-end; justify-content: flex-start;
+  text-align: left; overflow: hidden;
+  padding: 0 0 72px;
 }
 .hero-bg {
   position: absolute; inset: 0;
-  background: linear-gradient(160deg, rgba(15,36,25,0.82) 0%, rgba(27,58,45,0.75) 25%, rgba(42,59,45,0.7) 45%, rgba(61,42,26,0.75) 70%, rgba(44,36,32,0.85) 100%), url('https://images.unsplash.com/photo-1560493676-04071c5f467b?w=1600&h=900&fit=crop&q=80') center/cover no-repeat;
+  background: linear-gradient(105deg, rgba(15,36,25,0.88) 0%, rgba(27,58,45,0.72) 42%, rgba(15,36,25,0.45) 100%), url('/images/site/hero-old-mission.jpg') center/cover no-repeat;
 }
 .hero-bg::before {
   content: ''; position: absolute; inset: 0;
@@ -178,42 +182,44 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 
 .hero-content {
   position: relative; z-index: 2;
-  max-width: 920px; padding: 0 40px;
+  max-width: 640px; padding: 0 48px 24px;
 }
 .hero-tag {
-  display: inline-flex; align-items: center; gap: 16px;
-  font-size: 0.68rem; letter-spacing: 0.35em; text-transform: uppercase;
-  color: var(--gold); margin-bottom: 32px;
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 18px; font-weight: 600;
   opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
 }
-.hero-tag::before, .hero-tag::after {
-  content: ''; width: 55px; height: 1px;
-  background: var(--gold); opacity: 0.5;
+.hero-tag::before {
+  content: ''; width: 28px; height: 2px;
+  background: var(--gold); opacity: 0.8;
 }
+.hero-tag::after { display: none; }
 .hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2.6rem, 5.5vw, 4.2rem);
-  font-weight: 500; line-height: 1.1;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 800; line-height: 1.12;
   color: var(--cream);
+  letter-spacing: -0.02em;
   opacity: 0; animation: fadeUp 0.8s 0.4s forwards;
 }
-.hero h1 em { font-style: italic; color: var(--gold-light); }
+.hero h1 em { font-style: normal; color: var(--gold-light); font-weight: 800; }
 .hero-desc {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
-  line-height: 1.7; color: rgba(245,240,232,0.65);
-  margin-top: 24px; max-width: 640px;
-  margin-left: auto; margin-right: auto;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  line-height: 1.65; color: rgba(245,240,232,0.78);
+  margin-top: 18px; max-width: 520px;
+  margin-left: 0; margin-right: 0; font-weight: 400;
   opacity: 0; animation: fadeUp 0.8s 0.6s forwards;
 }
 .hero-buttons {
-  display: flex; gap: 16px; justify-content: center;
-  margin-top: 40px; flex-wrap: wrap;
+  display: flex; gap: 12px; justify-content: flex-start;
+  margin-top: 28px; flex-wrap: wrap;
   opacity: 0; animation: fadeUp 0.8s 0.8s forwards;
 }
 .hero-scroll {
-  position: absolute; bottom: 36px; left: 0; right: 0; z-index: 2;
-  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  position: absolute; bottom: 28px; left: 48px; right: auto; z-index: 2;
+  display: flex; flex-direction: row; align-items: center; gap: 10px;
   text-decoration: none;
   opacity: 0; animation: fadeUp 0.8s 1.2s forwards;
 }
@@ -227,7 +233,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .btn-primary {
   display: inline-flex; align-items: center; gap: 8px;
   background: var(--gold); color: var(--forest-deep);
-  padding: 16px 36px; font-family: 'Outfit', sans-serif;
+  padding: 16px 36px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 600;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border: none; cursor: pointer;
@@ -237,7 +243,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .btn-outline {
   display: inline-flex; align-items: center; gap: 8px;
   background: transparent; color: var(--cream);
-  padding: 16px 36px; font-family: 'Outfit', sans-serif;
+  padding: 16px 36px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 500;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border: 1px solid rgba(245,240,232,0.25);
@@ -247,7 +253,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .btn-forest {
   display: inline-flex; align-items: center; gap: 8px;
   background: var(--forest); color: var(--cream);
-  padding: 16px 36px; font-family: 'Outfit', sans-serif;
+  padding: 16px 36px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 500;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border-radius: 4px;
@@ -257,7 +263,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .btn-outline-dark {
   display: inline-flex; align-items: center; gap: 8px;
   background: transparent; color: var(--forest);
-  padding: 14px 32px; font-family: 'Outfit', sans-serif;
+  padding: 14px 32px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 500;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border: 1px solid var(--forest);
@@ -272,9 +278,9 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   text-transform: uppercase; color: var(--gold-warm); margin-bottom: 16px;
 }
 .section-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(1.9rem, 3.2vw, 2.8rem);
-  font-weight: 500; color: var(--forest); line-height: 1.15;
+  font-weight: 700; color: var(--forest); line-height: 1.15;
 }
 .section-divider {
   width: 60px; height: 1.5px;
@@ -282,7 +288,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   margin: 20px auto 0;
 }
 .section-desc {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.12rem; line-height: 1.65; color: var(--text-light);
   margin-top: 16px; max-width: 560px;
   margin-left: auto; margin-right: auto;
@@ -306,7 +312,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   background: rgba(27,58,45,0.1);
 }
 .stat-number {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 2.4rem; font-weight: 500;
   color: var(--forest); line-height: 1;
 }
@@ -331,7 +337,8 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   transition: transform 0.4s;
 }
 .region-card:hover { transform: translateY(-3px); }
-.region-card.featured { grid-column: span 2; height: 380px; }
+.region-card.featured { grid-column: span 2; height: 400px; }
+.region-card:not(.featured) { height: 280px; }
 .region-card-bg {
   position: absolute; inset: 0;
   background-size: cover; background-position: center;
@@ -349,13 +356,13 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   text-transform: uppercase; color: var(--gold); margin-bottom: 10px;
 }
 .region-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.6rem; font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.6rem; font-weight: 700;
   color: var(--cream); margin-bottom: 8px;
 }
 .region-card.featured .region-name { font-size: 2rem; }
 .region-desc {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.95rem; line-height: 1.6;
   color: rgba(245,240,232,0.6); margin-bottom: 16px;
   max-width: 400px;
@@ -377,23 +384,23 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 
 /* Region-specific overlays */
 .region-old-mission .region-card-bg {
-  background: url('https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&h=500&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/old-mission-2.webp') center/cover no-repeat;
 }
 .region-old-mission::before {
   content: ''; position: absolute; inset: 0; z-index: 1;
   background: radial-gradient(ellipse at 30% 30%, rgba(201,169,110,0.12) 0%, transparent 60%);
 }
 .region-leelanau .region-card-bg {
-  background: url('https://images.unsplash.com/photo-1464638681273-0962e9b53566?w=800&h=500&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/leelanau-1.webp') center/cover no-repeat;
 }
 .region-lake-mi .region-card-bg {
-  background: url('https://images.unsplash.com/photo-1507434965515-61970f2bd7c6?w=800&h=500&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/lake-michigan-shore-1.webp') center/cover no-repeat;
 }
 .region-fennville .region-card-bg {
-  background: url('https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?w=800&h=500&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/fennville-1.webp') center/cover no-repeat;
 }
 .region-southeast .region-card-bg {
-  background: url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=500&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/southeast-michigan-1.webp') center/cover no-repeat;
 }
 
 /* ===================== FEATURED WINERIES ===================== */
@@ -402,6 +409,11 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .winery-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
 }
+.winery-card.lead {
+  grid-column: span 2;
+}
+.winery-card.lead .winery-img { height: 280px; }
+.winery-card.lead .winery-name { font-size: 1.35rem; }
 .winery-card {
   background: var(--white); border-radius: 8px; overflow: hidden;
   transition: transform 0.3s, box-shadow 0.3s;
@@ -434,7 +446,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .winery-info { padding: 28px; }
 .winery-name {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.2rem; font-weight: 600;
   color: var(--forest); margin-bottom: 6px;
 }
@@ -547,8 +559,8 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .exp-icon svg { color: var(--gold-light); }
 .exp-card h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.15rem; font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.15rem; font-weight: 700;
   color: var(--forest); margin-bottom: 10px;
 }
 .exp-card p {
@@ -567,14 +579,14 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .quote-content { position: relative; z-index: 2; max-width: 800px; margin: 0 auto; }
 .quote-mark {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 5rem; color: var(--gold); opacity: 0.3;
   line-height: 0.5; margin-bottom: 16px;
 }
 .quote-text {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(1.2rem, 2.2vw, 1.65rem);
-  font-style: italic; line-height: 1.7; color: var(--cream);
+  font-style: normal; line-height: 1.7; color: var(--cream);
 }
 .quote-attr {
   margin-top: 28px; font-size: 0.82rem;
@@ -609,13 +621,13 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   margin-bottom: 20px;
 }
 .seasonal-content h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(1.6rem, 2.5vw, 2.2rem);
-  font-weight: 500; color: var(--cream);
+  font-weight: 700; color: var(--cream);
   line-height: 1.2; margin-bottom: 16px;
 }
 .seasonal-content p {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.1rem; line-height: 1.65;
   color: rgba(245,240,232,0.65);
   margin-bottom: 28px;
@@ -638,12 +650,12 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   backdrop-filter: blur(8px);
 }
 .seasonal-stat-card h4 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.1rem; color: var(--cream);
   margin-bottom: 4px;
 }
 .seasonal-stat-card p {
-  font-family: 'Outfit', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.82rem; color: rgba(245,240,232,0.5);
   margin-bottom: 0;
   line-height: 1.5;
@@ -679,7 +691,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   text-transform: uppercase; color: var(--gold-warm); margin-bottom: 10px;
 }
 .journal-card h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.1rem; font-weight: 600;
   color: var(--forest); margin-bottom: 10px; line-height: 1.35;
 }
@@ -699,12 +711,12 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .newsletter-inner { max-width: 600px; margin: 0 auto; }
 .newsletter h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.9rem; font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.9rem; font-weight: 700;
   color: var(--cream); margin-bottom: 12px;
 }
 .newsletter p {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.12rem; color: rgba(245,240,232,0.6);
   margin-bottom: 32px; line-height: 1.6;
 }
@@ -713,7 +725,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   flex: 1; padding: 15px 20px;
   border: 1px solid rgba(201,169,110,0.2);
   background: rgba(255,255,255,0.06);
-  color: var(--cream); font-family: 'Outfit', sans-serif;
+  color: var(--cream); font-family: 'Inter', sans-serif;
   font-size: 0.88rem; border-radius: 4px; outline: none;
   transition: border-color 0.3s;
 }
@@ -721,7 +733,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .newsletter-form input:focus { border-color: var(--gold); }
 .newsletter-form button {
   padding: 15px 28px; background: var(--gold);
-  color: var(--forest-deep); font-family: 'Outfit', sans-serif;
+  color: var(--forest-deep); font-family: 'Inter', sans-serif;
   font-size: 0.78rem; font-weight: 600;
   letter-spacing: 0.08em; text-transform: uppercase;
   border: none; border-radius: 4px; cursor: pointer;
@@ -782,19 +794,19 @@ footer {
 
 /* Placeholder image backgrounds */
 .img-vineyard-1 {
-  background: url('https://images.unsplash.com/photo-1474722883778-792e7990302f?w=600&h=400&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/old-mission-3.webp') center/cover no-repeat;
 }
 .img-vineyard-2 {
-  background: url('https://images.unsplash.com/photo-1528823872057-9c018a7a7553?w=600&h=400&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/leelanau-2.webp') center/cover no-repeat;
 }
 .img-vineyard-3 {
-  background: url('https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=600&h=400&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/tip-of-the-mitt-1.webp') center/cover no-repeat;
 }
 .img-vineyard-4 {
-  background: url('https://images.unsplash.com/photo-1567696911980-2eed69a46042?w=600&h=400&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/regions/lake-michigan-shore-2.webp') center/cover no-repeat;
 }
 .img-vineyard-5 {
-  background: url('https://images.unsplash.com/photo-1504279577054-acfeccf8fc52?w=600&h=400&fit=crop&q=80') center/cover no-repeat;
+  background: url('/images/site/sleeping-bear.jpg') center/cover no-repeat;
 }
 
 /* ===================== RESPONSIVE ===================== */
@@ -822,7 +834,10 @@ footer {
   }
   .nav-links.show { display: flex; }
   .nav-toggle { display: block; }
-  .hero { min-height: 80vh; }
+  .hero { min-height: 78vh; padding-bottom: 56px; }
+  .hero-content { padding: 0 24px 16px; max-width: 100%; }
+  .hero-scroll { left: 24px; }
+  .winery-card.lead { grid-column: span 1; }
   .stats-inner { grid-template-columns: 1fr 1fr; }
   .stat-item::after { display: none !important; }
   .regions-grid { grid-template-columns: 1fr; }
@@ -835,7 +850,8 @@ footer {
   .newsletter-form { flex-direction: column; }
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
-  .hero-buttons { flex-direction: column; align-items: center; }
+  .hero-buttons { flex-direction: column; align-items: flex-start; }
+  .hero-vine-left, .hero-vine-right { display: none; }
   .seasonal-inner { padding: 36px 28px; }
   .map-content .section-tag,
   .map-content .section-title { text-align: center; }
@@ -845,15 +861,15 @@ footer {
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="MichiganVineyards.com"/>
 <meta property="og:title" content="Michigan Vineyards — Explore Michigan Wine Country"/>
-<meta property="og:description" content="Your complete guide to Michigan wine country. Discover 192 wineries across 11 regions, plan vineyard tours, and explore the best of Michigan's wine trails."/>
+<meta property="og:description" content="Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the best of Michigan's wine trails."/>
 <meta property="og:url" content="https://michiganvineyards.com/"/>
-<meta property="og:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta property="og:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Michigan Vineyards — Explore Michigan Wine Country"/>
-<meta name="twitter:description" content="Your complete guide to Michigan wine country. Discover 192 wineries across 11 regions, plan vineyard tours, and explore the best of Michigan's wine trails."/>
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta name="twitter:description" content="Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the best of Michigan's wine trails."/>
+<meta name="twitter:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -920,19 +936,19 @@ footer {
   <div class="hero-vine-right"></div>
 </div>
 <div class="hero-content">
-  <div class="hero-tag">Michigan Wine Country</div>
-  <h1>Discover the Vineyards<br/>of the <em>Great Lakes State</em></h1>
-  <p class="hero-desc">From the sun-drenched peninsulas of Traverse City to the rolling shores of Southwest Michigan — your guide to every winery, trail, and tasting room across the state.</p>
+  <div class="hero-tag">Michigan wine country</div>
+  <h1>Michigan wineries,<br/>trails, and tasting rooms</h1>
+  <p class="hero-desc">Plan a trip across Old Mission, Leelanau, Lake Michigan Shore, and the rest of the state. Hours, maps, and what to expect before you go.</p>
   <div class="hero-buttons">
     <a class="btn-primary" href="/regions">
-      Explore Regions
+      Browse regions
       <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </a>
-    <a class="btn-outline" href="/directory">Browse All Wineries</a>
+    <a class="btn-outline" href="/directory">All wineries</a>
   </div>
 </div>
 <a class="hero-scroll" href="#regions">
-  <span>Scroll to Explore</span>
+  <span>Regions</span>
   <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
 </a>
 </section>
@@ -1044,11 +1060,11 @@ footer {
     <div class="section-tag">Featured Wineries</div>
     <h2 class="section-title">Iconic Michigan Vineyards</h2>
     <div class="section-divider"></div>
-    <p class="section-desc">From pioneering estates to hidden gems, these wineries define Michigan wine country.</p>
+    <p class="section-desc">From pioneering estates to smaller tasting rooms, these wineries define Michigan wine country.</p>
   </div>
   <div class="winery-grid">
     <!-- Winery 1 -->
-    <a class="winery-card" href="/wineries/chateau-grand-traverse">
+    <a class="winery-card lead" href="/wineries/chateau-grand-traverse">
       <div class="winery-img">
         <div class="winery-img-inner img-vineyard-1"></div>
         <span class="winery-badge">Pioneer</span>
@@ -1132,7 +1148,7 @@ footer {
   <div class="map-content">
     <div class="section-tag">Interactive Map</div>
     <h2 class="section-title">Michigan Wineries Map</h2>
-    <p class="map-text">See every tasting room on one statewide map — Old Mission, Leelanau, Lake Michigan Shore, Fennville, Tip of the Mitt, and more. Tap a pin for hours, grapes, and the full winery page.</p>
+    <p class="map-text">See every tasting room on one statewide map: Old Mission, Leelanau, Lake Michigan Shore, Fennville, Tip of the Mitt, and more. Tap a pin for hours, grapes, and the full winery page.</p>
     <ul class="map-regions-list">
       <li><span class="dot" style="background:#8B5E3C;"></span> Old Mission Peninsula <span class="count">11</span></li>
       <li><span class="dot" style="background:#3A6B4A;"></span> Leelanau Peninsula <span class="count">33</span></li>
@@ -1166,7 +1182,7 @@ footer {
         <circle cx="152" cy="268" r="7" fill="#C9A96E"/><!-- Fennville / LMS -->
         <circle cx="198" cy="288" r="5.5" fill="#D4BC8B"/><!-- Southeast -->
         <circle cx="98" cy="98" r="5" fill="#D4BC8B"/><!-- UP -->
-        <text x="160" y="338" text-anchor="middle" font-family="Outfit,sans-serif" font-size="11" letter-spacing="0.12em" fill="#1B3A2D" opacity="0.7">OPEN INTERACTIVE MAP</text>
+        <text x="160" y="338" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" letter-spacing="0.12em" fill="#1B3A2D" opacity="0.7">OPEN INTERACTIVE MAP</text>
       </svg>
     </div>
   </a>
@@ -1194,7 +1210,7 @@ footer {
         <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 7h7l-5.5 4.5 2 7L12 16l-6.5 4.5 2-7L2 9h7z"/></svg>
       </div>
       <h3>Guided Tours</h3>
-      <p>Book curated wine tours with local experts who know the hidden gems and best routes.</p>
+      <p>Book selected wine tours with local experts who know the smaller tasting rooms and best routes.</p>
     </div>
     <div class="exp-card">
       <div class="exp-icon">
@@ -1219,7 +1235,7 @@ footer {
 <div class="quote-content">
   <div class="quote-mark">"</div>
   <p class="quote-text">Michigan sits at the same latitude as some of Europe's most celebrated wine regions. The Great Lakes create a microclimate that extends our growing season and gives our wines a complexity that surprises even the most seasoned oenophiles.</p>
-  <div class="quote-attr">— Michigan Wine Collaborative</div>
+  <div class="quote-attr"> -  Michigan Wine Collaborative</div>
 </div>
 </section>
 
@@ -1232,7 +1248,7 @@ footer {
       Winter 2026
     </div>
     <h2>Ice Wine Season Has Arrived</h2>
-    <p>Michigan is one of the few places in the world that produces true ice wine — grapes harvested frozen on the vine in the depths of winter, creating a rare and exquisite dessert wine.</p>
+    <p>Michigan is one of the few places in the world that produces true ice wine: grapes harvested frozen on the vine in the depths of winter, creating a rare and exquisite dessert wine.</p>
     <ul class="seasonal-features">
       <li>
         <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>
@@ -1250,15 +1266,15 @@ footer {
   </div>
   <div class="seasonal-visual">
     <div class="seasonal-stat-card">
-      <h4>🍷 What Makes Michigan Ice Wine Special</h4>
+      <h4>What makes Michigan ice wine special</h4>
       <p>Grapes are left on the vine until temperatures drop below 17°F (-8°C), concentrating sugars and flavors into an intensely sweet, balanced dessert wine.</p>
     </div>
     <div class="seasonal-stat-card">
-      <h4>📍 Where to Taste</h4>
+      <h4>Where to taste</h4>
       <p>Old Mission and Leelanau Peninsula wineries offer limited-release ice wines each winter. Many sell out within weeks of bottling.</p>
     </div>
     <div class="seasonal-stat-card">
-      <h4>🗓️ Best Time to Visit</h4>
+      <h4>Best time to visit</h4>
       <p>January through March for ice wine harvest events. Many wineries host special tastings and vineyard tours during this season.</p>
     </div>
   </div>
@@ -1282,7 +1298,7 @@ footer {
       <div class="journal-card-body">
         <div class="journal-card-cat">Wine Guide</div>
         <h3>Michigan Wine Grapes: Riesling, Chardonnay, Reds &amp; Fruit Wines</h3>
-        <p>What Michigan is known for in the glass — whites, reds, sparkling, fruit wines, and where to taste them by region.</p>
+        <p>What Michigan is known for in the glass: whites, reds, sparkling, fruit wines, and where to taste them by region.</p>
         <div class="journal-card-meta">
           <span>11 min read</span>
           <span>·</span>
@@ -1334,7 +1350,8 @@ footer {
 <section class="newsletter">
 <div class="newsletter-inner">
   <h2>Stay Connected to Michigan Wine Country</h2>
-  <p>Weekly updates on new wines, seasonal events, winery openings, and curated guides from every corner of the state.</p>
+
+  <p>Weekly updates on new wines, seasonal events, winery openings, and selected guides from every corner of the state.</p>
   <form class="newsletter-form" data-form-type="newsletter" data-success-message="You're on the list. Thanks for signing up.">
     <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address"/>
     <button type="submit">Subscribe</button>
@@ -1351,7 +1368,7 @@ footer {
         <span class="logo-main">Michigan Vineyards</span>
         <span class="logo-sub" style="color:var(--gold);">Wine Country Guide</span>
       </div>
-      <p>Your complete guide to Michigan wine country. Discover 192 wineries across 11 regions, plan vineyard tours, and explore the best of the Great Lakes State.</p>
+      <p>Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the best of the Great Lakes State.</p>
     </div>
     <div class="footer-col">
       <h4>Regions</h4>

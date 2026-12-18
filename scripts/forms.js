@@ -112,7 +112,7 @@
         (type === 'newsletter'
           ? "You're on the list. Thanks for signing up."
           : type === 'claim'
-            ? "Thanks — we'll review your request and get back to you soon."
+            ? "Thanks: we'll review your request and get back to you soon."
             : 'Thanks. Your message was sent.');
 
       const successTarget = form.getAttribute('data-success-target');
@@ -146,8 +146,8 @@
     style.textContent = `
 #mvClaimOverlay{position:fixed;inset:0;background:rgba(20,30,24,.55);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;}
 #mvClaimOverlay.active{display:flex;}
-#mvClaimOverlay .mv-claim-modal{background:#fff;max-width:480px;width:100%;border-radius:10px;padding:28px 24px;box-shadow:0 20px 60px rgba(0,0,0,.2);font-family:Outfit,system-ui,sans-serif;color:#1b3a2d;max-height:90vh;overflow:auto;}
-#mvClaimOverlay h2{margin:0 0 6px;font-size:1.35rem;font-family:Cormorant Garamond,Georgia,serif;}
+#mvClaimOverlay .mv-claim-modal{background:#fff;max-width:480px;width:100%;border-radius:10px;padding:28px 24px;box-shadow:0 20px 60px rgba(0,0,0,.2);font-family:'Inter',system-ui,sans-serif;color:#1b3a2d;max-height:90vh;overflow:auto;}
+#mvClaimOverlay h2{margin:0 0 6px;font-size:1.35rem;font-family:'Inter',system-ui,sans-serif;}
 #mvClaimOverlay .mv-sub{margin:0 0 18px;color:#7a7068;font-size:.88rem;}
 #mvClaimOverlay label{display:block;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#7a7068;margin:0 0 6px;}
 #mvClaimOverlay .mv-field{margin-bottom:14px;}
@@ -166,7 +166,7 @@
   <button type="button" class="mv-close" aria-label="Close">&times;</button>
   <h2 id="mvClaimTitle">Claim this listing</h2>
   <p class="mv-sub">Tell us who you are and what needs updating. We'll verify and follow up.</p>
-  <form data-form-type="claim" data-success-message="Thanks — we'll review your request and get back to you soon.">
+  <form data-form-type="claim" data-success-message="Thanks: we'll review your request and get back to you soon.">
     <input type="hidden" name="winery" value="">
     <div class="mv-field"><label for="mvClaimName">Your name</label><input id="mvClaimName" name="name" required autocomplete="name"></div>
     <div class="mv-field"><label for="mvClaimRole">Your role</label>

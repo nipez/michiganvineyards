@@ -12,13 +12,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="stylesheet" href="/fonts/inter.css"/>
+
 <title>Michigan Wine Regions & AVAs | MichiganVineyards.com</title>
 <link rel="canonical" href="https://michiganvineyards.com/regions"/>
 <meta content="Explore Michigan's 11 wine regions including Old Mission Peninsula, Leelanau Peninsula, Lake Michigan Shore, Fennville, Tip of the Mitt, and more. Compare regions, plan your visit." name="description"/>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -51,7 +51,7 @@
 
 html { scroll-behavior: smooth; font-size: 17px; }
 .region-deep-card, .more-region-card { scroll-margin-top: 96px; }
-body { font-family: 'Outfit', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; }
+body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; }
 svg { flex-shrink: 0; }
 
 /* ===================== TOP BAR ===================== */
@@ -87,15 +87,15 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
 }
-.logo-icon::after { content: '🍇'; font-size: 18px; }
+.logo-icon::after { content: ''; font-size: 18px; }
 .logo-text { display: flex; flex-direction: column; line-height: 1; }
 .logo-main {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.4rem; font-weight: 600;
   color: var(--forest); letter-spacing: -0.01em;
 }
 .logo-sub {
-  font-family: 'Outfit', sans-serif; font-size: 0.58rem;
+  font-family: 'Inter', sans-serif; font-size: 0.58rem;
   letter-spacing: 0.28em; text-transform: uppercase;
   color: var(--gold-warm); margin-top: 2px;
 }
@@ -157,14 +157,14 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   content: ''; width: 40px; height: 1px; background: var(--gold); opacity: 0.5;
 }
 .page-hero h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(2.2rem, 4.5vw, 3.4rem);
-  font-weight: 500; line-height: 1.12; color: var(--cream);
+  font-weight: 800; line-height: 1.12; color: var(--cream);
   opacity: 0; animation: fadeUp 0.7s 0.3s forwards;
 }
-.page-hero h1 em { font-style: italic; color: var(--gold-light); }
+.page-hero h1 em { font-style: normal; color: var(--gold-light); font-weight: 700; }
 .page-hero-desc {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(1rem, 1.6vw, 1.2rem);
   line-height: 1.7; color: rgba(245,240,232,0.65);
   margin-top: 18px; max-width: 600px;
@@ -201,8 +201,8 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 /* Interactive Michigan Map */
 .map-container { position: relative; }
 .map-container h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.3rem; font-weight: 500; color: var(--forest);
+  font-family: 'Inter', sans-serif;
+  font-size: 1.3rem; font-weight: 700; color: var(--forest);
   margin-bottom: 20px;
 }
 #michiganMap {
@@ -215,7 +215,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 .leaflet-popup-content-wrapper {
   border-radius: 10px !important;
   box-shadow: 0 8px 30px rgba(27,58,45,0.15) !important;
-  font-family: 'Outfit', sans-serif !important;
+  font-family: 'Inter', sans-serif !important;
   padding: 0 !important;
 }
 .leaflet-popup-content {
@@ -229,7 +229,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   padding: 16px 20px;
 }
 .region-popup h4 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1rem;
   font-weight: 600;
   color: var(--forest);
@@ -257,7 +257,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .region-popup a:hover { text-decoration: underline; }
 .region-marker-label {
-  font-family: 'Outfit', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: 11px;
   letter-spacing: 0.04em;
@@ -276,7 +276,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   color: var(--gold-warm); margin-bottom: 14px;
 }
 .overview-intro-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.8rem; font-weight: 500; color: var(--forest);
   line-height: 1.2; margin-bottom: 20px;
 }
@@ -294,7 +294,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   border: 1px solid rgba(27,58,45,0.04);
 }
 .overview-stat-number {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.8rem; font-weight: 500; color: var(--forest);
   line-height: 1;
 }
@@ -323,9 +323,9 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   text-transform: uppercase; color: var(--gold-warm); margin-bottom: 16px;
 }
 .section-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(1.8rem, 3vw, 2.6rem);
-  font-weight: 500; color: var(--forest); line-height: 1.15;
+  font-weight: 700; color: var(--forest); line-height: 1.15;
 }
 .section-divider {
   width: 60px; height: 1.5px;
@@ -333,7 +333,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   margin: 20px auto 0;
 }
 .section-desc {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.1rem; line-height: 1.65; color: var(--text-light);
   margin-top: 14px; max-width: 540px;
   margin-left: auto; margin-right: auto;
@@ -382,7 +382,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .region-deep-number {
   position: absolute; bottom: 24px; right: 28px; z-index: 2;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 5rem; font-weight: 700;
   color: rgba(255,255,255,0.08);
   line-height: 1;
@@ -397,7 +397,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   margin-bottom: 12px;
 }
 .region-deep-name {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.7rem; font-weight: 600;
   color: var(--forest); line-height: 1.2;
   margin-bottom: 14px;
@@ -537,7 +537,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   display: block;
 }
 .choose-card h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.15rem; font-weight: 600;
   color: var(--forest); margin-bottom: 12px;
 }
@@ -583,13 +583,13 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .cta-banner-content { position: relative; z-index: 2; }
 .cta-banner-content h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(1.6rem, 2.5vw, 2.2rem);
-  font-weight: 500; color: var(--cream);
+  font-weight: 700; color: var(--cream);
   margin-bottom: 14px;
 }
 .cta-banner-content p {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.12rem; line-height: 1.6;
   color: rgba(245,240,232,0.6);
   max-width: 520px; margin: 0 auto 32px;
@@ -604,11 +604,11 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
 }
 .newsletter-inner { max-width: 600px; margin: 0 auto; }
 .newsletter h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.9rem; font-weight: 500; color: var(--cream); margin-bottom: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.9rem; font-weight: 700; color: var(--cream); margin-bottom: 12px;
 }
 .newsletter p {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.1rem; color: rgba(245,240,232,0.6);
   margin-bottom: 32px; line-height: 1.6;
 }
@@ -617,14 +617,14 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   flex: 1; padding: 15px 20px;
   border: 1px solid rgba(201,169,110,0.2);
   background: rgba(255,255,255,0.06);
-  color: var(--cream); font-family: 'Outfit', sans-serif;
+  color: var(--cream); font-family: 'Inter', sans-serif;
   font-size: 0.88rem; border-radius: 4px; outline: none;
 }
 .newsletter-form input::placeholder { color: rgba(245,240,232,0.35); }
 .newsletter-form input:focus { border-color: var(--gold); }
 .newsletter-form button {
   padding: 15px 28px; background: var(--gold);
-  color: var(--forest-deep); font-family: 'Outfit', sans-serif;
+  color: var(--forest-deep); font-family: 'Inter', sans-serif;
   font-size: 0.78rem; font-weight: 600;
   letter-spacing: 0.08em; text-transform: uppercase;
   border: none; border-radius: 4px; cursor: pointer;
@@ -674,7 +674,7 @@ footer {
 .btn-primary {
   display: inline-flex; align-items: center; gap: 8px;
   background: var(--gold); color: var(--forest-deep);
-  padding: 16px 36px; font-family: 'Outfit', sans-serif;
+  padding: 16px 36px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 600;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border: none; cursor: pointer;
@@ -684,7 +684,7 @@ footer {
 .btn-outline {
   display: inline-flex; align-items: center; gap: 8px;
   background: transparent; color: var(--cream);
-  padding: 16px 36px; font-family: 'Outfit', sans-serif;
+  padding: 16px 36px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 500;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border: 1px solid rgba(245,240,232,0.25);
@@ -694,7 +694,7 @@ footer {
 .btn-outline-dark {
   display: inline-flex; align-items: center; gap: 8px;
   background: transparent; color: var(--forest);
-  padding: 14px 32px; font-family: 'Outfit', sans-serif;
+  padding: 14px 32px; font-family: 'Inter', sans-serif;
   font-size: 0.82rem; font-weight: 500;
   letter-spacing: 0.08em; text-transform: uppercase;
   text-decoration: none; border: 1px solid var(--forest);
@@ -754,13 +754,13 @@ footer {
 <meta property="og:title" content="Michigan Wine Regions & AVAs — 11 Wine Regions | MichiganVineyards.com"/>
 <meta property="og:description" content="Explore Michigan's 11 wine regions: Old Mission Peninsula, Leelanau, Lake Michigan Shore, Fennville, and more. Compare regions, discover wineries, plan your visit."/>
 <meta property="og:url" content="https://michiganvineyards.com/regions"/>
-<meta property="og:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta property="og:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Michigan Wine Regions & AVAs — 11 Wine Regions | MichiganVineyards.com"/>
 <meta name="twitter:description" content="Explore Michigan's 11 wine regions: Old Mission Peninsula, Leelanau, Lake Michigan Shore, Fennville, and more. Compare regions, discover wineries, plan your visit."/>
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&h=630&fit=crop&q=80"/>
+<meta name="twitter:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -827,7 +827,7 @@ footer {
 <div class="page-hero-content">
   <div class="page-hero-tag">Wine Regions</div>
   <h1>Five Distinct AVAs,<br>One <em>Extraordinary</em> State</h1>
-  <p class="page-hero-desc">From the northern peninsulas of Traverse City to the rolling vineyards of Southwest Michigan — each wine region offers a unique terroir, shaped by the Great Lakes and millions of years of glacial history.</p>
+  <p class="page-hero-desc">From the northern peninsulas of Traverse City to the rolling vineyards of Southwest Michigan: each wine region offers a unique terroir, shaped by the Great Lakes and millions of years of glacial history.</p>
 </div>
 </section>
 
@@ -844,7 +844,7 @@ footer {
   <!-- Michigan Map -->
   <div class="map-container">
     <h3>Michigan Wine Country at a Glance</h3>
-    <p style="font-size:.85rem;color:var(--text-light);margin:0 0 12px;line-height:1.5;">Region overview map — for every tasting-room pin, open the <a href="/michigan-wineries-map" style="color:var(--forest);font-weight:500;">interactive Michigan wineries map</a>.</p>
+    <p style="font-size:.85rem;color:var(--text-light);margin:0 0 12px;line-height:1.5;">Region overview map: for every tasting-room pin, open the <a href="/michigan-wineries-map" style="color:var(--forest);font-weight:500;">interactive Michigan wineries map</a>.</p>
     <div id="michiganMap"></div>
   </div>
 
@@ -852,7 +852,7 @@ footer {
   <div class="overview-content">
     <div class="overview-intro-tag">Michigan Wine Country</div>
     <h2 class="overview-intro-title">A Cool-Climate Powerhouse on the 45th Parallel</h2>
-    <p class="overview-intro-text">Michigan sits at the same latitude as Bordeaux and Piedmont. The Great Lakes create a unique microclimate — moderating temperatures, extending growing seasons, and producing wines with vibrant acidity and complexity that surprise even the most seasoned oenophiles.</p>
+    <p class="overview-intro-text">Michigan sits at the same latitude as Bordeaux and Piedmont. The Great Lakes create a unique microclimate: moderating temperatures, extending growing seasons, and producing wines with vibrant acidity and complexity that surprise even the most seasoned oenophiles.</p>
 
     <div class="overview-stats">
       <div class="overview-stat">
@@ -875,7 +875,7 @@ footer {
 
     <div class="overview-fact">
       <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="9" r="7"/><path d="M9 6v3l2 2"/></svg>
-      <span>Fennville was established in 1981 — the same year as Napa Valley, and only the 3rd AVA in the entire United States.</span>
+      <span>Fennville was established in 1981: the same year as Napa Valley, and only the 3rd AVA in the entire United States.</span>
     </div>
     <div class="overview-fact">
       <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9h12M9 3v12"/></svg>
@@ -887,7 +887,7 @@ footer {
     </div>
     <div class="overview-fact">
       <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 7h7l-5.5 4.5 2 7L12 16l-6.5 4.5 2-7L2 9h7z" transform="scale(0.75) translate(3,2)"/></svg>
-      <span>Michigan is one of the few U.S. states that produces authentic ice wine — grapes naturally frozen on the vine in winter.</span>
+      <span>Michigan is one of the few U.S. states that produces authentic ice wine: grapes naturally frozen on the vine in winter.</span>
     </div>
   </div>
 </div>
@@ -900,20 +900,20 @@ footer {
     <div class="section-tag">Explore Each Region</div>
     <h2 class="section-title">Michigan's Five Wine Appellations</h2>
     <div class="section-divider"></div>
-    <p class="section-desc">Each AVA has its own story — distinct soils, climate, grape varieties, and winemaking character.</p>
+    <p class="section-desc">Each AVA has its own story: distinct soils, climate, grape varieties, and winemaking character.</p>
   </div>
 
   <!-- 1. OLD MISSION PENINSULA -->
   <a class="region-deep-card" id="old-mission" href="/regions#old-mission">
     <div class="region-deep-visual">
-      <div class="region-deep-bg" style="background-image: url('https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=900&h=600&fit=crop&q=80'); background-color: #5A4030;"></div>
+      <div class="region-deep-bg" style="background-image: url('/images/regions/old-mission-2.webp'); background-color: #5A4030;"></div>
       <span class="region-deep-ava-badge" style="color: var(--old-mission);">Official AVA · Est. 1987</span>
       <span class="region-deep-number">01</span>
     </div>
     <div class="region-deep-info">
       <div class="region-deep-label" style="color: var(--old-mission);">Traverse City · Northern Michigan</div>
       <h3 class="region-deep-name">Old Mission Peninsula</h3>
-      <p class="region-deep-desc">A slender 18-mile finger of land stretching into Grand Traverse Bay, Old Mission sits directly on the 45th parallel. Founded in 1974 with Chateau Grand Traverse, this is where Michigan wine began. The peninsula's unique micro-climate — warmed by surrounding waters — produces Rieslings that rival the world's best.</p>
+      <p class="region-deep-desc">A slender 18-mile finger of land stretching into Grand Traverse Bay, Old Mission sits directly on the 45th parallel. Founded in 1974 with Chateau Grand Traverse, this is where Michigan wine began. The peninsula's unique micro-climate: warmed by surrounding waters: produces Rieslings that rival the world's best.</p>
       <div class="region-deep-meta">
         <div class="region-meta-item">
           <div class="region-meta-icon" style="background: rgba(139,94,60,0.1);">
@@ -970,14 +970,14 @@ footer {
   <!-- 2. LEELANAU PENINSULA -->
   <a class="region-deep-card" id="leelanau" href="/regions#leelanau">
     <div class="region-deep-visual">
-      <div class="region-deep-bg" style="background-image: url('https://images.unsplash.com/photo-1560493676-04071c5f467b?w=900&h=600&fit=crop&q=80'); background-color: #1A3020;"></div>
+      <div class="region-deep-bg" style="background-image: url('/images/regions/old-mission-1.webp'); background-color: #1A3020;"></div>
       <span class="region-deep-ava-badge" style="color: var(--leelanau);">Official AVA · Est. 1982</span>
       <span class="region-deep-number">02</span>
     </div>
     <div class="region-deep-info">
       <div class="region-deep-label" style="color: var(--leelanau);">Traverse City · Northern Michigan</div>
       <h3 class="region-deep-name">Leelanau Peninsula</h3>
-      <p class="region-deep-desc">Michigan's second AVA and its fastest-growing wine region. Leelanau is home to over 25 wineries, from iconic estates like Black Star Farms to sparkling wine specialists like L. Mawby. The region benefits from Lake Michigan, Grand Traverse Bay, and Lake Leelanau — a triple-lake effect that creates ideal growing conditions for aromatic whites and elegant cool-climate reds.</p>
+      <p class="region-deep-desc">Michigan's second AVA and its fastest-growing wine region. Leelanau is home to over 25 wineries, from iconic estates like Black Star Farms to sparkling wine specialists like L. Mawby. The region benefits from Lake Michigan, Grand Traverse Bay, and Lake Leelanau: a triple-lake effect that creates ideal growing conditions for aromatic whites and elegant cool-climate reds.</p>
       <div class="region-deep-meta">
         <div class="region-meta-item">
           <div class="region-meta-icon" style="background: rgba(58,107,74,0.1);">
@@ -1034,14 +1034,14 @@ footer {
   <!-- 3. LAKE MICHIGAN SHORE -->
   <a class="region-deep-card" id="lake-michigan-shore" href="/fennville#lake-michigan-shore">
     <div class="region-deep-visual">
-      <div class="region-deep-bg" style="background-image: url('https://images.unsplash.com/photo-1507434965515-61970f2bd7c6?w=900&h=600&fit=crop&q=80'); background-color: #1E2A3A;"></div>
+      <div class="region-deep-bg" style="background-image: url('/images/regions/lake-michigan-shore-1.webp'); background-color: #1E2A3A;"></div>
       <span class="region-deep-ava-badge" style="color: var(--lake-shore);">Official AVA · Est. 1983</span>
       <span class="region-deep-number">03</span>
     </div>
     <div class="region-deep-info">
       <div class="region-deep-label" style="color: var(--lake-shore);">Berrien & Van Buren Counties · Southwest Michigan</div>
       <h3 class="region-deep-name">Lake Michigan Shore</h3>
-      <p class="region-deep-desc">Michigan's largest AVA and the heart of Southwest Michigan wine country. With a growing season two weeks longer than the northern regions, this is where red wines truly shine. Home to St. Julian (Michigan's oldest winery, est. 1921), Round Barn, and Tabor Hill — the winery that sparked Michigan's vinifera revolution in 1971. Rolling glacial hills and moraine soils produce bold Cabernet Franc, Merlot, and even Syrah.</p>
+      <p class="region-deep-desc">Michigan's largest AVA and the heart of Southwest Michigan wine country. With a growing season two weeks longer than the northern regions, this is where red wines truly shine. Home to St. Julian (Michigan's oldest winery, est. 1921), Round Barn, and Tabor Hill: the winery that sparked Michigan's vinifera revolution in 1971. Rolling glacial hills and moraine soils produce bold Cabernet Franc, Merlot, and even Syrah.</p>
       <div class="region-deep-meta">
         <div class="region-meta-item">
           <div class="region-meta-icon" style="background: rgba(58,90,122,0.1);">
@@ -1098,14 +1098,14 @@ footer {
   <!-- 4. FENNVILLE -->
   <a class="region-deep-card" id="fennville" href="/fennville">
     <div class="region-deep-visual">
-      <div class="region-deep-bg" style="background-image: url('https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?w=900&h=600&fit=crop&q=80'); background-color: #3A2A3E;"></div>
+      <div class="region-deep-bg" style="background-image: url('/images/regions/fennville-1.webp'); background-color: #3A2A3E;"></div>
       <span class="region-deep-ava-badge" style="color: var(--fennville);">Official AVA · Est. 1981</span>
       <span class="region-deep-number">04</span>
     </div>
     <div class="region-deep-info">
       <div class="region-deep-label" style="color: var(--fennville);">Allegan County · West Michigan</div>
       <h3 class="region-deep-name">Fennville</h3>
-      <p class="region-deep-desc">Michigan's pioneering AVA — and only the third established in the entire United States, the same year as Napa Valley. Nestled within the larger Lake Michigan Shore AVA, Fennville is a small but historically significant region. Its sandy soils and cooler lake-moderated climate produce exceptional aromatic whites, sparkling wines, and fruit-forward hybrids. Fenn Valley Vineyards has anchored the region since 1973.</p>
+      <p class="region-deep-desc">Michigan's pioneering AVA: and only the third established in the entire United States, the same year as Napa Valley. Nestled within the larger Lake Michigan Shore AVA, Fennville is a small but historically significant region. Its sandy soils and cooler lake-moderated climate produce exceptional aromatic whites, sparkling wines, and fruit-forward hybrids. Fenn Valley Vineyards has anchored the region since 1973.</p>
       <div class="region-deep-meta">
         <div class="region-meta-item">
           <div class="region-meta-icon" style="background: rgba(106,74,122,0.1);">
@@ -1161,7 +1161,7 @@ footer {
   <!-- 5. TIP OF THE MITT -->
   <a class="region-deep-card" id="tip-of-the-mitt" href="/regions#tip-of-the-mitt">
     <div class="region-deep-visual">
-      <div class="region-deep-bg" style="background-image: url('https://images.unsplash.com/photo-1464638681273-0962e9b53566?w=900&h=600&fit=crop&q=80'); background-color: #2A3A28;"></div>
+      <div class="region-deep-bg" style="background-image: url('/images/regions/leelanau-1.webp'); background-color: #2A3A28;"></div>
       <span class="region-deep-ava-badge" style="color: var(--tip-mitt);">Official AVA · Est. 2016</span>
       <span class="region-deep-number">05</span>
     </div>
@@ -1358,37 +1358,37 @@ footer {
     <div class="section-tag">Beyond the Appellations</div>
     <h2 class="section-title">More Michigan Wine Regions</h2>
     <div class="section-divider"></div>
-    <p class="section-desc">Michigan's wine scene reaches well beyond its five official AVAs — from urban tasting rooms to cold-climate pioneers and farmhouse cideries.</p>
+    <p class="section-desc">Michigan's wine scene reaches well beyond its five official AVAs: from urban tasting rooms to cold-climate pioneers and farmhouse cideries.</p>
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:1100px;margin:44px auto 0;">
     <a id="southeast-michigan" href="/directory" class="more-region-card" style="display:block;text-decoration:none;color:var(--text);background:var(--cream);border-radius:12px;border-left:4px solid var(--gold);padding:26px 28px;transition:transform .25s,box-shadow .25s;scroll-margin-top:96px;">
       <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;margin-bottom:8px;">22 Wineries</div>
-      <h3 style="font-family:'Playfair Display',serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Southeast Michigan</h3>
+      <h3 style="font-family:'Inter', sans-serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Southeast Michigan</h3>
       <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">Urban wineries and tasting rooms near Detroit and Ann Arbor bringing wine country closer to the city.</p>
     </a>
     <a id="west-michigan" href="/directory" class="more-region-card" style="display:block;text-decoration:none;color:var(--text);background:var(--cream);border-radius:12px;border-left:4px solid var(--gold);padding:26px 28px;transition:transform .25s,box-shadow .25s;scroll-margin-top:96px;">
       <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;margin-bottom:8px;">16 Wineries</div>
-      <h3 style="font-family:'Playfair Display',serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">West Michigan</h3>
-      <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">From Grand Rapids to Ludington — craft wineries, cideries, and farm markets along the lakeshore.</p>
+      <h3 style="font-family:'Inter', sans-serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">West Michigan</h3>
+      <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">From Grand Rapids to Ludington: craft wineries, cideries, and farm markets along the lakeshore.</p>
     </a>
     <a id="central-michigan" href="/directory" class="more-region-card" style="display:block;text-decoration:none;color:var(--text);background:var(--cream);border-radius:12px;border-left:4px solid var(--gold);padding:26px 28px;transition:transform .25s,box-shadow .25s;scroll-margin-top:96px;">
       <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;margin-bottom:8px;">14 Wineries</div>
-      <h3 style="font-family:'Playfair Display',serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Central Michigan</h3>
+      <h3 style="font-family:'Inter', sans-serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Central Michigan</h3>
       <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">Boutique wineries, farmhouse cideries, and craft producers scattered across Michigan's heartland.</p>
     </a>
     <a id="upper-peninsula" href="/directory" class="more-region-card" style="display:block;text-decoration:none;color:var(--text);background:var(--cream);border-radius:12px;border-left:4px solid var(--gold);padding:26px 28px;transition:transform .25s,box-shadow .25s;scroll-margin-top:96px;">
       <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;margin-bottom:8px;">8 Wineries</div>
-      <h3 style="font-family:'Playfair Display',serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Upper Peninsula</h3>
+      <h3 style="font-family:'Inter', sans-serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Upper Peninsula</h3>
       <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">Remote and rugged winemaking in one of the most unique wine regions in the country.</p>
     </a>
     <a id="northeast-michigan" href="/directory" class="more-region-card" style="display:block;text-decoration:none;color:var(--text);background:var(--cream);border-radius:12px;border-left:4px solid var(--gold);padding:26px 28px;transition:transform .25s,box-shadow .25s;scroll-margin-top:96px;">
       <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;margin-bottom:8px;">3 Wineries</div>
-      <h3 style="font-family:'Playfair Display',serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Northeast Michigan</h3>
+      <h3 style="font-family:'Inter', sans-serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Northeast Michigan</h3>
       <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">Small farm wineries and fruit-wine makers along Lake Huron's Sunrise Coast.</p>
     </a>
     <a id="thumb-sunrise-coast" href="/directory" class="more-region-card" style="display:block;text-decoration:none;color:var(--text);background:var(--cream);border-radius:12px;border-left:4px solid var(--gold);padding:26px 28px;transition:transform .25s,box-shadow .25s;scroll-margin-top:96px;">
       <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-warm);font-weight:600;margin-bottom:8px;">5 Wineries</div>
-      <h3 style="font-family:'Playfair Display',serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Thumb &amp; Sunrise Coast</h3>
+      <h3 style="font-family:'Inter', sans-serif;color:var(--forest);font-size:1.5rem;font-weight:600;margin-bottom:10px;">Thumb &amp; Sunrise Coast</h3>
       <p style="color:var(--text-light);font-size:.94rem;line-height:1.6;">Emerging vineyards and cideries across the Thumb and the Lake Huron shoreline.</p>
     </a>
   </div>
@@ -1405,7 +1405,7 @@ footer {
   </div>
   <div class="choose-grid">
     <div class="choose-card">
-      <span class="choose-emoji">🍷</span>
+      <span class="choose-emoji"></span>
       <h3>I Love White Wine</h3>
       <p>Michigan's cool climate is a paradise for white wine lovers. Crisp Rieslings, elegant Pinot Grigios, and aromatic Gewürztraminers with vibrant acidity.</p>
       <div class="choose-recommendation">
@@ -1414,16 +1414,16 @@ footer {
       </div>
     </div>
     <div class="choose-card">
-      <span class="choose-emoji">🔴</span>
+      <span class="choose-emoji"></span>
       <h3>I Prefer Reds</h3>
-      <p>Southwest Michigan's longer growing season gives you fuller-bodied reds — Cabernet Franc, Merlot, and complex Bordeaux-style blends.</p>
+      <p>Southwest Michigan's longer growing season gives you fuller-bodied reds: Cabernet Franc, Merlot, and complex Bordeaux-style blends.</p>
       <div class="choose-recommendation">
         <span class="dot" style="background: var(--lake-shore);"></span>
         Lake Michigan Shore
       </div>
     </div>
     <div class="choose-card">
-      <span class="choose-emoji">🥂</span>
+      <span class="choose-emoji"></span>
       <h3>I Want Variety</h3>
       <p>With 27 wineries ranging from sparkling specialists to estate vineyards, Leelanau offers the most diverse tasting experience in one region.</p>
       <div class="choose-recommendation">
@@ -1432,7 +1432,7 @@ footer {
       </div>
     </div>
     <div class="choose-card">
-      <span class="choose-emoji">🗺️</span>
+      <span class="choose-emoji">️</span>
       <h3>I'm Near Chicago</h3>
       <p>Skip the 5-hour drive north. Southwest Michigan's wine country is under 2 hours from downtown Chicago and makes an easy weekend escape.</p>
       <div class="choose-recommendation">
@@ -1441,18 +1441,18 @@ footer {
       </div>
     </div>
     <div class="choose-card">
-      <span class="choose-emoji">🏔️</span>
+      <span class="choose-emoji">️</span>
       <h3>I Want an Adventure</h3>
-      <p>The newest frontier in Michigan wine. Small-batch, cold-hardy hybrid wines you can't find anywhere else — plus Petoskey and Charlevoix charm.</p>
+      <p>The newest frontier in Michigan wine. Small-batch, cold-hardy hybrid wines you can't find anywhere else: plus Petoskey and Charlevoix charm.</p>
       <div class="choose-recommendation">
         <span class="dot" style="background: var(--tip-mitt);"></span>
         Tip of the Mitt
       </div>
     </div>
     <div class="choose-card">
-      <span class="choose-emoji">👰</span>
+      <span class="choose-emoji"></span>
       <h3>Planning a Group Trip</h3>
-      <p>Bachelorette weekends, birthday wine tours, corporate retreats — the TC area offers the most infrastructure for groups with lodging, tours, and dining.</p>
+      <p>Bachelorette weekends, birthday wine tours, corporate retreats: the TC area offers the most infrastructure for groups with lodging, tours, and dining.</p>
       <div class="choose-recommendation">
         <span class="dot" style="background: var(--leelanau);"></span>
         Leelanau + Old Mission
@@ -1481,7 +1481,7 @@ footer {
 <section class="newsletter">
 <div class="newsletter-inner">
   <h2>Michigan Wine Country Updates</h2>
-  <p>Seasonal guides, new winery openings, events, and curated itineraries from every corner of the state.</p>
+  <p>Seasonal guides, new winery openings, events, and trip ideas from every corner of the state.</p>
   <form class="newsletter-form" onsubmit="return false;">
     <input type="email" placeholder="Enter your email address"/>
     <button type="submit">Subscribe</button>
@@ -1495,10 +1495,10 @@ footer {
   <div class="footer-grid">
     <div class="footer-brand">
       <div style="display:flex;flex-direction:column;">
-        <span class="logo-main" style="font-family:'Playfair Display',serif;font-weight:600;">Michigan Vineyards</span>
+        <span class="logo-main" style="font-family:'Inter', sans-serif;font-weight:600;">Michigan Vineyards</span>
         <span class="logo-sub" style="font-size:0.58rem;letter-spacing:0.28em;text-transform:uppercase;margin-top:2px;">Wine Country Guide</span>
       </div>
-      <p>Your complete guide to Michigan wine country. Discover 192 wineries across 11 regions, plan vineyard tours, and explore the best of the Great Lakes State.</p>
+      <p>Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the best of the Great Lakes State.</p>
     </div>
     <div class="footer-col">
       <h4>Regions</h4>
@@ -1728,7 +1728,7 @@ document.querySelectorAll('.choose-card').forEach((el, i) => {
   // 45th parallel label
   const label45 = L.divIcon({
     className: '',
-    html: '<span style="font-family:Outfit,sans-serif;font-size:10px;color:#C9A96E;opacity:0.7;white-space:nowrap;">45th Parallel</span>',
+    html: '<span style="font-family:Inter,sans-serif;font-size:10px;color:#C9A96E;opacity:0.7;white-space:nowrap;">45th Parallel</span>',
     iconSize: [80, 14],
     iconAnchor: [0, 7]
   });

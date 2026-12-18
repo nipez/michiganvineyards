@@ -44,6 +44,69 @@ Then open the URL `serve` prints (usually http://localhost:3000).
 
 Direct Upload originally (not Git-connected). Re-deploy from this repo after connecting the project to GitHub if you want Git-based deploys.
 
+Pages Functions under `functions/` handle SEO helpers plus form submit (`POST /api/submit`) and the password-protected submissions admin (`GET /admin`).
+
+`wrangler.toml` is for **local Wrangler / D1 migrations only**. It deliberately omits `pages_build_output_dir` so Git-connected Pages keeps using the dashboard build settings (no build command, static files at the project root). That way PR previews and production keep deploying even before D1 or Resend secrets exist. Until those are configured, `/api/submit` returns a friendly error (no fake success).
+
+### Forms (D1 + Resend)
+
+Visitor forms (contact, advertise, newsletter, winery claim) POST to `/api/submit`. When `DB`, `RESEND_API_KEY`, and `ALERT_FROM` are set: store in D1 first, then send a Resend alert. If the email send fails after a successful store, the visitor still sees success and the error is logged. If any of those are missing, the endpoint returns an error and the form shows a plain friendly message.
+
+**1. Create the D1 database and apply the migration**
+
+```bash
+npx wrangler d1 create michiganvineyards-forms
+# Note the database_id from the output (do not commit a fake UUID into
+# pages_build_output_dir production config).
+
+npx wrangler d1 migrations apply michiganvineyards-forms --remote
+# Local preview:
+npx wrangler d1 migrations apply michiganvineyards-forms --local
+```
+
+**2. Bind D1 on the Pages project (dashboard)**
+
+**Workers & Pages → michiganvineyards → Settings → Functions → D1 database bindings**
+
+- Binding name: `DB`
+- Database: `michiganvineyards-forms`
+- Apply to Production and Preview as needed
+
+**3. Set secrets and vars (dashboard)**
+
+| Name | Kind | Purpose |
+|------|------|---------|
+| `RESEND_API_KEY` | secret | Resend API key |
+| `ADMIN_PASSWORD` | secret | Password for HTTP Basic auth on `/admin` (any username) |
+| `ALERT_TO` | var | Alert recipient (defaults to `nickperez@gmail.com` if unset) |
+| `ALERT_FROM` | var | **Required.** From address on a **verified Resend domain** (never hardcode an unverified `@michiganvineyards.com` address). Example once verified: `Michigan Vineyards <onboarding@resend.dev>` for testing, or your own verified domain sender. |
+
+```bash
+npx wrangler pages secret put RESEND_API_KEY --project-name michiganvineyards
+npx wrangler pages secret put ADMIN_PASSWORD --project-name michiganvineyards
+```
+
+Set `ALERT_TO` and `ALERT_FROM` under **Settings → Environment variables** for Production and Preview. Leave `ALERT_FROM` out of `wrangler.toml`.
+
+**4. Local Functions preview**
+
+```bash
+npx wrangler d1 migrations apply michiganvineyards-forms --local
+npx wrangler pages dev . --d1=DB=local-michiganvineyards-forms
+```
+
+Open `/admin` and use Basic auth with the password you set. Admin responses send `Cache-Control: no-store`, are marked `noindex`, and are excluded from `robots.txt` / `sitemap.xml`.
+
+### Optional: forward hello@ to your inbox
+
+The site no longer uses `mailto:hello@…` for claims (that address bounces without an MX record). To receive mail at `hello@michiganvineyards.com` later:
+
+1. In Cloudflare DNS for `michiganvineyards.com`, add MX records for **Email Routing** (or your mail provider).
+2. Cloudflare Dashboard → **Email → Email Routing** → enable routing → create address `hello@michiganvineyards.com` → destination `nickperez@gmail.com`.
+3. Confirm the Gmail destination address when Cloudflare sends the verification email.
+
+Do **not** point Resend’s sending domain MX at Email Routing in a way that breaks Resend; use Resend’s documented DNS (SPF/DKIM) for the send domain, and Email Routing only for inbound addresses you want to receive.
+
 ## IndexNow
 
 Search engines that support [IndexNow](https://www.indexnow.org/) are notified when production URLs change.

@@ -1481,9 +1481,10 @@ footer {
 <section class="newsletter">
 <div class="newsletter-inner">
   <h2>Michigan Wine Country Updates</h2>
+
   <p>Seasonal guides, new winery openings, events, and trip ideas from every corner of the state.</p>
-  <form class="newsletter-form" onsubmit="return false;">
-    <input type="email" placeholder="Enter your email address"/>
+  <form class="newsletter-form" data-form-type="newsletter" data-success-message="You're on the list. Thanks for signing up.">
+    <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address"/>
     <button type="submit">Subscribe</button>
   </form>
 </div>
@@ -1739,5 +1740,6 @@ document.querySelectorAll('.choose-card').forEach((el, i) => {
   map.on('mouseout', function(){ map.scrollWheelZoom.disable(); });
 })();
 </script>
+<script src="/scripts/forms.js" defer></script>
 </body>
 </html>

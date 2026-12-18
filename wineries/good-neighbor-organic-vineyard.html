@@ -244,7 +244,8 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 <div class="claim-banner-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
 <div>
 <div class="claim-banner-title">Is this your winery?</div>
-<div class="claim-banner-text">Claim this listing to update your hours, photos, description, and contact info: free of charge. <a href="mailto:hello@michiganvineyards.com?subject=Claim Listing: Good Neighbor Organic Vineyard">Claim This Listing →</a></div>
+
+<div class="claim-banner-text">Claim this listing to update your hours, photos, description, and contact info: free of charge. <a href="#" class="js-open-claim" data-winery="Good Neighbor Organic Vineyard">Claim This Listing →</a></div>
 </div>
 </div>
 
@@ -313,6 +314,8 @@ footer{background:var(--charcoal);padding:50px 40px 30px;color:rgba(245,240,232,
 const nav=document.getElementById('mainNav');
 window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>10);});
 </script>
+
+<script src="/scripts/forms.js" defer></script>
 <script src="/scripts/wineries-data.js"></script>
 <script src="/scripts/winery-hero-photo.js"></script>
 </body>

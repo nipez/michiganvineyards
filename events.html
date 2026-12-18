@@ -157,6 +157,9 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .event-meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:auto;padding-top:14px;border-top:1px solid rgba(27,58,45,0.05);}
 .event-meta-item{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--text-light);}
 .event-meta-item svg{flex-shrink:0;opacity:.5;}
+.event-source{margin-top:14px;}
+.event-source a{font-size:.78rem;font-weight:600;color:var(--forest);text-decoration:none;letter-spacing:.02em;}
+.event-source a:hover{color:var(--gold-warm);text-decoration:underline;}
 
 .no-results{text-align:center;padding:48px 24px;border:1px dashed rgba(27,58,45,0.12);border-radius:12px;background:var(--cream);}
 .no-results h3{font-family:'Inter', sans-serif;font-size:1.2rem;color:var(--forest);margin-bottom:8px;}
@@ -505,6 +508,127 @@ window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scro
 /** Static event calendar — same inlined-data approach as the directory. Dates are ISO (local). */
 const EVENTS = [
   {
+    id: 'bsf-wine-chocolate-2026',
+    title: 'Wine & Chocolate Tasting Workshop',
+    type: 'tasting',
+    start: '2026-12-19',
+    end: '2026-12-19',
+    time: 'See event page',
+    regions: ['leelanau', 'northern'],
+    location: 'Black Star Farms · Suttons Bay',
+    locationLinks: [
+      { label: 'Black Star Farms — Leelanau', href: 'wineries/black-star-farms-leelanau' },
+      { label: 'Leelanau', href: 'regions#leelanau' }
+    ],
+    desc: 'A guided wine and chocolate tasting workshop at Black Star Farms in Suttons Bay — pairing estate wines with chocolate for a cozy winter afternoon.',
+    featured: true,
+    image: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=800&q=80',
+    cta: { label: 'Event details →', href: 'https://blackstarfarms.com/experience/wine-chocolate-tasting-workshop-12-19-26/' }
+  },
+  {
+    id: 'bsf-nye-2026',
+    title: "The Year's Final Pour — New Year's Eve Wine Dinner",
+    type: 'dinner',
+    start: '2026-12-31',
+    end: '2026-12-31',
+    time: 'See event page',
+    regions: ['leelanau', 'northern'],
+    location: 'Black Star Farms · Suttons Bay',
+    locationLinks: [
+      { label: 'Black Star Farms — Leelanau', href: 'wineries/black-star-farms-leelanau' },
+      { label: 'Leelanau', href: 'regions#leelanau' }
+    ],
+    desc: 'A New Year’s Eve wine dinner at Black Star Farms — a multi-course send-off for the year with estate pours in Suttons Bay.',
+    featured: false,
+    cta: { label: 'Event details →', href: 'https://blackstarfarms.com/experience/the-years-final-pour-a-new-years-eve-wine-dinner/' }
+  },
+  {
+    id: 'lp-sips-soups-2027',
+    title: 'Sips & Soups',
+    type: 'festival',
+    start: '2027-01-22',
+    end: '2027-01-24',
+    time: 'Trail weekend',
+    regions: ['leelanau', 'northern'],
+    location: 'Leelanau Peninsula Wine Trail',
+    locationLinks: [
+      { label: 'Leelanau Peninsula Wine Trail', href: 'wine-trails/leelanau' },
+      { label: 'Leelanau', href: 'regions#leelanau' }
+    ],
+    desc: 'Leelanau Peninsula Wine Trail’s winter soup weekend — tasting rooms across the peninsula pair wines with seasonal soups for a three-day trail crawl.',
+    featured: false,
+    cta: { label: 'Event details →', href: 'https://lpwines.com/sips-soups/' }
+  },
+  {
+    id: 'chantal-ice-wine-2027',
+    title: 'Chateau Chantal Ice Wine Festival',
+    type: 'festival',
+    start: '2027-01-30',
+    end: '2027-01-30',
+    time: '11 AM – 5 PM · Dinner 6 PM',
+    regions: ['old-mission', 'northern'],
+    location: 'Chateau Chantal · Traverse City',
+    locationLinks: [
+      { label: 'Chateau Chantal', href: 'wineries/chateau-chantal' },
+      { label: 'Old Mission', href: 'regions#old-mission' }
+    ],
+    desc: 'Annual ice wine celebration on Old Mission Peninsula — tasting room pours, vineyard and cellar tours, outdoor fire pits, and an evening Fire & Ice Wine Dinner.',
+    featured: false,
+    image: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80',
+    cta: { label: 'Event details →', href: 'https://www.chateauchantal.com/ice-wine-festival/' }
+  },
+  {
+    id: 'lp-snow-vines-2027',
+    title: 'Snow on the Vines',
+    type: 'festival',
+    start: '2027-02-19',
+    end: '2027-02-21',
+    time: 'Trail weekend',
+    regions: ['leelanau', 'northern'],
+    location: 'Leelanau Peninsula Wine Trail',
+    locationLinks: [
+      { label: 'Leelanau Peninsula Wine Trail', href: 'wine-trails/leelanau' },
+      { label: 'Leelanau', href: 'regions#leelanau' }
+    ],
+    desc: 'Leelanau Peninsula Wine Trail’s midwinter weekend — tasting rooms across the peninsula host a snowy wine-trail celebration.',
+    featured: false,
+    cta: { label: 'Event details →', href: 'https://lpwines.com/snow-on-the-vines/' }
+  },
+  {
+    id: 'lp-mystery-vines-2027',
+    title: 'Mystery Vines Wine Hunt',
+    type: 'tasting',
+    start: '2027-03-01',
+    end: '2027-03-31',
+    time: 'All month',
+    regions: ['leelanau', 'northern'],
+    location: 'Leelanau Peninsula Wine Trail',
+    locationLinks: [
+      { label: 'Leelanau Peninsula Wine Trail', href: 'wine-trails/leelanau' },
+      { label: 'Leelanau', href: 'regions#leelanau' }
+    ],
+    desc: 'A month-long Leelanau Peninsula Wine Trail wine hunt — follow clues between tasting rooms and discover pours along the trail.',
+    featured: false,
+    cta: { label: 'Event details →', href: 'https://lpwines.com/winehunt/' }
+  },
+  {
+    id: 'lp-wine-cheese-2027',
+    title: 'Leelanau Wine & Cheese',
+    type: 'festival',
+    start: '2027-03-12',
+    end: '2027-03-14',
+    time: 'Trail weekend',
+    regions: ['leelanau', 'northern'],
+    location: 'Leelanau Peninsula Wine Trail',
+    locationLinks: [
+      { label: 'Leelanau Peninsula Wine Trail', href: 'wine-trails/leelanau' },
+      { label: 'Leelanau', href: 'regions#leelanau' }
+    ],
+    desc: 'Leelanau Peninsula Wine Trail pairs local wines with cheese tastings across participating tasting rooms for a three-day spring weekend.',
+    featured: false,
+    cta: { label: 'Event details →', href: 'https://lpwines.com/wineandcheese/' }
+  },
+  {
     id: 'blossom-day',
     title: 'Blossom Day Open House',
     type: 'festival',
@@ -777,12 +901,18 @@ function formatDateLine(event) {
   return `${start.toLocaleDateString('en-US', opts)} – ${end.toLocaleDateString('en-US', opts)}`;
 }
 
+function resolveHref(href) {
+  if (!href) return '#';
+  if (/^https?:\/\//i.test(href) || href.startsWith('/') || href.startsWith('#')) return href;
+  return '/' + href;
+}
+
 function locationHTML(event) {
   if (!event.locationLinks || !event.locationLinks.length) {
     return escapeHTML(event.location);
   }
   return event.locationLinks.map(l =>
-    `<a href="/${escapeAttr(l.href)}">${escapeHTML(l.label)}</a>`
+    `<a href="${escapeAttr(resolveHref(l.href))}">${escapeHTML(l.label)}</a>`
   ).join(' · ');
 }
 
@@ -862,6 +992,7 @@ function cardHTML(event, past) {
             ${escapeHTML(event.time)}
           </div>
         </div>
+        ${event.cta ? `<div class="event-source"><a href="${escapeAttr(resolveHref(event.cta.href))}"${/^https?:\/\//i.test(event.cta.href) ? ' target="_blank" rel="noopener"' : ''}>${escapeHTML(event.cta.label)}</a></div>` : ''}
       </div>
     </article>`;
 }
@@ -910,14 +1041,25 @@ function renderFeatured(upcoming) {
   img.alt = highlight.title;
   const cta = document.getElementById('featuredCta');
   if (highlight.cta) {
-    cta.href = highlight.cta.href;
+    cta.href = resolveHref(highlight.cta.href);
     cta.textContent = highlight.cta.label;
+    if (/^https?:\/\//i.test(highlight.cta.href)) {
+      cta.setAttribute('target', '_blank');
+      cta.setAttribute('rel', 'noopener');
+    } else {
+      cta.removeAttribute('target');
+      cta.removeAttribute('rel');
+    }
   } else if (highlight.locationLinks && highlight.locationLinks[0]) {
-    cta.href = highlight.locationLinks[0].href;
+    cta.href = resolveHref(highlight.locationLinks[0].href);
     cta.textContent = 'Explore the region →';
+    cta.removeAttribute('target');
+    cta.removeAttribute('rel');
   } else {
-    cta.href = 'directory.html';
+    cta.href = '/directory';
     cta.textContent = 'Browse wineries →';
+    cta.removeAttribute('target');
+    cta.removeAttribute('rel');
   }
 }
 

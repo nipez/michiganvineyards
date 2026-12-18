@@ -14,8 +14,8 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <link rel="stylesheet" href="/fonts/inter.css"/>
 
-<title>Interactive Michigan Wineries Map — All Tasting Rooms | MichiganVineyards.com</title>
-<meta content="Open the interactive Michigan wineries map: 192 tasting-room pins statewide. Filter by region, tap a pin for hours and details, then plan your route." name="description"/>
+<title>Michigan Wineries Map — Interactive Tasting Room Pins | MichiganVineyards.com</title>
+<meta content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route." name="description"/>
 <link rel="canonical" href="https://michiganvineyards.com/michigan-wineries-map"/>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 <style>
@@ -169,22 +169,22 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 </style>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="MichiganVineyards.com"/>
-<meta property="og:title" content="Interactive Michigan Wineries Map — All Tasting Rooms"/>
-<meta property="og:description" content="Open the interactive Michigan wineries map: 192 tasting-room pins statewide. Filter by region, tap a pin for hours and details, then plan your route."/>
+<meta property="og:title" content="Michigan Wineries Map — Interactive Tasting Room Pins"/>
+<meta property="og:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route."/>
 <meta property="og:url" content="https://michiganvineyards.com/michigan-wineries-map"/>
 <meta property="og:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Interactive Michigan Wineries Map — All Tasting Rooms"/>
-<meta name="twitter:description" content="Open the interactive Michigan wineries map: 192 tasting-room pins statewide. Filter by region, tap a pin for hours and details, then plan your route."/>
+<meta name="twitter:title" content="Michigan Wineries Map — Interactive Tasting Room Pins"/>
+<meta name="twitter:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route."/>
 <meta name="twitter:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Interactive Michigan Wineries Map",
-  "description": "Open the interactive Michigan wineries map: 192 tasting-room pins statewide. Filter by region, tap a pin for hours and details, then plan your route.",
+  "name": "Michigan Wineries Map",
+  "description": "Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route.",
   "url": "https://michiganvineyards.com/michigan-wineries-map",
   "isPartOf": {"@id": "https://michiganvineyards.com/#website"},
   "about": {"@type": "Place", "name": "Michigan wine country"},
@@ -193,7 +193,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://michiganvineyards.com/"},
       {"@type": "ListItem", "position": 2, "name": "Winery Directory", "item": "https://michiganvineyards.com/directory"},
-      {"@type": "ListItem", "position": 3, "name": "Interactive Michigan Wineries Map", "item": "https://michiganvineyards.com/michigan-wineries-map"}
+      {"@type": "ListItem", "position": 3, "name": "Michigan Wineries Map", "item": "https://michiganvineyards.com/michigan-wineries-map"}
     ]
   }
 }
@@ -201,7 +201,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 </head>
 <body>
 
-<div class="top-bar">Interactive map of 192 Michigan wineries · <a href="/directory">Browse the directory</a></div>
+<div class="top-bar">Michigan wineries map · 160+ tasting rooms · <a href="/directory">Browse the directory</a></div>
 
 <nav id="mainNav"><div class="nav-inner">
 <a class="logo" href="/"><div class="logo-icon"></div><div class="logo-text"><span class="logo-main">Michigan Vineyards</span><span class="logo-sub">Wine Country Guide</span></div></a>
@@ -219,8 +219,8 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 <section class="map-page-hero">
   <div class="map-page-hero-inner">
     <div class="map-page-brand">Michigan Vineyards</div>
-    <h1>Interactive Michigan <em>Wineries Map</em></h1>
-    <p class="map-page-hero-desc">An interactive map of Michigan wineries: 192 tasting rooms from Old Mission and Leelanau to Lake Michigan Shore, Fennville, and beyond. Tap a pin for details and directions to each listing.</p>
+<h1>Michigan <em>Wineries Map</em></h1>
+    <p class="map-page-hero-desc">The Michigan wineries map shows 160+ tasting rooms from Old Mission and Leelanau to Lake Michigan Shore, Fennville, and beyond. Filter by region, tap a pin for hours and details, then plan your route.</p>
     <div class="map-page-actions">
       <a class="btn-gold" href="#statewideMap">Explore the map</a>
       <a class="btn-ghost" href="#wineries-by-region">Wineries by region</a>
@@ -239,7 +239,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
   <div class="map-toolbar">
     <label for="regionFilter">Region</label>
     <select id="regionFilter" aria-label="Filter map by region">
-      <option value="all">All regions (192)</option>
+      <option value="all">All regions</option>
       <option value="Old Mission">Old Mission</option>
       <option value="Leelanau">Leelanau</option>
       <option value="Lake Michigan Shore">Lake Michigan Shore</option>
@@ -262,8 +262,8 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
   <div class="intro-grid">
     <div class="intro-copy">
       <div class="section-tag">How to Use This Map</div>
-      <h2 class="section-title">A map of Michigan wineries built for trip planning</h2>
-      <p>Looking for where Michigan tasting rooms cluster? This map shows every stop in our <a href="/directory">winery directory</a>: tap a pin for hours, tastings, and directions.</p>
+<h2 class="section-title">How to use the Michigan wineries map</h2>
+      <p>Looking for where Michigan tasting rooms cluster? This Michigan wineries map shows every stop in our <a href="/directory">winery directory</a> — tap a pin for hours, tastings, and directions.</p>
       <p>Start statewide, then filter by region to match a weekend base: Traverse City for <a href="/regions#old-mission">Old Mission</a> and <a href="/regions#leelanau">Leelanau</a>, southwest Michigan for <a href="/fennville">Fennville</a> and <a href="/regions#lake-michigan-shore">Lake Michigan Shore</a>, or Petoskey for <a href="/regions#tip-of-the-mitt">Tip of the Mitt</a>.</p>
       <p>Once you pick a cluster, open the matching <a href="/wine-trails">wine trail</a>, skim <a href="/wine-tours">self-guided wine tours</a>, or build a day on <a href="/plan-your-visit">Plan Your Visit</a>. Prefer filters and search? The full <a href="/directory?view=map">directory map view</a> still supports city, grape, and near-me tools.</p>
     </div>

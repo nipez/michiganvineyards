@@ -91,6 +91,13 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .breadcrumbs a{color:var(--text-light);text-decoration:none;transition:color .3s;}.breadcrumbs a:hover{color:var(--forest);}
 .breadcrumbs .sep{opacity:.4;}.breadcrumbs .current{color:var(--forest);font-weight:500;}
 
+/* BROWSE BY TOWN */
+.browse-by-town{max-width:1340px;margin:0 auto;padding:0 40px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:0.78rem;color:var(--text-light);}
+.browse-by-town .bbt-label{font-weight:600;letter-spacing:0.04em;text-transform:uppercase;font-size:0.66rem;color:var(--gold-warm);}
+.browse-by-town a{color:var(--forest);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(27,58,45,0.15);padding-bottom:1px;transition:border-color .2s,color .2s;}
+.browse-by-town a:hover{border-bottom-color:var(--gold);color:var(--forest-deep);}
+.browse-by-town .bbt-all{font-weight:600;border-bottom-color:var(--gold);}
+
 /* TOOLBAR */
 .toolbar{position:sticky;top:72px;z-index:90;background:var(--cream-dark);border-bottom:1px solid rgba(27,58,45,0.08);padding:0 40px;}
 .toolbar-inner{max-width:1340px;margin:0 auto;display:flex;align-items:center;gap:0;min-height:52px;}
@@ -227,6 +234,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
   .directory{padding:16px 16px 70px;}.newsletter-form{flex-direction:column;}
   .footer-grid{grid-template-columns:1fr;gap:28px;}.footer-bottom{flex-direction:column;gap:10px;text-align:center;}
   .page-hero-content{padding:45px 20px 35px;}.breadcrumbs{padding:10px 16px;}
+  .browse-by-town{padding:0 16px 12px;gap:6px 10px;}
   .filter-btn{padding:12px 10px;font-size:.64rem;}
   .map-popup{padding:12px 14px 14px;}.map-popup-name{font-size:.98rem;}
 }
@@ -289,6 +297,21 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div></section>
 
 <div class="breadcrumbs"><a href="/">Home</a><span class="sep">›</span><span class="current">All Wineries</span></div>
+
+<div class="browse-by-town" aria-label="Browse wineries by town">
+  <span class="bbt-label">Browse by town</span>
+  <a class="bbt-all" href="/wineries-near">All towns</a>
+  <a href="/wineries-near/st-joseph">St. Joseph</a>
+  <a href="/wineries-near/traverse-city">Traverse City</a>
+  <a href="/wineries-near/fennville">Fennville</a>
+  <a href="/wineries-near/south-haven">South Haven</a>
+  <a href="/wineries-near/kalamazoo">Kalamazoo</a>
+  <a href="/wineries-near/saugatuck">Saugatuck</a>
+  <a href="/wineries-near/new-buffalo">New Buffalo</a>
+  <a href="/wineries-near/chicago">Near Chicago</a>
+  <a href="/wineries-near/suttons-bay">Suttons Bay</a>
+  <a href="/wineries-near/petoskey">Petoskey</a>
+</div>
 
 <div class="toolbar" id="toolbar"><div class="toolbar-inner">
 <div class="filter-scroll">
@@ -354,7 +377,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 <div class="footer-grid">
 <div class="footer-brand"><div style="display:flex;flex-direction:column;"><span style="font-family:'Inter', sans-serif;font-weight:600;font-size:1.3rem;color:var(--cream);">Michigan Vineyards</span><span style="font-size:.56rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:2px;">Wine Country Guide</span></div><p>Your complete guide to Michigan wine country. 192 wineries across 11 regions, plan vineyard tours, and explore the Great Lakes State.</p></div>
 <div class="footer-col"><h4>Regions</h4><ul><li><a href="/regions#old-mission">Old Mission Peninsula</a></li><li><a href="/regions#leelanau">Leelanau Peninsula</a></li><li><a href="/regions#lake-michigan-shore">Lake Michigan Shore</a></li><li><a href="/regions#fennville">Fennville</a></li><li><a href="/regions#tip-of-the-mitt">Tip of the Mitt</a></li></ul></div>
-<div class="footer-col"><h4>Explore</h4><ul><li><a href="/directory">All Wineries</a></li><li><a href="/michigan-wineries-map">Michigan Wineries Map</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/the-vine">The Vine</a></li><li><a href="/events">Events</a></li><li><a href="/plan-your-visit">Plan Your Visit</a></li></ul></div>
+<div class="footer-col"><h4>Explore</h4><ul><li><a href="/directory">All Wineries</a></li><li><a href="/wineries-near">Wineries by Town</a></li><li><a href="/michigan-wineries-map">Michigan Wineries Map</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/the-vine">The Vine</a></li><li><a href="/events">Events</a></li><li><a href="/plan-your-visit">Plan Your Visit</a></li></ul></div>
 <div class="footer-col"><h4>Resources</h4><ul><li><a href="/about">About</a></li><li><a href="/advertise">Advertise</a></li><li><a href="/contact">Contact</a></li><li><a href="/sitemap">Sitemap</a></li></ul></div>
 </div>
 <div class="footer-bottom"><span>© 2026 MichiganVineyards.com · All Rights Reserved</span><div style="display:flex;gap:20px;"><a href="/sitemap">Sitemap</a><a href="https://traversecitywinetour.com">Traverse City Wine Tours</a></div></div>

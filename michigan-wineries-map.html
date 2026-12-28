@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="/fonts/inter.css"/>
 
 <title>Michigan Wineries Map — Interactive Tasting Room Pins | MichiganVineyards.com</title>
-<meta content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route." name="description"/>
+<meta content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for details, then plan Old Mission, Leelanau, or Fennville day routes." name="description"/>
 <link rel="canonical" href="https://michiganvineyards.com/michigan-wineries-map"/>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 <style>
@@ -116,6 +116,22 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .plan-links a::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;}
 .plan-links a:hover{color:var(--forest);}
 
+.trip-plan{max-width:1340px;margin:0 auto;padding:8px 40px 48px;}
+.trip-plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px;}
+.trip-card{background:var(--cream);border:1px solid rgba(27,58,45,0.06);border-radius:10px;padding:26px 28px;}
+.trip-card h3{font-family:'Inter', sans-serif;font-size:1.15rem;font-weight:600;color:var(--forest);margin-bottom:10px;line-height:1.3;}
+.trip-card p,.trip-card li{font-family:'Inter', sans-serif;font-size:.95rem;line-height:1.65;color:var(--text);}
+.trip-card p{margin-bottom:12px;}
+.trip-card ul,.trip-card ol{margin:0 0 4px 18px;}
+.trip-card li{margin-bottom:8px;}
+.trip-card a{color:var(--forest);font-weight:500;text-decoration:underline;text-decoration-color:rgba(27,58,45,0.2);text-underline-offset:3px;}
+.trip-card a:hover{text-decoration-color:var(--forest);}
+.trip-rules{margin-top:28px;padding:24px 26px;border:1px solid rgba(27,58,45,0.08);border-radius:10px;background:var(--white);}
+.trip-rules h3{font-family:'Inter', sans-serif;font-size:1.1rem;font-weight:600;color:var(--forest);margin-bottom:12px;}
+.trip-rules ol{margin:0 0 0 18px;}
+.trip-rules li{font-family:'Inter', sans-serif;font-size:.95rem;line-height:1.65;color:var(--text);margin-bottom:8px;}
+.trip-rules a{color:var(--forest);font-weight:500;}
+
 .region-jump{max-width:1340px;margin:0 auto;padding:12px 40px 40px;}
 .region-jump h2{font-family:'Inter', sans-serif;font-size:1.35rem;color:var(--forest);margin-bottom:8px;}
 .region-jump > p{font-size:.9rem;color:var(--text-light);margin-bottom:18px;max-width:640px;line-height:1.55;}
@@ -157,14 +173,14 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 .footer-bottom a{color:rgba(245,240,232,0.4);text-decoration:none;}.footer-bottom a:hover{color:var(--gold-light);}
 
 @media(max-width:900px){
-  .intro-grid{grid-template-columns:1fr;gap:28px;}
+  .intro-grid,.trip-plan-grid{grid-template-columns:1fr;gap:28px;}
   .footer-grid{grid-template-columns:1fr 1fr;gap:32px;}
   .map-status{margin-left:0;width:100%;}
 }
 @media(max-width:768px){
   .nav-links{display:none;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--white);padding:20px 40px;gap:16px;border-bottom:1px solid rgba(27,58,45,0.08);}
   .nav-links.show{display:flex;}.nav-toggle{display:block;}
-  .map-page-hero,.map-stage,.intro-section,.region-jump,.fallback-section,.breadcrumbs{padding-left:20px;padding-right:20px;}
+  .map-page-hero,.map-stage,.intro-section,.trip-plan,.region-jump,.fallback-section,.breadcrumbs{padding-left:20px;padding-right:20px;}
   #statewideMap{min-height:320px;height:55vh;border-radius:8px;}
   .footer-grid{grid-template-columns:1fr;gap:28px;}
   .newsletter-form{flex-direction:column;}
@@ -174,21 +190,21 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="MichiganVineyards.com"/>
 <meta property="og:title" content="Michigan Wineries Map — Interactive Tasting Room Pins"/>
-<meta property="og:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route."/>
+<meta property="og:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for details, then plan Old Mission, Leelanau, or Fennville day routes."/>
 <meta property="og:url" content="https://michiganvineyards.com/michigan-wineries-map"/>
 <meta property="og:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Michigan Wineries Map — Interactive Tasting Room Pins"/>
-<meta name="twitter:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route."/>
+<meta name="twitter:description" content="Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for details, then plan Old Mission, Leelanau, or Fennville day routes."/>
 <meta name="twitter:image" content="https://michiganvineyards.com/images/site/hero-old-mission.jpg"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Michigan Wineries Map",
-  "description": "Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for hours and details, then plan your wine-country route.",
+  "description": "Use the Michigan wineries map to find 160+ tasting rooms statewide. Filter by region, tap a pin for details, then plan Old Mission, Leelanau, or Fennville day routes.",
   "url": "https://michiganvineyards.com/michigan-wineries-map",
   "isPartOf": {"@id": "https://michiganvineyards.com/#website"},
   "about": {"@type": "Place", "name": "Michigan wine country"},
@@ -200,6 +216,38 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
       {"@type": "ListItem", "position": 3, "name": "Michigan Wineries Map", "item": "https://michiganvineyards.com/michigan-wineries-map"}
     ]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there an interactive Michigan wineries map?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MichiganVineyards.com publishes an interactive Michigan wineries map at /michigan-wineries-map with pins for tasting rooms statewide. Tap a pin for the winery page, or filter by region and pair the map with wine trail and Plan Your Visit guides."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which Michigan wine region is best for a first visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Old Mission Peninsula is the easiest first trail — compact, scenic, and easy to drive end-to-end. Leelanau offers more variety if you have a full day. For Southwest Michigan, Fennville and the Lake Michigan Shore AVA make a strong day trip from Grand Rapids, Holland, or Chicago."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many wineries should I visit in one day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three to four tasting stops is a comfortable full day once you factor in drive time, reservations, and lunch. Cluster stops in one region rather than hopping between distant AVAs."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -228,7 +276,7 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
     <div class="map-page-actions">
       <a class="btn-gold" href="#statewideMap">Explore the map</a>
       <a class="btn-ghost" href="#wineries-by-region">Wineries by region</a>
-      <a class="btn-ghost" href="/the-vine/michigan-wineries-map">Trail planning guide</a>
+      <a class="btn-ghost" href="#plan-a-route">Plan a route</a>
     </div>
   </div>
 </section>
@@ -269,11 +317,12 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
 <h2 class="section-title">How to use the Michigan wineries map</h2>
       <p>Looking for where Michigan tasting rooms cluster? This Michigan wineries map shows every stop in our <a href="/directory">winery directory</a> — tap a pin for hours, tastings, and directions.</p>
       <p>Start statewide, then filter by region to match a weekend base: Traverse City for <a href="/regions#old-mission">Old Mission</a> and <a href="/regions#leelanau">Leelanau</a>, southwest Michigan for <a href="/fennville">Fennville</a> and <a href="/regions#lake-michigan-shore">Lake Michigan Shore</a>, or Petoskey for <a href="/regions#tip-of-the-mitt">Tip of the Mitt</a>.</p>
-      <p>Once you pick a cluster, open the matching <a href="/wine-trails">wine trail</a>, skim <a href="/wine-tours">self-guided wine tours</a>, or build a day on <a href="/plan-your-visit">Plan Your Visit</a>. Prefer filters and search? The full <a href="/directory?view=map">directory map view</a> still supports city, grape, and near-me tools.</p>
+      <p>Once you pick a cluster, use the sample day routes below, open the matching <a href="/wine-trails">wine trail</a>, skim <a href="/wine-tours">self-guided wine tours</a>, or build a day on <a href="/plan-your-visit">Plan Your Visit</a>. Prefer filters and search? The full <a href="/directory?view=map">directory map view</a> still supports city, grape, and near-me tools.</p>
     </div>
     <aside class="plan-links">
       <h2>Plan from the map</h2>
       <ul>
+        <li><a href="#plan-a-route">Sample day routes by region</a></li>
         <li><a href="/regions">Michigan wine regions</a></li>
         <li><a href="/wine-trails">Wine trails overview</a></li>
         <li><a href="/wine-trails/old-mission">Old Mission Peninsula Wine Trail</a></li>
@@ -283,9 +332,42 @@ footer{background:var(--charcoal);padding:72px 40px 36px;color:rgba(245,240,232,
         <li><a href="/wine-tours">Michigan wine tours by region</a></li>
         <li><a href="/plan-your-visit">Plan your visit itineraries</a></li>
         <li><a href="/directory">Full winery directory</a></li>
-        <li><a href="/the-vine/michigan-wineries-map">Trail-planning guide (The Vine)</a></li>
       </ul>
     </aside>
+  </div>
+</section>
+
+<section class="trip-plan" id="plan-a-route" aria-label="Plan a Michigan wine trail trip">
+  <div class="section-tag">Trip Planning</div>
+  <h2 class="section-title">Plan a wine trail trip by region</h2>
+  <p style="font-family:'Inter', sans-serif;font-size:1.05rem;line-height:1.7;color:var(--text);max-width:720px;margin-bottom:4px;">Michigan wine country is not one continuous strip of tasting rooms. Treat geography as the plan: pick one region (or two adjacent ones) per day, then filter the map so pins stay close together.</p>
+  <div class="trip-plan-grid">
+    <article class="trip-card">
+      <h3>Old Mission or Leelanau (Traverse City)</h3>
+      <p><strong>Half-day on Old Mission:</strong> Stay on the peninsula’s main corridor. Plan two or three stops with bay views, lean into Riesling and cool-climate whites, and keep drive time short.</p>
+      <p><strong>Full day on Leelanau:</strong> Build a loop rather than an out-and-back. Pair sparkling and Pinot-focused stops with a village lunch in Suttons Bay. Leave more buffer — Leelanau rewards wandering.</p>
+      <p>Compare both trails in <a href="/the-vine/old-mission-vs-leelanau">Old Mission vs. Leelanau</a>, then filter this map for the peninsula you choose.</p>
+    </article>
+    <article class="trip-card">
+      <h3>Fennville / Southwest Michigan day</h3>
+      <p>A practical Fennville-centered day keeps stops inside the AVA near Saugatuck, Douglas, and Holland:</p>
+      <ol>
+        <li><a href="/wineries/fenn-valley-vineyards">Fenn Valley Vineyards</a> — morning anchor in Fennville</li>
+        <li><a href="/wineries/cranes-winery">Crane’s Winery</a> — orchard wines, cider, and sangria</li>
+        <li><a href="/wineries/modales-wines">Modales Wines</a> — boutique Cabernet Franc, Pinot Noir, Chardonnay</li>
+        <li><a href="/wineries/virtue-cider">Virtue Cider</a> — farm cidery closer if someone prefers cider</li>
+      </ol>
+      <p>For more Southwest depth, expand into <a href="/regions#lake-michigan-shore">Lake Michigan Shore</a> rather than zigzagging statewide. Read the full regional guide: <a href="/the-vine/southwest-michigan-wineries">Southwest Michigan wineries</a>.</p>
+    </article>
+  </div>
+  <div class="trip-rules">
+    <h3>How to turn map pins into a day</h3>
+    <ol>
+      <li><strong>Match the region to your base.</strong> Traverse City → Old Mission or Leelanau. Grand Rapids, Holland, or Chicago → Fennville and Lake Michigan Shore. Petoskey → Tip of the Mitt.</li>
+      <li><strong>Filter this map, then cluster three to four stops.</strong> A full day rarely needs more once you leave room for lunch and reservations.</li>
+      <li><strong>Confirm hours and drive order.</strong> Weekend afternoons from Memorial Day through October fill first. Order stops so you are not doubling back.</li>
+      <li><strong>Check <a href="/events">events</a></strong> if you want festivals or harvest weekends layered onto the same route.</li>
+    </ol>
   </div>
 </section>
 

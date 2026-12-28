@@ -731,7 +731,21 @@ const WINERIES = [{"name":"Chateau Grand Traverse","region":"Old Mission","type"
   if (!w) return;
 
     // Title
-    document.title = w.name + ' in ' + w.city + ' — Tasting Hours & Visit Info | MichiganVineyards.com';
+    const regionShort = ({
+      'Old Mission':'Old Mission','Leelanau':'Leelanau','Lake Michigan Shore':'Lake MI Shore',
+      'Fennville':'Fennville','Tip of the Mitt':'Tip of the Mitt','Southeast Michigan':'Southeast MI',
+      'West Michigan':'West Michigan','Central Michigan':'Central MI','Northeast Michigan':'Northeast MI',
+      'Upper Peninsula':'U.P.'
+    })[w.region] || w.region || '';
+    const knownBit = (w.known && w.known.length)
+      ? (' — ' + w.known.slice(0, 2).join(' & '))
+      : (regionShort ? (' — ' + regionShort) : '');
+    let seoTitle = w.name + (w.city ? (' in ' + w.city) : '') + knownBit;
+    if (seoTitle.length > 62) {
+      seoTitle = w.name + (w.city ? (' — ' + w.city) : '') + (regionShort ? (', ' + regionShort) : '');
+    }
+    if (seoTitle.length > 62) seoTitle = w.name + (w.city ? (' — ' + w.city + ', MI') : '');
+    document.title = seoTitle;
 
     // SEO: point canonical + social meta at this winery's pre-rendered page
     // (slug strips apostrophes to match the /wineries/<slug>/ filenames)
@@ -741,15 +755,27 @@ const WINERIES = [{"name":"Chateau Grand Traverse","region":"Old Mission","type"
       .replace(/[^a-z0-9]+/g, '-')
       .replace(/(^-|-$)/g, '');
     const wineryUrl = 'https://michiganvineyards.com/wineries/' + seoSlug;
-    const hoursBit = w.hours
-      ? ((/^(seasonal|by appointment)/i.test(String(w.hours).trim())
-          ? (' Hours listed as ' + String(w.hours).toLowerCase() + ' — confirm before you go.')
-          : (' Tasting room hours: ' + w.hours + '.')))
-      : '';
-    const seoDesc = 'Visit ' + w.name + ' in ' + w.city + ', Michigan.' +
+    const regionPhrase = ({
+      'Old Mission':'Old Mission Peninsula','Leelanau':'the Leelanau Peninsula',
+      'Lake Michigan Shore':'Lake Michigan Shore','Fennville':'the Fennville AVA',
+      'Tip of the Mitt':'Tip of the Mitt','Southeast Michigan':'Southeast Michigan',
+      'West Michigan':'West Michigan','Central Michigan':'Central Michigan',
+      'Northeast Michigan':'Northeast Michigan','Upper Peninsula':"Michigan's Upper Peninsula"
+    })[w.region] || w.region || 'Michigan wine country';
+    const hoursRaw = String(w.hours || '').trim();
+    const hoursVague = /^(seasonal( hours)?|by appointment|call for hours|varies|n\/a|—|-)?$/i.test(hoursRaw);
+    let hoursBit = '';
+    if (hoursRaw && !hoursVague) hoursBit = ' Tasting room hours: ' + hoursRaw + '.';
+    else if (hoursRaw) hoursBit = ' Hours listed as ' + hoursRaw.toLowerCase() + ' — confirm before you go.';
+    let seoDesc = 'Visit ' + w.name +
+      (w.city ? (' in ' + w.city + ', ' + regionPhrase + '.') : (' in ' + regionPhrase + '.')) +
       (w.type ? (' ' + w.type + '.') : '') +
       hoursBit +
-      (w.known && w.known.length ? ' Known for ' + w.known.slice(0, 3).join(', ') + '.' : '');
+      (w.known && w.known.length ? (' Known for ' + w.known.slice(0, 3).join(', ') + '.') : '');
+    if (seoDesc.length < 135) seoDesc += ' See hours, directions, and visit details.';
+    if (seoDesc.length > 158) {
+      seoDesc = seoDesc.slice(0, 157).replace(/\s+\S*$/, '') + '.';
+    }
     const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute('content', val); };
     const canon = document.querySelector('link[rel="canonical"]');
     if (canon) canon.setAttribute('href', wineryUrl);

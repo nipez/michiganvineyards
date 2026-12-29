@@ -1,6 +1,7 @@
 [
   {
     "name": "Chateau Grand Traverse",
+    "slug": "chateau-grand-traverse",
     "region": "Old Mission",
     "type": "Estate Winery & Tasting Room",
     "featured": true,
@@ -15,11 +16,11 @@
     "city": "Traverse City",
     "badge": "Pioneer · Est. 1974",
     "lat": 44.90688,
-    "lng": -85.51734,
-    "slug": "chateau-grand-traverse"
+    "lng": -85.51734
   },
   {
     "name": "Chateau Chantal",
+    "slug": "chateau-chantal",
     "region": "Old Mission",
     "type": "Winery & B&B Inn",
     "featured": true,
@@ -34,11 +35,11 @@
     "city": "Traverse City",
     "badge": "Featured",
     "lat": 44.90957,
-    "lng": -85.51437,
-    "slug": "chateau-chantal"
+    "lng": -85.51437
   },
   {
     "name": "Peninsula Cellars",
+    "slug": "peninsula-cellars",
     "region": "Old Mission",
     "type": "Family Owned Winery",
     "featured": false,
@@ -53,11 +54,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.9111,
-    "lng": -85.5303,
-    "slug": "peninsula-cellars"
+    "lng": -85.5303
   },
   {
     "name": "Brys Estate Vineyard & Winery",
+    "slug": "brys-estate-vineyard-and-winery",
     "region": "Old Mission",
     "type": "Estate Vineyard & Winery",
     "featured": true,
@@ -71,11 +72,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.8821,
-    "lng": -85.52086,
-    "slug": "brys-estate-vineyard-and-winery"
+    "lng": -85.52086
   },
   {
     "name": "Bowers Harbor Vineyards",
+    "slug": "bowers-harbor-vineyards",
     "region": "Old Mission",
     "type": "Vineyard & Tasting Room",
     "featured": false,
@@ -89,11 +90,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.92753,
-    "lng": -85.52682,
-    "slug": "bowers-harbor-vineyards"
+    "lng": -85.52682
   },
   {
     "name": "2 Lads Winery",
+    "slug": "2-lads-winery",
     "region": "Old Mission",
     "type": "Modern Estate Winery",
     "featured": false,
@@ -107,11 +108,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.89049,
-    "lng": -85.54042,
-    "slug": "2-lads-winery"
+    "lng": -85.54042
   },
   {
     "name": "Mari Vineyards",
+    "slug": "mari-vineyards",
     "region": "Old Mission",
     "type": "Estate Winery & Underground Cellar",
     "featured": true,
@@ -125,11 +126,11 @@
     "city": "Traverse City",
     "badge": "Editors' Pick",
     "lat": 44.93831,
-    "lng": -85.52584,
-    "slug": "mari-vineyards"
+    "lng": -85.52584
   },
   {
     "name": "Bonobo Winery",
+    "slug": "bonobo-winery",
     "region": "Old Mission",
     "type": "Boutique Hillside Winery",
     "featured": false,
@@ -143,11 +144,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.92298,
-    "lng": -85.4955,
-    "slug": "bonobo-winery"
+    "lng": -85.4955
   },
   {
     "name": "Black Star Farms — Old Mission",
+    "slug": "black-star-farms-old-mission",
     "region": "Old Mission",
     "type": "Tasting Room & Winemaking Facility",
     "featured": false,
@@ -161,11 +162,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.85755,
-    "lng": -85.52508,
-    "slug": "black-star-farms-old-mission"
+    "lng": -85.52508
   },
   {
     "name": "Ciccone Vineyard & Winery",
+    "slug": "ciccone-vineyard-and-winery",
     "region": "Old Mission",
     "type": "Family Estate Winery",
     "featured": false,
@@ -179,11 +180,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 44.90598,
-    "lng": -85.54037,
-    "slug": "ciccone-vineyard-and-winery"
+    "lng": -85.54037
   },
   {
     "name": "Verterra Winery",
+    "slug": "verterra-winery",
     "region": "Old Mission",
     "type": "Artisan Winery",
     "featured": false,
@@ -197,11 +198,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.91886,
-    "lng": -85.48665,
-    "slug": "verterra-winery"
+    "lng": -85.48665
   },
   {
     "name": "Black Star Farms — Leelanau",
+    "slug": "black-star-farms-leelanau",
     "region": "Leelanau",
     "type": "Winery, Inn & Culinary Destination",
     "featured": true,
@@ -215,11 +216,11 @@
     "city": "Suttons Bay",
     "badge": "Editors' Pick",
     "lat": 44.98753,
-    "lng": -85.65194,
-    "slug": "black-star-farms-leelanau"
+    "lng": -85.65194
   },
   {
     "name": "L. Mawby | Mawby Sparkling",
+    "slug": "l-mawby-mawby-sparkling",
     "region": "Leelanau",
     "type": "Sparkling Wine House",
     "featured": true,
@@ -233,11 +234,11 @@
     "city": "Suttons Bay",
     "badge": "Featured",
     "lat": 44.96328,
-    "lng": -85.6445,
-    "slug": "l-mawby-mawby-sparkling"
+    "lng": -85.6445
   },
   {
     "name": "Leelanau Cellars",
+    "slug": "leelanau-cellars",
     "region": "Leelanau",
     "type": "Pioneer Estate Winery",
     "featured": true,
@@ -250,11 +251,11 @@
     "city": "Omena",
     "badge": "",
     "lat": 45.04954,
-    "lng": -85.58681,
-    "slug": "leelanau-cellars"
+    "lng": -85.58681
   },
   {
     "name": "Good Harbor Vineyards",
+    "slug": "good-harbor-vineyards",
     "region": "Leelanau",
     "type": "Waterfront Vineyard & Winery",
     "featured": false,
@@ -268,11 +269,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 44.98616,
-    "lng": -85.71013,
-    "slug": "good-harbor-vineyards"
+    "lng": -85.71013
   },
   {
     "name": "Shady Lane Cellars",
+    "slug": "shady-lane-cellars",
     "region": "Leelanau",
     "type": "Winery in Historic Fieldstone Farm",
     "featured": true,
@@ -286,11 +287,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 44.95723,
-    "lng": -85.65611,
-    "slug": "shady-lane-cellars"
+    "lng": -85.65611
   },
   {
     "name": "45 North Vineyard & Winery",
+    "slug": "45-north-vineyard-and-winery",
     "region": "Leelanau",
     "type": "Estate Winery",
     "featured": false,
@@ -304,11 +305,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 44.99123,
-    "lng": -85.71369,
-    "slug": "45-north-vineyard-and-winery"
+    "lng": -85.71369
   },
   {
     "name": "Bel Lago Vineyards & Winery",
+    "slug": "bel-lago-vineyards-and-winery",
     "region": "Leelanau",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -322,11 +323,11 @@
     "city": "Cedar",
     "badge": "",
     "lat": 44.8519,
-    "lng": -85.79845,
-    "slug": "bel-lago-vineyards-and-winery"
+    "lng": -85.79845
   },
   {
     "name": "Left Foot Charley",
+    "slug": "left-foot-charley",
     "region": "Leelanau",
     "type": "Urban Winery",
     "featured": true,
@@ -340,11 +341,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.76603,
-    "lng": -85.65975,
-    "slug": "left-foot-charley"
+    "lng": -85.65975
   },
   {
     "name": "Aurora Cellars",
+    "slug": "aurora-cellars",
     "region": "Leelanau",
     "type": "Boutique Estate Winery",
     "featured": false,
@@ -358,11 +359,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 44.96538,
-    "lng": -85.71516,
-    "slug": "aurora-cellars"
+    "lng": -85.71516
   },
   {
     "name": "Gill's Pier Vineyard & Winery",
+    "slug": "gills-pier-vineyard-and-winery",
     "region": "Leelanau",
     "type": "Small-Batch Estate Winery",
     "featured": false,
@@ -376,11 +377,11 @@
     "city": "Northport",
     "badge": "",
     "lat": 45.13936,
-    "lng": -85.61591,
-    "slug": "gills-pier-vineyard-and-winery"
+    "lng": -85.61591
   },
   {
     "name": "Rove Estate",
+    "slug": "rove-estate",
     "region": "Leelanau",
     "type": "Boutique Winery & Tasting Room",
     "featured": false,
@@ -393,11 +394,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.78595,
-    "lng": -85.66019,
-    "slug": "rove-estate"
+    "lng": -85.66019
   },
   {
     "name": "Raftshol Vineyards",
+    "slug": "raftshol-vineyards",
     "region": "Leelanau",
     "type": "Boutique Winery",
     "featured": false,
@@ -411,11 +412,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 44.99124,
-    "lng": -85.63551,
-    "slug": "raftshol-vineyards"
+    "lng": -85.63551
   },
   {
     "name": "Blustone Vineyards",
+    "slug": "blustone-vineyards",
     "region": "Leelanau",
     "type": "Boutique Winery",
     "featured": false,
@@ -429,11 +430,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 45.00121,
-    "lng": -85.7145,
-    "slug": "blustone-vineyards"
+    "lng": -85.7145
   },
   {
     "name": "Chateau Fontaine",
+    "slug": "chateau-fontaine",
     "region": "Leelanau",
     "type": "Estate Winery",
     "featured": false,
@@ -446,11 +447,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 44.95466,
-    "lng": -85.71297,
-    "slug": "chateau-fontaine"
+    "lng": -85.71297
   },
   {
     "name": "Chateau de Leelanau",
+    "slug": "chateau-de-leelanau",
     "region": "Leelanau",
     "type": "Boutique Winery",
     "featured": false,
@@ -463,11 +464,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 44.94884,
-    "lng": -85.66011,
-    "slug": "chateau-de-leelanau"
+    "lng": -85.66011
   },
   {
     "name": "Good Neighbor Organic Vineyard",
+    "slug": "good-neighbor-organic-vineyard",
     "region": "Leelanau",
     "type": "Certified Organic Vineyard & Winery",
     "featured": false,
@@ -480,11 +481,11 @@
     "city": "Northport",
     "badge": "Organic",
     "lat": 45.12633,
-    "lng": -85.62411,
-    "slug": "good-neighbor-organic-vineyard"
+    "lng": -85.62411
   },
   {
     "name": "Boathouse Vineyards",
+    "slug": "boathouse-vineyards",
     "region": "Leelanau",
     "type": "Vineyard & Winery",
     "featured": false,
@@ -498,11 +499,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 44.97898,
-    "lng": -85.69003,
-    "slug": "boathouse-vineyards"
+    "lng": -85.69003
   },
   {
     "name": "Laurentide Winery",
+    "slug": "laurentide-winery",
     "region": "Leelanau",
     "type": "Modern Boutique Winery",
     "featured": false,
@@ -515,11 +516,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 45.00515,
-    "lng": -85.73013,
-    "slug": "laurentide-winery"
+    "lng": -85.73013
   },
   {
     "name": "Tandem Ciders",
+    "slug": "tandem-ciders",
     "region": "Leelanau",
     "type": "Artisan Cidery & Winery",
     "featured": false,
@@ -533,11 +534,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 45.00984,
-    "lng": -85.66045,
-    "slug": "tandem-ciders"
+    "lng": -85.66045
   },
   {
     "name": "Brengman Family Wines",
+    "slug": "brengman-family-wines",
     "region": "Leelanau",
     "type": "Estate Winery & Tasting Room",
     "featured": false,
@@ -551,11 +552,11 @@
     "city": "Traverse City",
     "badge": "",
     "lat": 44.76515,
-    "lng": -85.61665,
-    "slug": "brengman-family-wines"
+    "lng": -85.61665
   },
   {
     "name": "Amoritas Vineyards",
+    "slug": "amoritas-vineyards",
     "region": "Leelanau",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -569,11 +570,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 45.01419,
-    "lng": -85.72816,
-    "slug": "amoritas-vineyards"
+    "lng": -85.72816
   },
   {
     "name": "Bos Farmhouse",
+    "slug": "bos-farmhouse",
     "region": "Leelanau",
     "type": "Winery & Tasting Room",
     "featured": false,
@@ -586,11 +587,11 @@
     "city": "Elk Rapids",
     "badge": "",
     "lat": 44.90354,
-    "lng": -85.41718,
-    "slug": "bos-farmhouse"
+    "lng": -85.41718
   },
   {
     "name": "Tabone Vineyards",
+    "slug": "tabone-vineyards",
     "region": "Leelanau",
     "type": "Boutique Winery",
     "featured": false,
@@ -603,11 +604,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 44.98311,
-    "lng": -85.67895,
-    "slug": "tabone-vineyards"
+    "lng": -85.67895
   },
   {
     "name": "Willow Vineyard",
+    "slug": "willow-vineyard",
     "region": "Leelanau",
     "type": "Boutique Winery",
     "featured": false,
@@ -620,11 +621,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 45.02045,
-    "lng": -85.64065,
-    "slug": "willow-vineyard"
+    "lng": -85.64065
   },
   {
     "name": "Silver Leaf Vineyard & Winery",
+    "slug": "silver-leaf-vineyard-and-winery",
     "region": "Leelanau",
     "type": "Small-Batch Winery",
     "featured": false,
@@ -637,11 +638,11 @@
     "city": "Suttons Bay",
     "badge": "",
     "lat": 44.92701,
-    "lng": -85.64257,
-    "slug": "silver-leaf-vineyard-and-winery"
+    "lng": -85.64257
   },
   {
     "name": "Hawthorne Vineyards",
+    "slug": "hawthorne-vineyards",
     "region": "Leelanau",
     "type": "Boutique Winery",
     "featured": false,
@@ -654,11 +655,11 @@
     "city": "Lake Leelanau",
     "badge": "",
     "lat": 44.97819,
-    "lng": -85.67954,
-    "slug": "hawthorne-vineyards"
+    "lng": -85.67954
   },
   {
     "name": "Gilchrist Farm Winery",
+    "slug": "gilchrist-farm-winery",
     "region": "Leelanau",
     "type": "Farm Winery",
     "featured": false,
@@ -671,11 +672,11 @@
     "city": "Suttons Bay",
     "badge": "New",
     "lat": 44.92192,
-    "lng": -85.64245,
-    "slug": "gilchrist-farm-winery"
+    "lng": -85.64245
   },
   {
     "name": "St. Julian Winery",
+    "slug": "st-julian-winery",
     "region": "Lake Michigan Shore",
     "type": "Michigan's Oldest Winery",
     "featured": true,
@@ -688,11 +689,11 @@
     "city": "Paw Paw",
     "badge": "Est. 1921",
     "lat": 42.2099,
-    "lng": -85.89198,
-    "slug": "st-julian-winery"
+    "lng": -85.89198
   },
   {
     "name": "Round Barn Winery",
+    "slug": "round-barn-winery",
     "region": "Lake Michigan Shore",
     "type": "Winery, Brewery & Distillery",
     "featured": true,
@@ -705,11 +706,11 @@
     "city": "Baroda",
     "badge": "Featured",
     "lat": 41.9509,
-    "lng": -86.49013,
-    "slug": "round-barn-winery"
+    "lng": -86.49013
   },
   {
     "name": "Tabor Hill Winery & Restaurant",
+    "slug": "tabor-hill-winery-and-restaurant",
     "region": "Lake Michigan Shore",
     "type": "Pioneer Estate Winery & Restaurant",
     "featured": true,
@@ -722,11 +723,11 @@
     "city": "Buchanan",
     "badge": "Pioneer · 1971",
     "lat": 41.82174,
-    "lng": -86.35707,
-    "slug": "tabor-hill-winery-and-restaurant"
+    "lng": -86.35707
   },
   {
     "name": "Domaine Berrien Cellars",
+    "slug": "domaine-berrien-cellars",
     "region": "Lake Michigan Shore",
     "type": "Estate Vineyard & Winery",
     "featured": true,
@@ -740,11 +741,11 @@
     "city": "Berrien Springs",
     "badge": "Editors' Pick",
     "lat": 41.94977,
-    "lng": -86.34423,
-    "slug": "domaine-berrien-cellars"
+    "lng": -86.34423
   },
   {
     "name": "Hickory Creek Winery",
+    "slug": "hickory-creek-winery",
     "region": "Lake Michigan Shore",
     "type": "Estate Winery & Tasting Room",
     "featured": false,
@@ -758,11 +759,11 @@
     "city": "Buchanan",
     "badge": "",
     "lat": 41.8246,
-    "lng": -86.35292,
-    "slug": "hickory-creek-winery"
+    "lng": -86.35292
   },
   {
     "name": "12 Corners Vineyards",
+    "slug": "12-corners-vineyards",
     "region": "Lake Michigan Shore",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -776,11 +777,11 @@
     "city": "Benton Harbor",
     "badge": "",
     "lat": 42.11156,
-    "lng": -86.45849,
-    "slug": "12-corners-vineyards"
+    "lng": -86.45849
   },
   {
     "name": "White Pine Winery",
+    "slug": "white-pine-winery",
     "region": "Lake Michigan Shore",
     "type": "Boutique Winery",
     "featured": false,
@@ -794,11 +795,11 @@
     "city": "St. Joseph",
     "badge": "",
     "lat": 42.10315,
-    "lng": -86.47679,
-    "slug": "white-pine-winery"
+    "lng": -86.47679
   },
   {
     "name": "Contessa Wine Cellars",
+    "slug": "contessa-wine-cellars",
     "region": "Lake Michigan Shore",
     "type": "Italian-Inspired Winery",
     "featured": false,
@@ -812,11 +813,11 @@
     "city": "Coloma",
     "badge": "",
     "lat": 42.18297,
-    "lng": -86.31345,
-    "slug": "contessa-wine-cellars"
+    "lng": -86.31345
   },
   {
     "name": "Lemon Creek Winery",
+    "slug": "lemon-creek-winery",
     "region": "Lake Michigan Shore",
     "type": "Historic Family Estate",
     "featured": false,
@@ -830,11 +831,11 @@
     "city": "Berrien Springs",
     "badge": "",
     "lat": 41.93595,
-    "lng": -86.33617,
-    "slug": "lemon-creek-winery"
+    "lng": -86.33617
   },
   {
     "name": "Baroda Founders Wine Cellar",
+    "slug": "baroda-founders-wine-cellar",
     "region": "Lake Michigan Shore",
     "type": "Estate Winery & Tasting Room",
     "featured": false,
@@ -847,11 +848,11 @@
     "city": "Baroda",
     "badge": "",
     "lat": 41.94757,
-    "lng": -86.49184,
-    "slug": "baroda-founders-wine-cellar"
+    "lng": -86.49184
   },
   {
     "name": "Cody Kresta Vineyard & Winery",
+    "slug": "cody-kresta-vineyard-and-winery",
     "region": "Lake Michigan Shore",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -864,11 +865,11 @@
     "city": "Mattawan",
     "badge": "",
     "lat": 42.20295,
-    "lng": -85.78129,
-    "slug": "cody-kresta-vineyard-and-winery"
+    "lng": -85.78129
   },
   {
     "name": "Filkins Vineyards",
+    "slug": "filkins-vineyards",
     "region": "Lake Michigan Shore",
     "type": "Family Estate Winery",
     "featured": false,
@@ -878,14 +879,14 @@
       "Rosé"
     ],
     "hours": "Fri–Sun 12–5pm",
-    "city": "Mattawan",
+    "city": "Coloma",
     "badge": "",
-    "lat": 42.20804,
-    "lng": -85.79284,
-    "slug": "filkins-vineyards"
+    "lat": 42.18103,
+    "lng": -86.28864
   },
   {
     "name": "Golden Muse Winery",
+    "slug": "golden-muse-winery",
     "region": "Lake Michigan Shore",
     "type": "Boutique Art Winery",
     "featured": false,
@@ -898,11 +899,11 @@
     "city": "Baroda",
     "badge": "",
     "lat": 41.96973,
-    "lng": -86.49086,
-    "slug": "golden-muse-winery"
+    "lng": -86.49086
   },
   {
     "name": "Lake Michigan Vintners",
+    "slug": "lake-michigan-vintners",
     "region": "Lake Michigan Shore",
     "type": "College Winery & Tasting Room",
     "featured": false,
@@ -915,11 +916,11 @@
     "city": "Benton Harbor",
     "badge": "",
     "lat": 42.10591,
-    "lng": -86.45788,
-    "slug": "lake-michigan-vintners"
+    "lng": -86.45788
   },
   {
     "name": "Lawton Ridge Winery",
+    "slug": "lawton-ridge-winery",
     "region": "Lake Michigan Shore",
     "type": "Estate Winery",
     "featured": false,
@@ -931,11 +932,11 @@
     "city": "Lawton",
     "badge": "",
     "lat": 42.17255,
-    "lng": -85.84983,
-    "slug": "lawton-ridge-winery"
+    "lng": -85.84983
   },
   {
     "name": "Solasta Winery",
+    "slug": "solasta-winery",
     "region": "Lake Michigan Shore",
     "type": "Boutique Winery & Tasting Room",
     "featured": false,
@@ -948,11 +949,11 @@
     "city": "Baroda",
     "badge": "",
     "lat": 41.96178,
-    "lng": -86.49891,
-    "slug": "solasta-winery"
+    "lng": -86.49891
   },
   {
     "name": "Dablon Vineyards & Winery",
+    "slug": "dablon-vineyards-and-winery",
     "region": "Lake Michigan Shore",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -966,11 +967,11 @@
     "city": "Baroda",
     "badge": "",
     "lat": 41.97937,
-    "lng": -86.48326,
-    "slug": "dablon-vineyards-and-winery"
+    "lng": -86.48326
   },
   {
     "name": "Karma Vista Vineyards",
+    "slug": "karma-vista-vineyards",
     "region": "Lake Michigan Shore",
     "type": "Vineyard & Winery",
     "featured": false,
@@ -984,11 +985,11 @@
     "city": "Coloma",
     "badge": "",
     "lat": 42.18568,
-    "lng": -86.31669,
-    "slug": "karma-vista-vineyards"
+    "lng": -86.31669
   },
   {
     "name": "Free Run Cellars",
+    "slug": "free-run-cellars",
     "region": "Lake Michigan Shore",
     "type": "Estate Winery",
     "featured": false,
@@ -1002,11 +1003,11 @@
     "city": "Berrien Springs",
     "badge": "",
     "lat": 41.93487,
-    "lng": -86.34595,
-    "slug": "free-run-cellars"
+    "lng": -86.34595
   },
   {
     "name": "Lazy Ballerina Winery",
+    "slug": "lazy-ballerina-winery",
     "region": "Lake Michigan Shore",
     "type": "Boutique Tasting Room",
     "featured": false,
@@ -1019,11 +1020,11 @@
     "city": "St. Joseph",
     "badge": "",
     "lat": 42.0985,
-    "lng": -86.47699,
-    "slug": "lazy-ballerina-winery"
+    "lng": -86.47699
   },
   {
     "name": "Stranger Wine Company",
+    "slug": "stranger-wine-company",
     "region": "Lake Michigan Shore",
     "type": "Boutique Winery",
     "featured": false,
@@ -1035,11 +1036,11 @@
     "city": "Niles",
     "badge": "",
     "lat": 41.82442,
-    "lng": -86.25834,
-    "slug": "stranger-wine-company"
+    "lng": -86.25834
   },
   {
     "name": "Fenn Valley Vineyards",
+    "slug": "fenn-valley-vineyards",
     "region": "Fennville",
     "type": "Pioneer Estate Winery",
     "featured": true,
@@ -1053,11 +1054,11 @@
     "city": "Fennville",
     "badge": "Est. 1973",
     "lat": 42.59501,
-    "lng": -86.09615,
-    "slug": "fenn-valley-vineyards"
+    "lng": -86.09615
   },
   {
     "name": "Virtue Cider",
+    "slug": "virtue-cider",
     "region": "Fennville",
     "type": "Farm Cidery & Taproom",
     "featured": true,
@@ -1070,11 +1071,11 @@
     "city": "Fennville",
     "badge": "Featured",
     "lat": 42.591,
-    "lng": -86.09355,
-    "slug": "virtue-cider"
+    "lng": -86.09355
   },
   {
     "name": "Modales Wines",
+    "slug": "modales-wines",
     "region": "Fennville",
     "type": "Boutique Winery & Tasting Room",
     "featured": false,
@@ -1088,11 +1089,11 @@
     "city": "Fennville",
     "badge": "",
     "lat": 42.57794,
-    "lng": -86.10092,
-    "slug": "modales-wines"
+    "lng": -86.10092
   },
   {
     "name": "Crane's Winery",
+    "slug": "cranes-winery",
     "region": "Fennville",
     "type": "Orchard Winery & Pie Pantry",
     "featured": false,
@@ -1106,11 +1107,11 @@
     "city": "Fennville",
     "badge": "",
     "lat": 42.57772,
-    "lng": -86.10993,
-    "slug": "cranes-winery"
+    "lng": -86.10993
   },
   {
     "name": "Cogdal Vineyards",
+    "slug": "cogdal-vineyards",
     "region": "Fennville",
     "type": "Boutique Vineyard & Winery",
     "featured": false,
@@ -1123,11 +1124,11 @@
     "city": "Fennville",
     "badge": "",
     "lat": 42.61174,
-    "lng": -86.11294,
-    "slug": "cogdal-vineyards"
+    "lng": -86.11294
   },
   {
     "name": "Fox and Hen Winery",
+    "slug": "fox-and-hen-winery",
     "region": "Fennville",
     "type": "Small-Batch Estate Winery",
     "featured": false,
@@ -1139,11 +1140,11 @@
     "city": "Grand Haven",
     "badge": "New",
     "lat": 43.0584,
-    "lng": -86.22387,
-    "slug": "fox-and-hen-winery"
+    "lng": -86.22387
   },
   {
     "name": "J. Petter Wine Gallery",
+    "slug": "j-petter-wine-gallery",
     "region": "Fennville",
     "type": "Gallery & Tasting Room",
     "featured": false,
@@ -1155,11 +1156,11 @@
     "city": "Douglas",
     "badge": "",
     "lat": 42.65016,
-    "lng": -86.20091,
-    "slug": "j-petter-wine-gallery"
+    "lng": -86.20091
   },
   {
     "name": "468 Urban Winery",
+    "slug": "468-urban-winery",
     "region": "Fennville",
     "type": "Urban Winery & Event Space",
     "featured": false,
@@ -1171,11 +1172,11 @@
     "city": "Portage",
     "badge": "New",
     "lat": 42.20862,
-    "lng": -85.57808,
-    "slug": "468-urban-winery"
+    "lng": -85.57808
   },
   {
     "name": "Blu Dot Farm & Vineyard",
+    "slug": "blu-dot-farm-and-vineyard",
     "region": "Fennville",
     "type": "Farm Vineyard & Winery",
     "featured": false,
@@ -1187,11 +1188,11 @@
     "city": "Fennville",
     "badge": "New",
     "lat": 42.57628,
-    "lng": -86.08647,
-    "slug": "blu-dot-farm-and-vineyard"
+    "lng": -86.08647
   },
   {
     "name": "Red Barn Market & Winery",
+    "slug": "red-barn-market-and-winery",
     "region": "Fennville",
     "type": "Farm Market & Winery",
     "featured": false,
@@ -1204,11 +1205,11 @@
     "city": "Fennville",
     "badge": "",
     "lat": 42.59669,
-    "lng": -86.12401,
-    "slug": "red-barn-market-and-winery"
+    "lng": -86.12401
   },
   {
     "name": "Mackinaw Trail Winery",
+    "slug": "mackinaw-trail-winery",
     "region": "Tip of the Mitt",
     "type": "Estate Winery",
     "featured": true,
@@ -1222,11 +1223,11 @@
     "city": "Petoskey",
     "badge": "Featured",
     "lat": 45.37205,
-    "lng": -84.96083,
-    "slug": "mackinaw-trail-winery"
+    "lng": -84.96083
   },
   {
     "name": "Petoskey Farms Vineyard & Winery",
+    "slug": "petoskey-farms-vineyard-and-winery",
     "region": "Tip of the Mitt",
     "type": "Estate Vineyard & Winery",
     "featured": true,
@@ -1240,11 +1241,11 @@
     "city": "Petoskey",
     "badge": "",
     "lat": 45.37875,
-    "lng": -84.96278,
-    "slug": "petoskey-farms-vineyard-and-winery"
+    "lng": -84.96278
   },
   {
     "name": "Walloon Lake Winery",
+    "slug": "walloon-lake-winery",
     "region": "Tip of the Mitt",
     "type": "Lakeside Winery",
     "featured": false,
@@ -1257,11 +1258,11 @@
     "city": "Walloon Lake",
     "badge": "",
     "lat": 45.25816,
-    "lng": -84.93307,
-    "slug": "walloon-lake-winery"
+    "lng": -84.93307
   },
   {
     "name": "Maple Moon Sugarbush & Winery",
+    "slug": "maple-moon-sugarbush-and-winery",
     "region": "Tip of the Mitt",
     "type": "Maple Winery",
     "featured": false,
@@ -1274,11 +1275,11 @@
     "city": "Petoskey",
     "badge": "",
     "lat": 45.38315,
-    "lng": -84.96413,
-    "slug": "maple-moon-sugarbush-and-winery"
+    "lng": -84.96413
   },
   {
     "name": "Pond Hill Farm",
+    "slug": "pond-hill-farm",
     "region": "Tip of the Mitt",
     "type": "Farm Winery, Brewery & Market",
     "featured": false,
@@ -1291,11 +1292,11 @@
     "city": "Harbor Springs",
     "badge": "",
     "lat": 45.43198,
-    "lng": -84.9863,
-    "slug": "pond-hill-farm"
+    "lng": -84.9863
   },
   {
     "name": "Crooked Vine Winery",
+    "slug": "crooked-vine-winery",
     "region": "Tip of the Mitt",
     "type": "Micro-Winery & Tasting Room",
     "featured": false,
@@ -1308,11 +1309,11 @@
     "city": "Alanson",
     "badge": "",
     "lat": 45.4403,
-    "lng": -84.78181,
-    "slug": "crooked-vine-winery"
+    "lng": -84.78181
   },
   {
     "name": "Royal Farms",
+    "slug": "royal-farms",
     "region": "Tip of the Mitt",
     "type": "Farm Winery & Cidery",
     "featured": false,
@@ -1325,11 +1326,11 @@
     "city": "Ellsworth",
     "badge": "",
     "lat": 45.17458,
-    "lng": -85.24513,
-    "slug": "royal-farms"
+    "lng": -85.24513
   },
   {
     "name": "Rudbeckia Winery",
+    "slug": "rudbeckia-winery",
     "region": "Tip of the Mitt",
     "type": "Winery & Brewstillery",
     "featured": false,
@@ -1342,11 +1343,11 @@
     "city": "Petoskey",
     "badge": "",
     "lat": 45.39197,
-    "lng": -84.96032,
-    "slug": "rudbeckia-winery"
+    "lng": -84.96032
   },
   {
     "name": "Seasons of the North",
+    "slug": "seasons-of-the-north",
     "region": "Tip of the Mitt",
     "type": "Boutique Winery",
     "featured": false,
@@ -1359,11 +1360,11 @@
     "city": "Petoskey",
     "badge": "",
     "lat": 45.36628,
-    "lng": -84.93923,
-    "slug": "seasons-of-the-north"
+    "lng": -84.93923
   },
   {
     "name": "Bee Well Meadery",
+    "slug": "bee-well-meadery",
     "region": "Tip of the Mitt",
     "type": "Meadery & Cidery",
     "featured": false,
@@ -1376,11 +1377,11 @@
     "city": "Bellaire",
     "badge": "",
     "lat": 44.96864,
-    "lng": -85.21297,
-    "slug": "bee-well-meadery"
+    "lng": -85.21297
   },
   {
     "name": "Nicholas Black River Vineyard",
+    "slug": "nicholas-black-river-vineyard",
     "region": "Tip of the Mitt",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -1392,11 +1393,11 @@
     "city": "Cheboygan",
     "badge": "",
     "lat": 45.43383,
-    "lng": -84.47607,
-    "slug": "nicholas-black-river-vineyard"
+    "lng": -84.47607
   },
   {
     "name": "Boyne Valley Vineyards",
+    "slug": "boyne-valley-vineyards",
     "region": "Tip of the Mitt",
     "type": "Family Estate Winery",
     "featured": false,
@@ -1409,11 +1410,11 @@
     "city": "Boyne City",
     "badge": "",
     "lat": 45.20872,
-    "lng": -85.01351,
-    "slug": "boyne-valley-vineyards"
+    "lng": -85.01351
   },
   {
     "name": "End of the Road Winery",
+    "slug": "end-of-the-road-winery",
     "region": "Tip of the Mitt",
     "type": "Winery & Tasting Room",
     "featured": false,
@@ -1425,11 +1426,11 @@
     "city": "Petoskey",
     "badge": "",
     "lat": 45.35973,
-    "lng": -84.93816,
-    "slug": "end-of-the-road-winery"
+    "lng": -84.93816
   },
   {
     "name": "Burrone Family Vineyards",
+    "slug": "burrone-family-vineyards",
     "region": "Tip of the Mitt",
     "type": "Estate Vineyard & Winery",
     "featured": false,
@@ -1441,11 +1442,11 @@
     "city": "Lachine",
     "badge": "New",
     "lat": 45.0753,
-    "lng": -83.72148,
-    "slug": "burrone-family-vineyards"
+    "lng": -83.72148
   },
   {
     "name": "Detroit Vineyards",
+    "slug": "detroit-vineyards",
     "region": "Southeast Michigan",
     "type": "Urban Winery",
     "featured": true,
@@ -1457,11 +1458,11 @@
     "city": "Detroit",
     "badge": "",
     "lat": 42.33633,
-    "lng": -83.05021,
-    "slug": "detroit-vineyards"
+    "lng": -83.05021
   },
   {
     "name": "B. Nektar Meadery",
+    "slug": "b-nektar-meadery",
     "region": "Southeast Michigan",
     "type": "Craft Meadery",
     "featured": false,
@@ -1474,11 +1475,11 @@
     "city": "Ferndale",
     "badge": "",
     "lat": 42.45313,
-    "lng": -83.13259,
-    "slug": "b-nektar-meadery"
+    "lng": -83.13259
   },
   {
     "name": "Bløm Meadworks",
+    "slug": "bl-m-meadworks",
     "region": "Southeast Michigan",
     "type": "Session Mead & Cider",
     "featured": false,
@@ -1491,11 +1492,11 @@
     "city": "Ann Arbor",
     "badge": "",
     "lat": 42.27374,
-    "lng": -83.74563,
-    "slug": "bl-m-meadworks"
+    "lng": -83.74563
   },
   {
     "name": "Black Fire Winery",
+    "slug": "black-fire-winery",
     "region": "Southeast Michigan",
     "type": "Vineyard & Winery",
     "featured": false,
@@ -1507,11 +1508,11 @@
     "city": "Tecumseh",
     "badge": "",
     "lat": 41.99868,
-    "lng": -83.94917,
-    "slug": "black-fire-winery"
+    "lng": -83.94917
   },
   {
     "name": "Cherry Creek Cellars",
+    "slug": "cherry-creek-cellars",
     "region": "Southeast Michigan",
     "type": "Winery & Tasting Room",
     "featured": false,
@@ -1523,11 +1524,11 @@
     "city": "Brooklyn",
     "badge": "",
     "lat": 42.11023,
-    "lng": -84.24358,
-    "slug": "cherry-creek-cellars"
+    "lng": -84.24358
   },
   {
     "name": "Chateau Aeronautique Winery",
+    "slug": "chateau-aeronautique-winery",
     "region": "Southeast Michigan",
     "type": "Aviation-Themed Winery",
     "featured": false,
@@ -1539,11 +1540,11 @@
     "city": "Onsted",
     "badge": "",
     "lat": 42.01162,
-    "lng": -84.19404,
-    "slug": "chateau-aeronautique-winery"
+    "lng": -84.19404
   },
   {
     "name": "Pentamere Winery",
+    "slug": "pentamere-winery",
     "region": "Southeast Michigan",
     "type": "Downtown Winery",
     "featured": false,
@@ -1555,11 +1556,11 @@
     "city": "Tecumseh",
     "badge": "",
     "lat": 42.00456,
-    "lng": -83.93655,
-    "slug": "pentamere-winery"
+    "lng": -83.93655
   },
   {
     "name": "Flying Otter Winery",
+    "slug": "flying-otter-winery",
     "region": "Southeast Michigan",
     "type": "Winery & Tasting Room",
     "featured": false,
@@ -1571,11 +1572,11 @@
     "city": "Adrian",
     "badge": "",
     "lat": 41.90544,
-    "lng": -84.03809,
-    "slug": "flying-otter-winery"
+    "lng": -84.03809
   },
   {
     "name": "Blake's Hard Cider",
+    "slug": "blakes-hard-cider",
     "region": "Southeast Michigan",
     "type": "Craft Cidery & Taproom",
     "featured": false,
@@ -1588,11 +1589,11 @@
     "city": "Armada",
     "badge": "",
     "lat": 42.85133,
-    "lng": -82.88186,
-    "slug": "blakes-hard-cider"
+    "lng": -82.88186
   },
   {
     "name": "Superior Lakes Winery",
+    "slug": "superior-lakes-winery",
     "region": "Southeast Michigan",
     "type": "Winery, Mead & Cider",
     "featured": false,
@@ -1605,11 +1606,11 @@
     "city": "Harrison Township",
     "badge": "",
     "lat": 42.57698,
-    "lng": -82.82182,
-    "slug": "superior-lakes-winery"
+    "lng": -82.82182
   },
   {
     "name": "Michigan by the Bottle",
+    "slug": "michigan-by-the-bottle",
     "region": "Southeast Michigan",
     "type": "Michigan Wine Tasting Room",
     "featured": false,
@@ -1621,11 +1622,11 @@
     "city": "Royal Oak",
     "badge": "",
     "lat": 42.49397,
-    "lng": -83.14924,
-    "slug": "michigan-by-the-bottle"
+    "lng": -83.14924
   },
   {
     "name": "3 North Vines",
+    "slug": "3-north-vines",
     "region": "Southeast Michigan",
     "type": "Vineyard & Winery",
     "featured": false,
@@ -1637,11 +1638,11 @@
     "city": "Croswell",
     "badge": "",
     "lat": 43.28313,
-    "lng": -82.62216,
-    "slug": "3-north-vines"
+    "lng": -82.62216
   },
   {
     "name": "B&B Wines",
+    "slug": "bandb-wines",
     "region": "Southeast Michigan",
     "type": "Small-Batch Winery",
     "featured": false,
@@ -1654,11 +1655,11 @@
     "city": "Sanilac County",
     "badge": "",
     "lat": 43.40765,
-    "lng": -82.82137,
-    "slug": "bandb-wines"
+    "lng": -82.82137
   },
   {
     "name": "Dizzy Daisy Winery & Vineyard",
+    "slug": "dizzy-daisy-winery-and-vineyard",
     "region": "Southeast Michigan",
     "type": "Winery & Vineyard",
     "featured": false,
@@ -1670,11 +1671,11 @@
     "city": "Bad Axe",
     "badge": "",
     "lat": 43.79414,
-    "lng": -82.99969,
-    "slug": "dizzy-daisy-winery-and-vineyard"
+    "lng": -82.99969
   },
   {
     "name": "Green Barn Winery",
+    "slug": "green-barn-winery",
     "region": "Southeast Michigan",
     "type": "Sulfite-Free Winery",
     "featured": false,
@@ -1686,11 +1687,11 @@
     "city": "Smith's Creek",
     "badge": "",
     "lat": 42.90384,
-    "lng": -82.60154,
-    "slug": "green-barn-winery"
+    "lng": -82.60154
   },
   {
     "name": "The Winery North of 12",
+    "slug": "the-winery-north-of-12",
     "region": "Southeast Michigan",
     "type": "Boutique Winery",
     "featured": false,
@@ -1702,11 +1703,11 @@
     "city": "Brooklyn",
     "badge": "",
     "lat": 42.11784,
-    "lng": -84.24769,
-    "slug": "the-winery-north-of-12"
+    "lng": -84.24769
   },
   {
     "name": "Sandhill Crane Vineyards",
+    "slug": "sandhill-crane-vineyards",
     "region": "Southeast Michigan",
     "type": "Vineyard & Winery",
     "featured": false,
@@ -1719,11 +1720,11 @@
     "city": "Jackson",
     "badge": "",
     "lat": 42.23817,
-    "lng": -84.40275,
-    "slug": "sandhill-crane-vineyards"
+    "lng": -84.40275
   },
   {
     "name": "1668 Winery & Soo Brewing",
+    "slug": "1668-winery-and-soo-brewing",
     "region": "Upper Peninsula",
     "type": "Winery & Brewery",
     "featured": false,
@@ -1736,11 +1737,11 @@
     "city": "Sault Ste. Marie",
     "badge": "",
     "lat": 46.50266,
-    "lng": -84.34311,
-    "slug": "1668-winery-and-soo-brewing"
+    "lng": -84.34311
   },
   {
     "name": "Yooper Winery",
+    "slug": "yooper-winery",
     "region": "Upper Peninsula",
     "type": "Cold-Climate Winery",
     "featured": false,
@@ -1752,11 +1753,11 @@
     "city": "Menominee",
     "badge": "",
     "lat": 45.57291,
-    "lng": -87.5582,
-    "slug": "yooper-winery"
+    "lng": -87.5582
   },
   {
     "name": "Northern Sun Winery",
+    "slug": "northern-sun-winery",
     "region": "Upper Peninsula",
     "type": "Vineyard & Winery",
     "featured": false,
@@ -1768,11 +1769,11 @@
     "city": "Bark River",
     "badge": "",
     "lat": 45.71545,
-    "lng": -87.30111,
-    "slug": "northern-sun-winery"
+    "lng": -87.30111
   },
   {
     "name": "Leigh's Garden Winery",
+    "slug": "leighs-garden-winery",
     "region": "Upper Peninsula",
     "type": "Garden Winery",
     "featured": false,
@@ -1784,11 +1785,11 @@
     "city": "Escanaba",
     "badge": "",
     "lat": 45.74194,
-    "lng": -87.06973,
-    "slug": "leighs-garden-winery"
+    "lng": -87.06973
   },
   {
     "name": "Threefold Vine Winery",
+    "slug": "threefold-vine-winery",
     "region": "Upper Peninsula",
     "type": "Winery & Tasting Room",
     "featured": false,
@@ -1800,11 +1801,11 @@
     "city": "Garden",
     "badge": "",
     "lat": 45.77906,
-    "lng": -86.5554,
-    "slug": "threefold-vine-winery"
+    "lng": -86.5554
   },
   {
     "name": "Mackinac Trail Winery — St. Ignace",
+    "slug": "mackinac-trail-winery-st-ignace",
     "region": "Upper Peninsula",
     "type": "Tasting Room",
     "featured": false,
@@ -1817,11 +1818,11 @@
     "city": "St. Ignace",
     "badge": "",
     "lat": 45.87603,
-    "lng": -84.72562,
-    "slug": "mackinac-trail-winery-st-ignace"
+    "lng": -84.72562
   },
   {
     "name": "Lume Cannabis & Pere Marquette Winery",
+    "slug": "lume-cannabis-and-pere-marquette-winery",
     "region": "Upper Peninsula",
     "type": "Winery",
     "featured": false,
@@ -1833,11 +1834,11 @@
     "city": "Ludington",
     "badge": "",
     "lat": 43.96076,
-    "lng": -86.4485,
-    "slug": "lume-cannabis-and-pere-marquette-winery"
+    "lng": -86.4485
   },
   {
     "name": "Nathaniel Rose Wines",
+    "slug": "nathaniel-rose-wines",
     "region": "Central Michigan",
     "type": "Multi-Region Winery",
     "featured": false,
@@ -1851,11 +1852,11 @@
     "city": "Frankenmuth",
     "badge": "",
     "lat": 43.32472,
-    "lng": -83.74087,
-    "slug": "nathaniel-rose-wines"
+    "lng": -83.74087
   },
   {
     "name": "Country Corner Winery",
+    "slug": "country-corner-winery",
     "region": "Northeast Michigan",
     "type": "Country Winery",
     "featured": false,
@@ -1868,11 +1869,11 @@
     "city": "Rose City",
     "badge": "",
     "lat": 44.41409,
-    "lng": -84.1142,
-    "slug": "country-corner-winery"
+    "lng": -84.1142
   },
   {
     "name": "Rose Valley Winery",
+    "slug": "rose-valley-winery",
     "region": "Northeast Michigan",
     "type": "Boutique Winery",
     "featured": false,
@@ -1885,11 +1886,11 @@
     "city": "Rose City",
     "badge": "",
     "lat": 44.43163,
-    "lng": -84.12084,
-    "slug": "rose-valley-winery"
+    "lng": -84.12084
   },
   {
     "name": "Northern Natural Winery",
+    "slug": "northern-natural-winery",
     "region": "Northeast Michigan",
     "type": "Organic Winery & Cidery",
     "featured": false,
@@ -1901,11 +1902,11 @@
     "city": "Omena",
     "badge": "",
     "lat": 45.04903,
-    "lng": -85.59534,
-    "slug": "northern-natural-winery"
+    "lng": -85.59534
   },
   {
     "name": "Verterra Cellars",
+    "slug": "verterra-cellars",
     "region": "Central Michigan",
     "type": "Artisan Winery",
     "featured": false,
@@ -1918,11 +1919,11 @@
     "city": "Leland",
     "badge": "",
     "lat": 45.02548,
-    "lng": -85.75483,
-    "slug": "verterra-cellars"
+    "lng": -85.75483
   },
   {
     "name": "Pink Barrel Cellars",
+    "slug": "pink-barrel-cellars",
     "region": "Central Michigan",
     "type": "Farm Market Winery",
     "featured": false,
@@ -1934,11 +1935,11 @@
     "city": "Grand Rapids",
     "badge": "",
     "lat": 42.95548,
-    "lng": -85.66732,
-    "slug": "pink-barrel-cellars"
+    "lng": -85.66732
   },
   {
     "name": "Peat's Cider Social",
+    "slug": "peats-cider-social",
     "region": "Central Michigan",
     "type": "Craft Cidery",
     "featured": false,
@@ -1950,11 +1951,11 @@
     "city": "Grand Rapids",
     "badge": "",
     "lat": 42.96319,
-    "lng": -85.6597,
-    "slug": "peats-cider-social"
+    "lng": -85.6597
   },
   {
     "name": "Robinette's Apple Haus & Winery",
+    "slug": "robinettes-apple-haus-and-winery",
     "region": "Central Michigan",
     "type": "Farm Winery",
     "featured": false,
@@ -1967,11 +1968,11 @@
     "city": "Grand Rapids",
     "badge": "",
     "lat": 42.96991,
-    "lng": -85.65787,
-    "slug": "robinettes-apple-haus-and-winery"
+    "lng": -85.65787
   },
   {
     "name": "Wyncroft",
+    "slug": "wyncroft",
     "region": "Lake Michigan Shore",
     "type": "Premium Estate Winery",
     "featured": false,
@@ -1983,11 +1984,11 @@
     "city": "Buchanan",
     "badge": "",
     "lat": 41.81359,
-    "lng": -86.35533,
-    "slug": "wyncroft"
+    "lng": -86.35533
   },
   {
     "name": "Vertical Detroit",
+    "slug": "vertical-detroit",
     "region": "Southeast Michigan",
     "type": "Wine Bar & Tasting Room",
     "featured": false,
@@ -1999,15 +2000,14 @@
     "city": "Detroit",
     "badge": "",
     "lat": 42.3271,
-    "lng": -83.05364,
-    "slug": "vertical-detroit"
+    "lng": -83.05364
   },
   {
     "name": "Burgdorf's Winery",
+    "slug": "burgdorfs-winery",
     "region": "Central Michigan",
     "type": "Garagiste Winery & Tasting Room",
-    "city": "Webberville",
-    "hours": "Wed–Sat 12–6pm · Sun 12–5pm",
+    "featured": false,
     "known": [
       "Cabernet Franc",
       "Marquette",
@@ -2015,758 +2015,1235 @@
       "Pinot Gris",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Wed–Sat 12–6pm · Sun 12–5pm",
+    "city": "Webberville",
     "badge": "",
     "lat": 42.66048,
-    "lng": -84.17772,
-    "slug": "burgdorfs-winery"
+    "lng": -84.17772
   },
   {
     "name": "Graham Vineyard and Winery",
+    "slug": "graham-vineyard-and-winery",
     "region": "Central Michigan",
     "type": "Vineyard & Winery",
-    "city": "Laingsburg",
-    "hours": "Fri–Sat 12–6pm · Sun 12–5pm",
+    "featured": false,
     "known": [
       "Marquette",
       "Frontenac",
       "La Crescent",
       "Cold-Hardy Hybrids"
     ],
-    "featured": false,
+    "hours": "Fri–Sat 12–6pm · Sun 12–5pm",
+    "city": "Laingsburg",
     "badge": "",
     "lat": 42.89226,
-    "lng": -84.35525,
-    "slug": "graham-vineyard-and-winery"
+    "lng": -84.35525
   },
   {
     "name": "Country Mill Orchard & Cider Mill",
+    "slug": "country-mill-orchard-and-cider-mill",
     "region": "Central Michigan",
     "type": "Orchard Winery & Cider Mill",
-    "city": "Charlotte",
-    "hours": "Sat–Sun 11am–6pm (seasonal)",
+    "featured": false,
     "known": [
       "Apple Wine",
       "Hard Cider",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Sat–Sun 11am–6pm (seasonal)",
+    "city": "Charlotte",
     "badge": "",
     "lat": 42.5614,
-    "lng": -84.84094,
-    "slug": "country-mill-orchard-and-cider-mill"
+    "lng": -84.84094
   },
   {
     "name": "Boss Cider Company",
+    "slug": "boss-cider-company",
     "region": "Central Michigan",
     "type": "Cidery & Tasting Room",
-    "city": "Leslie",
-    "hours": "Thu–Sat 12–8pm",
+    "featured": false,
     "known": [
       "Hard Cider",
       "Apple Wine",
       "Fruit Ciders"
     ],
-    "featured": false,
+    "hours": "Thu–Sat 12–8pm",
+    "city": "Leslie",
     "badge": "",
     "lat": 42.44318,
-    "lng": -84.43165,
-    "slug": "boss-cider-company"
+    "lng": -84.43165
   },
   {
     "name": "Currant Mist Winery",
+    "slug": "currant-mist-winery",
     "region": "Central Michigan",
     "type": "Winery & Restaurant",
-    "city": "Shepherd",
-    "hours": "Wed–Sun 11am–7pm",
+    "featured": false,
     "known": [
       "Currant Wine",
       "Gooseberry Wine",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Wed–Sun 11am–7pm",
+    "city": "Shepherd",
     "badge": "",
     "lat": 43.52601,
-    "lng": -84.68923,
-    "slug": "currant-mist-winery"
+    "lng": -84.68923
   },
   {
     "name": "Coon's Berry Farm & Winery",
+    "slug": "coons-berry-farm-and-winery",
     "region": "Central Michigan",
     "type": "Farm Winery",
-    "city": "Coleman",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Blueberry Wine",
       "Fruit Wines",
       "Berry Wines"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Coleman",
     "badge": "",
     "lat": 43.74914,
-    "lng": -84.58766,
-    "slug": "coons-berry-farm-and-winery"
-  },
-  {
-    "name": "Howell's MainStreet Winery",
-    "region": "Central Michigan",
-    "type": "Urban Winery & Pizzeria",
-    "city": "Howell",
-    "hours": "Tue–Sat 11am–9pm",
-    "known": [
-      "Michigan Wines",
-      "Artisan Pizza",
-      "Wine Flights"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 42.60879,
-    "lng": -83.9239,
-    "slug": "howells-mainstreet-winery"
-  },
-  {
-    "name": "Lone Oak Vineyard Estate",
-    "region": "Central Michigan",
-    "type": "Vineyard & Estate Winery",
-    "city": "Grass Lake",
-    "hours": "Fri–Sun 12–6pm",
-    "known": [
-      "Estate Wines",
-      "Cold-Hardy Varieties",
-      "Event Venue"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 42.2558,
-    "lng": -84.2086,
-    "slug": "lone-oak-vineyard-estate"
-  },
-  {
-    "name": "Meckley's Flavor Fruit Farm",
-    "region": "Central Michigan",
-    "type": "Farm Winery & Cidery",
-    "city": "Somerset Center",
-    "hours": "Seasonal hours",
-    "known": [
-      "Fruit Wines",
-      "Hard Cider",
-      "Farm Market"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 42.05663,
-    "lng": -84.41357,
-    "slug": "meckleys-flavor-fruit-farm"
+    "lng": -84.58766
   },
   {
     "name": "707 Winery and Brewery",
+    "slug": "707-winery-and-brewery",
     "region": "West Michigan",
     "type": "Winery & Brewery",
-    "city": "Caledonia",
-    "hours": "Wed–Sat 12–8pm · Sun 12–6pm",
+    "featured": false,
     "known": [
       "Red Blends",
       "Craft Beer",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Wed–Sat 12–8pm · Sun 12–6pm",
+    "city": "Caledonia",
     "badge": "",
     "lat": 42.78155,
-    "lng": -85.51554,
-    "slug": "707-winery-and-brewery"
+    "lng": -85.51554
   },
   {
     "name": "Cascade Winery",
+    "slug": "cascade-winery",
     "region": "West Michigan",
     "type": "Urban Winery",
-    "city": "Grand Rapids",
-    "hours": "Thu–Sat 4–9pm",
+    "featured": false,
     "known": [
       "Small-Batch Wines",
       "Red Blends"
     ],
-    "featured": false,
+    "hours": "Thu–Sat 4–9pm",
+    "city": "Grand Rapids",
     "badge": "",
     "lat": 42.94764,
-    "lng": -85.67672,
-    "slug": "cascade-winery"
+    "lng": -85.67672
   },
   {
     "name": "Hudsonville Winery",
+    "slug": "hudsonville-winery",
     "region": "West Michigan",
     "type": "Winery & Brewery",
-    "city": "Hudsonville",
-    "hours": "Mon–Sat 11am–9pm",
+    "featured": false,
     "known": [
       "Riesling",
       "Red Blends",
       "Hard Cider"
     ],
-    "featured": false,
+    "hours": "Mon–Sat 11am–9pm",
+    "city": "Hudsonville",
     "badge": "",
     "lat": 42.87736,
-    "lng": -85.86194,
-    "slug": "hudsonville-winery"
+    "lng": -85.86194
   },
   {
     "name": "Farm House Cider Co.",
+    "slug": "farm-house-cider-co",
     "region": "West Michigan",
     "type": "Cidery",
-    "city": "Hudsonville",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Hard Cider",
       "Apple Wine"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Hudsonville",
     "badge": "",
     "lat": 42.87152,
-    "lng": -85.85684,
-    "slug": "farm-house-cider-co"
+    "lng": -85.85684
   },
   {
     "name": "Pour Michigan Wine Barn",
+    "slug": "pour-michigan-wine-barn",
     "region": "West Michigan",
     "type": "Wine Bar & Tasting Room",
-    "city": "Cedar Springs",
-    "hours": "Fri–Sat 12–7pm · Sun 12–5pm",
+    "featured": false,
     "known": [
       "Michigan Wines",
       "Wine Flights"
     ],
-    "featured": false,
+    "hours": "Fri–Sat 12–7pm · Sun 12–5pm",
+    "city": "Cedar Springs",
     "badge": "",
     "lat": 43.22298,
-    "lng": -85.54581,
-    "slug": "pour-michigan-wine-barn"
+    "lng": -85.54581
   },
   {
     "name": "Glass Creek Winery",
+    "slug": "glass-creek-winery",
     "region": "West Michigan",
     "type": "Boutique Winery",
-    "city": "Hastings",
-    "hours": "Fri–Sat 12–6pm",
+    "featured": false,
     "known": [
       "Red Blends",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Fri–Sat 12–6pm",
+    "city": "Hastings",
     "badge": "",
     "lat": 42.64145,
-    "lng": -85.29223,
-    "slug": "glass-creek-winery"
+    "lng": -85.29223
   },
   {
     "name": "Heavenly Vineyards",
+    "slug": "heavenly-vineyards",
     "region": "West Michigan",
     "type": "Vineyard & Winery",
-    "city": "Morley",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Estate Wines",
       "Cold-Hardy Varieties"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Morley",
     "badge": "",
     "lat": 43.48296,
-    "lng": -85.44481,
-    "slug": "heavenly-vineyards"
+    "lng": -85.44481
   },
   {
     "name": "Henderson Castle Winery",
+    "slug": "henderson-castle-winery",
     "region": "West Michigan",
     "type": "Castle Winery & B&B",
-    "city": "Kalamazoo",
-    "hours": "By appointment",
+    "featured": false,
     "known": [
       "Riesling",
       "Red Blends",
       "Castle Tours"
     ],
-    "featured": false,
+    "hours": "By appointment",
+    "city": "Kalamazoo",
     "badge": "",
     "lat": 42.29967,
-    "lng": -85.58769,
-    "slug": "henderson-castle-winery"
+    "lng": -85.58769
   },
   {
     "name": "Sit and Stay Winery",
+    "slug": "sit-and-stay-winery",
     "region": "West Michigan",
     "type": "Boutique Winery",
-    "city": "Kalamazoo",
-    "hours": "Wed–Sat 12–8pm",
+    "featured": false,
     "known": [
       "Small-Batch Wines",
       "Red Blends"
     ],
-    "featured": false,
+    "hours": "Wed–Sat 12–8pm",
+    "city": "Kalamazoo",
     "badge": "",
     "lat": 42.30355,
-    "lng": -85.58589,
-    "slug": "sit-and-stay-winery"
+    "lng": -85.58589
   },
   {
     "name": "Vineyard 2121",
+    "slug": "vineyard-2121",
     "region": "West Michigan",
     "type": "Vineyard & Tasting Room",
-    "city": "Kalamazoo",
-    "hours": "Wed–Sun 12–8pm",
+    "featured": false,
     "known": [
       "Estate Wines",
       "Wine & Food Pairings",
       "Pizza"
     ],
-    "featured": false,
+    "hours": "Wed–Sun 12–8pm",
+    "city": "Kalamazoo",
     "badge": "",
     "lat": 42.28623,
-    "lng": -85.57668,
-    "slug": "vineyard-2121"
-  },
-  {
-    "name": "Cadillac Winery",
-    "region": "West Michigan",
-    "type": "Winery & Tasting Room",
-    "city": "Le Roy",
-    "hours": "Thu–Sat 12–7pm",
-    "known": [
-      "Cold-Hardy Varieties",
-      "Fruit Wines",
-      "Marquette"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 44.03907,
-    "lng": -85.45946,
-    "slug": "cadillac-winery"
-  },
-  {
-    "name": "Love Wines of Ludington",
-    "region": "West Michigan",
-    "type": "Boutique Winery",
-    "city": "Ludington",
-    "hours": "Seasonal hours",
-    "known": [
-      "Small-Batch Wines",
-      "Lake Michigan Shore Wines"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 43.96708,
-    "lng": -86.451,
-    "slug": "love-wines-of-ludington"
-  },
-  {
-    "name": "Jomagrha Winery",
-    "region": "West Michigan",
-    "type": "Boutique Winery",
-    "city": "Pentwater",
-    "hours": "Seasonal hours",
-    "known": [
-      "Small-Batch Wines",
-      "Fruit Wines"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 43.78859,
-    "lng": -86.43023,
-    "slug": "jomagrha-winery"
-  },
-  {
-    "name": "Oceana Winery & Vineyard",
-    "region": "West Michigan",
-    "type": "Vineyard & Winery",
-    "city": "New Era",
-    "hours": "Fri–Sun 12–6pm",
-    "known": [
-      "Estate Wines",
-      "Cold-Hardy Grapes"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 43.56269,
-    "lng": -86.3406,
-    "slug": "oceana-winery-and-vineyard"
-  },
-  {
-    "name": "Pleasant Valley Farm and Vineyard",
-    "region": "West Michigan",
-    "type": "Farm Vineyard & Winery",
-    "city": "Hart",
-    "hours": "Seasonal hours",
-    "known": [
-      "Estate Wines",
-      "Farm Market"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 43.69586,
-    "lng": -86.35864,
-    "slug": "pleasant-valley-farm-and-vineyard"
-  },
-  {
-    "name": "Fox Barn Market and Winery",
-    "region": "West Michigan",
-    "type": "Farm Market & Winery",
-    "city": "Shelby",
-    "hours": "Mon–Sat 9am–6pm",
-    "known": [
-      "Fruit Wines",
-      "Farm Market",
-      "Hard Cider"
-    ],
-    "featured": false,
-    "badge": "",
-    "lat": 43.61466,
-    "lng": -86.36763,
-    "slug": "fox-barn-market-and-winery"
+    "lng": -85.57668
   },
   {
     "name": "Blue Water Winery",
+    "slug": "blue-water-winery",
     "region": "Thumb & Sunrise Coast",
     "type": "Vineyard & Winery",
-    "city": "Carsonville",
-    "hours": "Thu–Sun 12–6pm",
+    "featured": false,
     "known": [
       "Marquette",
       "Frontenac",
       "La Crescent",
       "Estate Wines"
     ],
-    "featured": false,
+    "hours": "Thu–Sun 12–6pm",
+    "city": "Carsonville",
     "badge": "",
     "lat": 43.43489,
-    "lng": -82.6721,
-    "slug": "blue-water-winery"
+    "lng": -82.6721
   },
   {
     "name": "Sage Creek Winery",
+    "slug": "sage-creek-winery",
     "region": "Thumb & Sunrise Coast",
     "type": "Family Winery",
-    "city": "Memphis",
-    "hours": "Thu–Sun 12–6pm",
+    "featured": false,
     "known": [
       "Fruit Wines",
       "Grape Wines",
       "Hard Cider"
     ],
-    "featured": false,
+    "hours": "Thu–Sun 12–6pm",
+    "city": "Memphis",
     "badge": "",
     "lat": 42.90003,
-    "lng": -82.77379,
-    "slug": "sage-creek-winery"
+    "lng": -82.77379
   },
   {
     "name": "The Agitated Grape",
+    "slug": "the-agitated-grape",
     "region": "Thumb & Sunrise Coast",
     "type": "Wine Bar & Tasting Room",
-    "city": "Davison",
-    "hours": "Wed–Sat 3–9pm",
+    "featured": false,
     "known": [
       "Michigan Wines",
       "Wine Flights",
       "Small Plates"
     ],
-    "featured": false,
+    "hours": "Wed–Sat 3–9pm",
+    "city": "Davison",
     "badge": "",
     "lat": 43.04245,
-    "lng": -83.51937,
-    "slug": "the-agitated-grape"
+    "lng": -83.51937
   },
   {
     "name": "Modern Craft Winery",
+    "slug": "modern-craft-winery",
     "region": "Thumb & Sunrise Coast",
     "type": "Craft Winery & Restaurant",
-    "city": "Au Gres",
-    "hours": "Daily 11am–8pm",
+    "featured": false,
     "known": [
       "Fruit Wines",
       "Sweet Wines",
       "Lake Huron Views"
     ],
-    "featured": false,
+    "hours": "Daily 11am–8pm",
+    "city": "Au Gres",
     "badge": "",
     "lat": 44.04107,
-    "lng": -83.694,
-    "slug": "modern-craft-winery"
+    "lng": -83.694
   },
   {
     "name": "Young Farms",
+    "slug": "young-farms",
     "region": "Thumb & Sunrise Coast",
     "type": "Farm Winery",
-    "city": "Au Gres",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Fruit Wines",
       "Farm Market"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Au Gres",
     "badge": "",
     "lat": 44.04245,
-    "lng": -83.68862,
-    "slug": "young-farms"
+    "lng": -83.68862
   },
   {
     "name": "Chill Hill Winery",
+    "slug": "chill-hill-winery",
     "region": "Lake Michigan Shore",
     "type": "Boutique Winery",
-    "city": "Baroda",
-    "hours": "Fri–Sun 12–6pm",
+    "featured": false,
     "known": [
       "Estate Wines",
       "Small-Batch Reds"
     ],
-    "featured": false,
+    "hours": "Fri–Sun 12–6pm",
+    "city": "Baroda",
     "badge": "",
     "lat": 41.97641,
-    "lng": -86.49871,
-    "slug": "chill-hill-winery"
+    "lng": -86.49871
   },
   {
     "name": "Gravity Wine",
+    "slug": "gravity-wine",
     "region": "Lake Michigan Shore",
     "type": "Boutique Winery",
-    "city": "Baroda",
-    "hours": "Thu–Sun 12–6pm",
+    "featured": false,
     "known": [
       "Pinot Noir",
       "Cabernet Franc",
       "Natural Wines"
     ],
-    "featured": false,
+    "hours": "Thu–Sun 12–6pm",
+    "city": "Baroda",
     "badge": "",
     "lat": 41.92876,
-    "lng": -86.4734,
-    "slug": "gravity-wine"
+    "lng": -86.4734
   },
   {
     "name": "Local Pour",
+    "slug": "local-pour",
     "region": "Lake Michigan Shore",
     "type": "Tasting Room & Wine Bar",
-    "city": "Sawyer",
-    "hours": "Daily 12–8pm",
+    "featured": false,
     "known": [
       "Michigan Wines",
       "Wine Flights",
       "Small Plates"
     ],
-    "featured": false,
+    "hours": "Daily 12–8pm",
+    "city": "Sawyer",
     "badge": "",
     "lat": 41.88991,
-    "lng": -86.58488,
-    "slug": "local-pour"
+    "lng": -86.58488
   },
   {
     "name": "Lehman's Orchard",
+    "slug": "lehmans-orchard",
     "region": "Lake Michigan Shore",
     "type": "Orchard Winery & Cidery",
-    "city": "Niles",
-    "hours": "Mon–Sat 9am–6pm · Sun 12–6pm",
+    "featured": false,
     "known": [
       "Hard Cider",
       "Fruit Wines",
       "Apple Wines"
     ],
-    "featured": false,
+    "hours": "Mon–Sat 9am–6pm · Sun 12–6pm",
+    "city": "Niles",
     "badge": "",
     "lat": 41.82451,
-    "lng": -86.26173,
-    "slug": "lehmans-orchard"
+    "lng": -86.26173
   },
   {
     "name": "Henry's Heritage Blueberry Winery",
+    "slug": "henrys-heritage-blueberry-winery",
     "region": "Lake Michigan Shore",
     "type": "Blueberry Winery",
-    "city": "Grand Junction",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Blueberry Wine",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Grand Junction",
     "badge": "",
     "lat": 42.39623,
-    "lng": -86.07357,
-    "slug": "henrys-heritage-blueberry-winery"
+    "lng": -86.07357
+  },
+  {
+    "name": "Howell's MainStreet Winery",
+    "slug": "howells-mainstreet-winery",
+    "region": "Central Michigan",
+    "type": "Urban Winery & Pizzeria",
+    "featured": false,
+    "known": [
+      "Michigan Wines",
+      "Artisan Pizza",
+      "Wine Flights"
+    ],
+    "hours": "Tue–Sat 11am–9pm",
+    "city": "Howell",
+    "badge": "",
+    "lat": 42.60879,
+    "lng": -83.9239
+  },
+  {
+    "name": "Lone Oak Vineyard Estate",
+    "slug": "lone-oak-vineyard-estate",
+    "region": "Central Michigan",
+    "type": "Vineyard & Estate Winery",
+    "featured": false,
+    "known": [
+      "Estate Wines",
+      "Cold-Hardy Varieties",
+      "Event Venue"
+    ],
+    "hours": "Fri–Sun 12–6pm",
+    "city": "Grass Lake",
+    "badge": "",
+    "lat": 42.2558,
+    "lng": -84.2086
+  },
+  {
+    "name": "Meckley's Flavor Fruit Farm",
+    "slug": "meckleys-flavor-fruit-farm",
+    "region": "Central Michigan",
+    "type": "Farm Winery & Cidery",
+    "featured": false,
+    "known": [
+      "Fruit Wines",
+      "Hard Cider",
+      "Farm Market"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Somerset Center",
+    "badge": "",
+    "lat": 42.05663,
+    "lng": -84.41357
+  },
+  {
+    "name": "Cadillac Winery",
+    "slug": "cadillac-winery",
+    "region": "West Michigan",
+    "type": "Winery & Tasting Room",
+    "featured": false,
+    "known": [
+      "Cold-Hardy Varieties",
+      "Fruit Wines",
+      "Marquette"
+    ],
+    "hours": "Thu–Sat 12–7pm",
+    "city": "Le Roy",
+    "badge": "",
+    "lat": 44.03907,
+    "lng": -85.45946
+  },
+  {
+    "name": "Love Wines of Ludington",
+    "slug": "love-wines-of-ludington",
+    "region": "West Michigan",
+    "type": "Boutique Winery",
+    "featured": false,
+    "known": [
+      "Small-Batch Wines",
+      "Lake Michigan Shore Wines"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Ludington",
+    "badge": "",
+    "lat": 43.96708,
+    "lng": -86.451
+  },
+  {
+    "name": "Jomagrha Winery",
+    "slug": "jomagrha-winery",
+    "region": "West Michigan",
+    "type": "Boutique Winery",
+    "featured": false,
+    "known": [
+      "Small-Batch Wines",
+      "Fruit Wines"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Pentwater",
+    "badge": "",
+    "lat": 43.78859,
+    "lng": -86.43023
+  },
+  {
+    "name": "Oceana Winery & Vineyard",
+    "slug": "oceana-winery-and-vineyard",
+    "region": "West Michigan",
+    "type": "Vineyard & Winery",
+    "featured": false,
+    "known": [
+      "Estate Wines",
+      "Cold-Hardy Grapes"
+    ],
+    "hours": "Fri–Sun 12–6pm",
+    "city": "New Era",
+    "badge": "",
+    "lat": 43.56269,
+    "lng": -86.3406
+  },
+  {
+    "name": "Pleasant Valley Farm and Vineyard",
+    "slug": "pleasant-valley-farm-and-vineyard",
+    "region": "West Michigan",
+    "type": "Farm Vineyard & Winery",
+    "featured": false,
+    "known": [
+      "Estate Wines",
+      "Farm Market"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Hart",
+    "badge": "",
+    "lat": 43.69586,
+    "lng": -86.35864
+  },
+  {
+    "name": "Fox Barn Market and Winery",
+    "slug": "fox-barn-market-and-winery",
+    "region": "West Michigan",
+    "type": "Farm Market & Winery",
+    "featured": false,
+    "known": [
+      "Fruit Wines",
+      "Farm Market",
+      "Hard Cider"
+    ],
+    "hours": "Mon–Sat 9am–6pm",
+    "city": "Shelby",
+    "badge": "",
+    "lat": 43.61466,
+    "lng": -86.36763
   },
   {
     "name": "Northville Winery",
+    "slug": "northville-winery",
     "region": "Southeast Michigan",
     "type": "Urban Winery & Tasting Room",
-    "city": "Northville",
-    "hours": "Thu–Sat 12–8pm · Sun 12–6pm",
+    "featured": false,
     "known": [
       "Michigan Wines",
       "Wine Flights",
       "Small Plates"
     ],
-    "featured": false,
+    "hours": "Thu–Sat 12–8pm · Sun 12–6pm",
+    "city": "Northville",
     "badge": "",
     "lat": 42.43622,
-    "lng": -83.47894,
-    "slug": "northville-winery"
+    "lng": -83.47894
   },
   {
     "name": "Filipo Marc Winery",
+    "slug": "filipo-marc-winery",
     "region": "Southeast Michigan",
     "type": "Urban Winery",
-    "city": "Clinton Township",
-    "hours": "Wed–Sat 12–8pm",
+    "featured": false,
     "known": [
       "Italian-Style Wines",
       "Red Blends",
       "Sangiovese"
     ],
-    "featured": false,
+    "hours": "Wed–Sat 12–8pm",
+    "city": "Clinton Township",
     "badge": "",
     "lat": 42.58163,
-    "lng": -82.91584,
-    "slug": "filipo-marc-winery"
+    "lng": -82.91584
   },
   {
     "name": "Whole Hearted Winery",
+    "slug": "whole-hearted-winery",
     "region": "Southeast Michigan",
     "type": "Boutique Winery",
-    "city": "Davison",
-    "hours": "Fri–Sun 12–7pm",
+    "featured": false,
     "known": [
       "Small-Batch Wines",
       "Fruit Wines"
     ],
-    "featured": false,
+    "hours": "Fri–Sun 12–7pm",
+    "city": "Davison",
     "badge": "",
     "lat": 43.02474,
-    "lng": -83.51332,
-    "slug": "whole-hearted-winery"
+    "lng": -83.51332
   },
   {
     "name": "Fenton Winery and Brewery",
+    "slug": "fenton-winery-and-brewery",
     "region": "Southeast Michigan",
     "type": "Winery & Brewery",
-    "city": "Fenton",
-    "hours": "Mon–Sat 11am–10pm · Sun 12–8pm",
+    "featured": false,
     "known": [
       "Michigan Wines",
       "Craft Beer",
       "Wood-Fired Pizza"
     ],
-    "featured": false,
+    "hours": "Mon–Sat 11am–10pm · Sun 12–8pm",
+    "city": "Fenton",
     "badge": "",
     "lat": 42.8024,
-    "lng": -83.70954,
-    "slug": "fenton-winery-and-brewery"
+    "lng": -83.70954
   },
   {
     "name": "Glen Arbor Wines",
+    "slug": "glen-arbor-wines",
     "region": "Leelanau",
     "type": "Wine Bar & Tasting Room",
-    "city": "Glen Arbor",
-    "hours": "Daily 12–8pm (seasonal)",
+    "featured": false,
     "known": [
       "Michigan Wines",
       "Wine Flights"
     ],
-    "featured": false,
+    "hours": "Daily 12–8pm (seasonal)",
+    "city": "Glen Arbor",
     "badge": "",
     "lat": 44.89018,
-    "lng": -86.03232,
-    "slug": "glen-arbor-wines"
+    "lng": -86.03232
   },
   {
     "name": "French Valley Vineyard",
+    "slug": "french-valley-vineyard",
     "region": "Leelanau",
     "type": "Vineyard & Event Barn",
-    "city": "Cedar",
-    "hours": "By appointment",
+    "featured": false,
     "known": [
       "Estate Wines",
       "Event Venue"
     ],
-    "featured": false,
+    "hours": "By appointment",
+    "city": "Cedar",
     "badge": "",
     "lat": 44.85086,
-    "lng": -85.80255,
-    "slug": "french-valley-vineyard"
+    "lng": -85.80255
   },
   {
     "name": "Hawkins Farm Cellars",
+    "slug": "hawkins-farm-cellars",
     "region": "Leelanau",
     "type": "Boutique Farm Winery",
-    "city": "Suttons Bay",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Small-Batch Wines",
       "Estate Wines"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Suttons Bay",
     "badge": "",
     "lat": 44.93831,
-    "lng": -85.68378,
-    "slug": "hawkins-farm-cellars"
+    "lng": -85.68378
   },
   {
     "name": "Leelanau Wine Cellars",
+    "slug": "leelanau-wine-cellars",
     "region": "Leelanau",
     "type": "Wine Bar & Tasting Room",
-    "city": "Beulah",
-    "hours": "Daily 11am–6pm",
+    "featured": false,
     "known": [
       "Riesling",
       "Pinot Grigio",
       "Cherry Wine"
     ],
-    "featured": false,
+    "hours": "Daily 11am–6pm",
+    "city": "Beulah",
     "badge": "",
     "lat": 44.63388,
-    "lng": -86.08549,
-    "slug": "leelanau-wine-cellars"
+    "lng": -86.08549
   },
   {
     "name": "Cellar 1914 Winery",
+    "slug": "cellar-1914-winery",
     "region": "Tip of the Mitt",
     "type": "Historic Winery",
-    "city": "Central Lake",
-    "hours": "Seasonal hours",
+    "featured": false,
     "known": [
       "Cold-Hardy Varieties",
       "Estate Wines"
     ],
-    "featured": false,
+    "hours": "Seasonal hours",
+    "city": "Central Lake",
     "badge": "",
     "lat": 45.07701,
-    "lng": -85.26588,
-    "slug": "cellar-1914-winery"
+    "lng": -85.26588
   },
   {
     "name": "Lost Cellars",
+    "slug": "lost-cellars",
     "region": "Tip of the Mitt",
     "type": "Boutique Winery",
-    "city": "Charlevoix",
-    "hours": "Thu–Sun 12–7pm",
+    "featured": false,
     "known": [
       "Small-Batch Wines",
       "Cold-Hardy Hybrids"
     ],
-    "featured": false,
+    "hours": "Thu–Sun 12–7pm",
+    "city": "Charlevoix",
     "badge": "",
     "lat": 45.31133,
-    "lng": -85.26169,
-    "slug": "lost-cellars"
+    "lng": -85.26169
   },
   {
     "name": "Mackinac Trail Winery - Manistique",
+    "slug": "mackinac-trail-winery-manistique",
     "region": "Upper Peninsula",
     "type": "Winery & Tasting Room",
-    "city": "Manistique",
-    "hours": "Mon–Sat 10am–6pm",
+    "featured": false,
     "known": [
       "Fruit Wines",
       "Sweet Wines",
       "Cherry Wine"
     ],
-    "featured": false,
+    "hours": "Mon–Sat 10am–6pm",
+    "city": "Manistique",
     "badge": "",
     "lat": 45.95132,
-    "lng": -86.24971,
-    "slug": "mackinac-trail-winery-manistique"
+    "lng": -86.24971
+  },
+  {
+    "name": "Cellar 104",
+    "slug": "cellar-104",
+    "region": "Southeast Michigan",
+    "type": "Urban Winery",
+    "featured": false,
+    "known": [
+      "Italian Varietals",
+      "Chilean Wines",
+      "Chardonnay"
+    ],
+    "hours": "Thu-Sun 12-8pm",
+    "city": "Troy",
+    "badge": "",
+    "lat": 42.60859,
+    "lng": -83.14474
+  },
+  {
+    "name": "Chateau Lake Charlevoix",
+    "slug": "chateau-lake-charlevoix",
+    "region": "Tip of the Mitt",
+    "type": "Winery & Tasting Room",
+    "featured": false,
+    "known": [
+      "Fruit Wines",
+      "Grape Wines",
+      "Hard Cider"
+    ],
+    "hours": "Thu-Sat 12-6pm",
+    "city": "Boyne City",
+    "badge": "",
+    "lat": 45.20807,
+    "lng": -85.01974
+  },
+  {
+    "name": "Cherry Republic Winery",
+    "slug": "cherry-republic-winery",
+    "region": "Leelanau",
+    "type": "Cherry Wine Specialist",
+    "featured": false,
+    "known": [
+      "Cherry Wine",
+      "Cherry Hard Cider",
+      "Cherry Blends"
+    ],
+    "hours": "Daily 10am-6pm",
+    "city": "Glen Arbor",
+    "badge": "",
+    "lat": 44.90392,
+    "lng": -86.02575
+  },
+  {
+    "name": "Corey Lake Orchards",
+    "slug": "corey-lake-orchards",
+    "region": "Central Michigan",
+    "type": "Orchard Winery",
+    "featured": false,
+    "known": [
+      "Fruit Wines",
+      "Hard Cider",
+      "Apple Wine"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Three Rivers",
+    "badge": "",
+    "lat": 41.95206,
+    "lng": -85.63588
+  },
+  {
+    "name": "Crazy Vines Winery",
+    "slug": "crazy-vines-winery",
+    "region": "Central Michigan",
+    "type": "Winery & Tasting Room",
+    "featured": false,
+    "known": [
+      "Traminette",
+      "Chardonel",
+      "Malbec",
+      "Marquette"
+    ],
+    "hours": "Thu-Sat 12-7pm · Sun 12-5pm",
+    "city": "Midland",
+    "badge": "",
+    "lat": 43.61982,
+    "lng": -84.25196
+  },
+  {
+    "name": "Dune Bird Winery",
+    "slug": "dune-bird-winery",
+    "region": "Southeast Michigan",
+    "type": "Wine Bar & Tasting Room",
+    "featured": false,
+    "known": [
+      "Michigan Wines",
+      "Craft Beer",
+      "Cider"
+    ],
+    "hours": "Wed-Sun 12-8pm",
+    "city": "Troy",
+    "badge": "",
+    "lat": 42.6031,
+    "lng": -83.15815
+  },
+  {
+    "name": "Farmhaus Cider Co.",
+    "slug": "farmhaus-cider-co",
+    "region": "Central Michigan",
+    "type": "Craft Cidery",
+    "featured": false,
+    "known": [
+      "Hard Cider",
+      "Heritage Apple Cider"
+    ],
+    "hours": "Thu-Sat 12-8pm",
+    "city": "Hudsonville",
+    "badge": "",
+    "lat": 42.85747,
+    "lng": -85.85913
+  },
+  {
+    "name": "FarmHouse Vineyards",
+    "slug": "farmhouse-vineyards",
+    "region": "Tip of the Mitt",
+    "type": "Organic Estate Vineyard",
+    "featured": false,
+    "known": [
+      "Organic Wines",
+      "Cold Hardy Grapes"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Petoskey",
+    "badge": "",
+    "lat": 45.40044,
+    "lng": -84.94343
+  },
+  {
+    "name": "Fourth Coast Ciderworks",
+    "slug": "fourth-coast-ciderworks",
+    "region": "Southeast Michigan",
+    "type": "Craft Cidery",
+    "featured": false,
+    "known": [
+      "Hard Cider",
+      "Heritage Cider"
+    ],
+    "hours": "Fri-Sun 12-6pm",
+    "city": "Lake Orion",
+    "badge": "",
+    "lat": 42.78614,
+    "lng": -83.24514
+  },
+  {
+    "name": "Great Mead Hall",
+    "slug": "great-mead-hall",
+    "region": "Lake Michigan Shore",
+    "type": "Meadery",
+    "featured": false,
+    "known": [
+      "Mead",
+      "Fruit Mead",
+      "Michigan Honey Wines"
+    ],
+    "hours": "Thu-Sun 12-6pm",
+    "city": "Bangor",
+    "badge": "",
+    "lat": 42.32033,
+    "lng": -86.11182
+  },
+  {
+    "name": "Green Bird Cellars",
+    "slug": "green-bird-cellars",
+    "region": "Leelanau",
+    "type": "Organic Farm Winery",
+    "featured": false,
+    "known": [
+      "Estate Wines",
+      "Hard Cider",
+      "Organic Wines"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Northport",
+    "badge": "",
+    "lat": 45.12269,
+    "lng": -85.62589
+  },
+  {
+    "name": "Gwin Girls Winery",
+    "slug": "gwin-girls-winery",
+    "region": "Central Michigan",
+    "type": "Seasonal Winery",
+    "featured": false,
+    "known": [
+      "Wines",
+      "Sangria",
+      "Hard Cider"
+    ],
+    "hours": "Apr-Oct: Thu-Sun 12-6pm",
+    "city": "Remus",
+    "badge": "",
+    "lat": 43.59189,
+    "lng": -85.14028
+  },
+  {
+    "name": "Hoffman Farms Winery",
+    "slug": "hoffman-farms-winery",
+    "region": "Southeast Michigan",
+    "type": "Farm Winery",
+    "featured": false,
+    "known": [
+      "Michigan Wines",
+      "Estate Wines"
+    ],
+    "hours": "Sat-Sun 12-6pm",
+    "city": "Highland",
+    "badge": "",
+    "lat": 44.15357,
+    "lng": -85.26653
+  },
+  {
+    "name": "Howell's Main Street Winery",
+    "slug": "howells-main-street-winery",
+    "region": "Southeast Michigan",
+    "type": "Boutique Winery",
+    "featured": false,
+    "known": [
+      "Signature Wines",
+      "Seasonal Wines"
+    ],
+    "hours": "Thu-Sat 12-8pm · Sun 12-6pm",
+    "city": "Howell",
+    "badge": "",
+    "lat": 42.61136,
+    "lng": -83.92151
+  },
+  {
+    "name": "JK's Farmhouse Ciders",
+    "slug": "jks-farmhouse-ciders",
+    "region": "Central Michigan",
+    "type": "Farmhouse Cidery",
+    "featured": false,
+    "known": [
+      "Heritage Cider",
+      "Farmhouse Cider"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Flushing",
+    "badge": "",
+    "lat": 43.06392,
+    "lng": -83.8455
+  },
+  {
+    "name": "Jomagrha Vineyards",
+    "slug": "jomagrha-vineyards",
+    "region": "Central Michigan",
+    "type": "Estate Vineyard & Winery",
+    "featured": false,
+    "known": [
+      "Handcrafted Wines",
+      "Estate Wines"
+    ],
+    "hours": "Fri-Sun 12-6pm",
+    "city": "Pentwater",
+    "badge": "",
+    "lat": 43.77468,
+    "lng": -86.42631
+  },
+  {
+    "name": "Kayla Rae Cellars",
+    "slug": "kayla-rae-cellars",
+    "region": "Central Michigan",
+    "type": "Tasting Room",
+    "featured": false,
+    "known": [
+      "Wine",
+      "Beer",
+      "Cider"
+    ],
+    "hours": "Thu-Sun 12-7pm",
+    "city": "Rockford",
+    "badge": "",
+    "lat": 43.11173,
+    "lng": -85.55931
+  },
+  {
+    "name": "McIntosh Apple Orchard & Winery",
+    "slug": "mcintosh-apple-orchard-and-winery",
+    "region": "Lake Michigan Shore",
+    "type": "Orchard & Cidery",
+    "featured": false,
+    "known": [
+      "Hard Cider",
+      "Apple Wine"
+    ],
+    "hours": "Seasonal hours",
+    "city": "South Haven",
+    "badge": "",
+    "lat": 42.39663,
+    "lng": -86.27031
+  },
+  {
+    "name": "Meckley's Cidery",
+    "slug": "meckleys-cidery",
+    "region": "Southeast Michigan",
+    "type": "Artisan Cidery",
+    "featured": false,
+    "known": [
+      "Heritage Cider",
+      "Wine"
+    ],
+    "hours": "Fri-Sun 12-6pm",
+    "city": "Somerset Center",
+    "badge": "",
+    "lat": 42.04182,
+    "lng": -84.42284
+  },
+  {
+    "name": "Merry-Hearted Cidery",
+    "slug": "merry-hearted-cidery",
+    "region": "Central Michigan",
+    "type": "Farm Cidery",
+    "featured": false,
+    "known": [
+      "Hard Cider",
+      "Fruit Cider"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Gladwin",
+    "badge": "",
+    "lat": 43.96953,
+    "lng": -84.38309
+  },
+  {
+    "name": "Michigan Wine Company",
+    "slug": "michigan-wine-company",
+    "region": "Fennville",
+    "type": "Estate Vineyard & Winery",
+    "featured": false,
+    "known": [
+      "Estate Wines",
+      "Hard Cider"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Fennville",
+    "badge": "",
+    "lat": 42.62985,
+    "lng": -86.10302
+  },
+  {
+    "name": "Moonrise Winery",
+    "slug": "moonrise-winery",
+    "region": "Lake Michigan Shore",
+    "type": "Family Vineyard & Winery",
+    "featured": false,
+    "known": [
+      "Red Wines",
+      "White Wines",
+      "Sweet Wines"
+    ],
+    "hours": "Fri-Sun 12-6pm",
+    "city": "Watervliet",
+    "badge": "",
+    "lat": 42.17915,
+    "lng": -86.2624
+  },
+  {
+    "name": "North Branch Winery",
+    "slug": "north-branch-winery",
+    "region": "Central Michigan",
+    "type": "Winery",
+    "featured": false,
+    "known": [
+      "Wines"
+    ],
+    "hours": "Fri-Sun 12-5pm",
+    "city": "Scottville",
+    "badge": "",
+    "lat": 43.96173,
+    "lng": -86.28279
+  },
+  {
+    "name": "Obstbaum Orchards",
+    "slug": "obstbaum-orchards",
+    "region": "Southeast Michigan",
+    "type": "Orchard & Winery",
+    "featured": false,
+    "known": [
+      "Fruit Wines",
+      "Michigan Wines"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Northville",
+    "badge": "",
+    "lat": 42.42563,
+    "lng": -83.47575
+  },
+  {
+    "name": "Painted Turtle Hard Cider",
+    "slug": "painted-turtle-hard-cider",
+    "region": "Central Michigan",
+    "type": "Craft Cidery",
+    "featured": false,
+    "known": [
+      "Hard Cider",
+      "Michigan Apple Cider"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Lowell",
+    "badge": "",
+    "lat": 42.94023,
+    "lng": -85.34499
+  },
+  {
+    "name": "Pux Cider",
+    "slug": "pux-cider",
+    "region": "Central Michigan",
+    "type": "Farm Cidery",
+    "featured": false,
+    "known": [
+      "Heritage Cider",
+      "Heirloom Apple Cider"
+    ],
+    "hours": "Seasonal hours",
+    "city": "Spring Lake",
+    "badge": "",
+    "lat": 43.07226,
+    "lng": -86.19247
+  },
+  {
+    "name": "Red Top Winery",
+    "slug": "red-top-winery",
+    "region": "Lake Michigan Shore",
+    "type": "Winery & Tasting Room",
+    "featured": false,
+    "known": [
+      "Wines on Tap",
+      "Ciders",
+      "Sparkling"
+    ],
+    "hours": "Thu-Sun 12-6pm",
+    "city": "Baroda",
+    "badge": "",
+    "lat": 41.96061,
+    "lng": -86.46065
+  },
+  {
+    "name": "Resort Pike Cidery & Winery",
+    "slug": "resort-pike-cidery-and-winery",
+    "region": "Tip of the Mitt",
+    "type": "Cidery & Winery",
+    "featured": false,
+    "known": [
+      "Hard Cider",
+      "Wine",
+      "20 Taps"
+    ],
+    "hours": "Thu-Sun 12-8pm",
+    "city": "Petoskey",
+    "badge": "",
+    "lat": 45.34532,
+    "lng": -84.97116
+  },
+  {
+    "name": "Russel B. Gregory Winery",
+    "slug": "russel-b-gregory-winery",
+    "region": "Southeast Michigan",
+    "type": "Winery",
+    "featured": false,
+    "known": [
+      "Red Wines",
+      "White Wines"
+    ],
+    "hours": "Fri-Sun 12-6pm",
+    "city": "Lapeer",
+    "badge": "",
+    "lat": 43.09228,
+    "lng": -83.23883
   }
 ]

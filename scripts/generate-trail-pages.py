@@ -46,6 +46,7 @@ TRAILS = [
         "member_note": "Official River Raisin Wine Trail members (Visit Lenawee / member winery listings).",
         "extra_links": [
             ("All Southeast Michigan wineries", "/directory?region=southeast"),
+            ("Southeast Michigan guide", "/the-vine/southeast-michigan-wineries"),
             ("Plan your visit", "/plan-your-visit"),
         ],
     },
@@ -54,9 +55,9 @@ TRAILS = [
         "name": "Lake Michigan Shore Wine Trail",
         "h1": "Lake Michigan Shore Wine Trail",
         "h1_em": "Southwest Michigan",
-        "title": "Southwest Michigan Wine Trail — Lake Michigan Shore | MichiganVineyards.com",
-        "meta": "Explore the Lake Michigan Shore Wine Trail in southwest Michigan. Official trail members from St. Joseph to Paw Paw and Fennville — with directory and trip-planning links.",
-        "og_title": "Southwest Michigan / Lake Michigan Shore Wine Trail | MichiganVineyards.com",
+        "title": "Lake Michigan Shore Wine Trail — Southwest Michigan | MichiganVineyards.com",
+        "meta": "Follow the Lake Michigan Shore Wine Trail in southwest Michigan. Official trail members from St. Joseph to Paw Paw and Fennville — with the full AVA hub, directory, and trip-planning links.",
+        "og_title": "Lake Michigan Shore Wine Trail — Southwest Michigan | MichiganVineyards.com",
         "tag": "Southwest Michigan · Lake Michigan Shore AVA",
         "hero_desc": "Southwest Michigan’s organized wine trail through the Lake Michigan Shore AVA — locally grown grapes, longer-season reds, and tasting rooms from St. Joseph to Fennville.",
         "accent": "#3A5A7A",
@@ -64,11 +65,11 @@ TRAILS = [
         "directory_region": "Lake Michigan Shore",
         "directory_href": "/directory?region=Lake%20Michigan%20Shore",
         "plan_href": "/plan-your-visit",
-        "intro_title": "Southwest Michigan’s red-wine country",
-        "intro_subtitle": "The Lake Michigan Shore Wine Trail is the organized route often searched as the Southwest Michigan wine trail — member wineries dedicated to locally grown fruit in the LMS AVA.",
+        "intro_title": "Southwest Michigan’s organized wine trail",
+        "intro_subtitle": "The Lake Michigan Shore Wine Trail is the member route through southwest Michigan wine country — a curated loop inside the larger Lake Michigan Shore AVA.",
         "intro_paras": [
             "Sitting near the 42nd parallel along Michigan’s southwest shore, this trail runs through the Lake Michigan Shore American Viticultural Area, where Lake Michigan’s lake effect lengthens the growing season. It is the state’s densest vineyard country and a natural weekend from Chicago or Grand Rapids.",
-            "Official trail members below are listed on the Lake Michigan Shore Wine Trail (miwinetrail.com). Fenn Valley sits in the nested Fennville AVA — pair this page with our Fennville region guide when you want Saugatuck–Holland lodging.",
+            '<p>Official trail members below are listed on the Lake Michigan Shore Wine Trail (miwinetrail.com). For every Lake Michigan Shore tasting room on this site — not only trail members — open the <a href="/regions/lake-michigan-shore">Lake Michigan Shore wineries</a> hub. Fenn Valley sits in the nested Fennville AVA — pair this page with our <a href="/fennville">Fennville region guide</a> when you want Saugatuck–Holland lodging.</p>',
         ],
         "best_for": "Red wine weekends, Chicago day trips, food-and-wine loops",
         "base_city": "St. Joseph / Baroda / Paw Paw",
@@ -91,8 +92,9 @@ TRAILS = [
         ],
         "member_note": "Current Lake Michigan Shore Wine Trail members (miwinetrail.com member directory).",
         "extra_links": [
+            ("Lake Michigan Shore wineries", "/regions/lake-michigan-shore"),
             ("Fennville region guide", "/fennville"),
-            ("All Lake Michigan Shore wineries", "/directory?region=Lake%20Michigan%20Shore"),
+            ("All Lake Michigan Shore directory", "/directory?region=Lake%20Michigan%20Shore"),
             ("Plan your visit", "/plan-your-visit"),
         ],
     },
@@ -570,7 +572,7 @@ footer{{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232
   </div>
   <div class="story-grid reveal">
     <div class="story-copy">
-      {''.join(f'<p>{esc(p)}</p>' for p in trail['intro_paras'])}
+      {''.join(p if p.lstrip().startswith('<') else f'<p>{esc(p)}</p>' for p in trail['intro_paras'])}
       <p>Ready for logistics? Jump to <a href="{esc(trail['plan_href'])}">Plan Your Visit</a> or open the <a href="{esc(trail['directory_href'])}">wineries in this region</a>.</p>
     </div>
     <aside class="meta-panel">

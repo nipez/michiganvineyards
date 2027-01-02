@@ -16,6 +16,7 @@ Then open the URL `serve` prints (usually http://localhost:3000).
 
 - `index.html` — homepage
 - `directory.html` — filterable winery directory (grid / list / **map** via `?view=map`)
+- `directory/<region-slug>.html` — static regional directory lists (e.g. `/directory/leelanau`). Regenerate with `python3 scripts/generate-directory-region-pages.py`
 - `regions.html`, `wine-trails.html`, `wine-tours.html`, `plan-your-visit.html` — planning pages
 - `the-vine.html` — editorial / blog template
 - `events.html`, `about.html`, `advertise.html`, `contact.html`

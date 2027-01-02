@@ -74,6 +74,19 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .breadcrumbs a{color:var(--text-light);text-decoration:none;transition:color .3s;}.breadcrumbs a:hover{color:var(--forest);}
 .breadcrumbs .sep{opacity:.4;}.breadcrumbs .current{color:var(--forest);font-weight:500;}
 
+/* TRAILS INTRO */
+.trails-intro{max-width:1340px;margin:0 auto;padding:8px 40px 6px;}
+.trails-intro p{font-size:0.98rem;line-height:1.75;color:var(--text);max-width:780px;margin-bottom:12px;}
+.trails-intro a{color:var(--forest);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(27,58,45,0.18);}
+.trails-intro a:hover{border-bottom-color:var(--gold);}
+.trail-guide-links{max-width:1340px;margin:0 auto;padding:0 40px 8px;display:flex;flex-wrap:wrap;gap:10px;}
+.trail-guide-links a{display:inline-flex;padding:10px 14px;border:1px solid rgba(27,58,45,0.12);text-decoration:none;color:var(--forest);font-size:0.82rem;font-weight:600;}
+.trail-guide-links a:hover{border-color:var(--gold);background:var(--cream);}
+.trail-stops a{color:inherit;text-decoration:none;}
+.trail-stops a:hover{text-decoration:underline;}
+.trail-name a{color:inherit;text-decoration:none;}
+.trail-name a:hover{text-decoration:underline;}
+
 /* QUICK NAV */
 .quick-nav{max-width:1340px;margin:0 auto;padding:28px 40px 10px;}
 .quick-nav-label{font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--text-light);margin-bottom:14px;}
@@ -170,6 +183,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
   .trail-meta{grid-template-columns:1fr;}
   .trail-actions{flex-direction:column;}.trail-btn{text-align:center;justify-content:center;}
   .quick-nav{padding:20px 20px 6px;}
+  .trails-intro,.trail-guide-links{padding-left:20px;padding-right:20px;}
   .page-hero-content{padding:50px 20px 40px;}.breadcrumbs{padding:10px 20px;}
   .plan-cta{padding:50px 20px;}.newsletter{padding:40px 20px;}
   .plan-cta-actions{flex-direction:column;align-items:center;}
@@ -235,6 +249,21 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 
 <div class="breadcrumbs"><a href="/">Home</a><span class="sep">›</span><span class="current">Wine Trails</span></div>
 
+<div class="trails-intro">
+  <p>Michigan wine trails are self-guided routes through tasting rooms that sit close enough to visit in a day or a weekend. Pick a trail below for the member stops, then use the directory if you want every winery in that region, not only trail members.</p>
+  <p>The seven guides on this page are <a href="/wine-trails/old-mission">Old Mission Peninsula</a>, <a href="/wine-trails/leelanau">Leelanau Peninsula</a>, <a href="/wine-trails/lake-michigan-shore">Lake Michigan Shore</a>, the <a href="/fennville">Fennville visitor guide</a>, <a href="/wine-trails/petoskey">Petoskey / Tip of the Mitt</a>, <a href="/wine-trails/river-raisin">River Raisin</a>, and the <a href="/wine-trails/upper-peninsula">Upper Peninsula</a>.</p>
+</div>
+
+<nav class="trail-guide-links" aria-label="Wine trail guides">
+  <a href="/wine-trails/old-mission">Old Mission Peninsula trail</a>
+  <a href="/wine-trails/leelanau">Leelanau Peninsula trail</a>
+  <a href="/wine-trails/lake-michigan-shore">Lake Michigan Shore trail</a>
+  <a href="/fennville">Fennville guide</a>
+  <a href="/wine-trails/petoskey">Petoskey wine trail</a>
+  <a href="/wine-trails/river-raisin">River Raisin trail</a>
+  <a href="/wine-trails/upper-peninsula">Upper Peninsula trail</a>
+</nav>
+
 <div class="quick-nav">
 <div class="quick-nav-label">Jump to a Trail</div>
 <div class="quick-nav-grid">
@@ -263,7 +292,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#8B5E3C;">Old Mission Peninsula</div>
-<h2 class="trail-name">Old Mission Peninsula Wine Trail</h2>
+<h2 class="trail-name"><a href="/wine-trails/old-mission">Old Mission Peninsula Wine Trail</a></h2>
 <p class="trail-tagline">Where Michigan Wine Began</p>
 <p class="trail-desc">Running the length of a narrow peninsula that splits Grand Traverse Bay in two, this is where Michigan's modern wine story started. Chateau Grand Traverse planted the state's first Riesling vines here in 1974. Today, 11 wineries line M-37 from Traverse City to the Mission Point Lighthouse, each offering panoramic water views and cool-climate wines shaped by the surrounding bay. The trail is compact enough to visit 4–5 wineries in a single afternoon.</p>
 <div class="trail-meta">
@@ -274,11 +303,11 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>Chateau Grand Traverse</li><li>Mari Vineyards</li><li>Brys Estate</li><li>Chateau Chantal</li><li>2 Lads Winery</li></ul>
+<ul><li><a href="/wineries/chateau-grand-traverse">Chateau Grand Traverse</a></li><li><a href="/wineries/mari-vineyards">Mari Vineyards</a></li><li><a href="/wineries/brys-estate-vineyard-and-winery">Brys Estate</a></li><li><a href="/wineries/chateau-chantal">Chateau Chantal</a></li><li><a href="/wineries/2-lads-winery">2 Lads Winery</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/wine-trails/old-mission" class="trail-btn primary" style="background:#8B5E3C;">Old Mission Trail Page</a>
-<a href="/directory?region=old-mission" class="trail-btn secondary" style="color:#8B5E3C;border-color:#8B5E3C;">Directory Map</a>
+<a href="/directory/old-mission" class="trail-btn secondary" style="color:#8B5E3C;border-color:#8B5E3C;">Old Mission wineries</a>
 <a href="/wineries-near/traverse-city" class="trail-btn secondary" style="color:#8B5E3C;border-color:#8B5E3C;">Wineries near Traverse City</a>
 </div>
 </div>
@@ -299,7 +328,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#3A6B4A;">Leelanau Peninsula</div>
-<h2 class="trail-name">Leelanau Peninsula Wine Trail</h2>
+<h2 class="trail-name"><a href="/wine-trails/leelanau">Leelanau Peninsula Wine Trail</a></h2>
 <p class="trail-tagline">Michigan's Most Celebrated Wine Region</p>
 <p class="trail-desc">With 27 wineries scattered across rolling hills and lakeside bluffs, the Leelanau Peninsula is Michigan's most prolific wine region. The peninsula sits at the 45th parallel: the same latitude as Bordeaux: and benefits from Lake Michigan's moderating influence on all sides. You'll find everything here from sparkling wine specialists like L. Mawby to natural wine pioneers like Rove Estate, plus Sleeping Bear Dunes National Lakeshore right next door.</p>
 <div class="trail-meta">
@@ -310,11 +339,11 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>Black Star Farms</li><li>L. Mawby</li><li>Left Foot Charley</li><li>Shady Lane Cellars</li><li>Good Harbor Vineyards</li></ul>
+<ul><li><a href="/wineries/black-star-farms-leelanau">Black Star Farms</a></li><li><a href="/wineries/l-mawby-mawby-sparkling">L. Mawby</a></li><li><a href="/wineries/left-foot-charley">Left Foot Charley</a></li><li><a href="/wineries/shady-lane-cellars">Shady Lane Cellars</a></li><li><a href="/wineries/good-harbor-vineyards">Good Harbor Vineyards</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/wine-trails/leelanau" class="trail-btn primary" style="background:#3A6B4A;">Leelanau Trail Page</a>
-<a href="/directory?region=leelanau" class="trail-btn secondary" style="color:#3A6B4A;border-color:#3A6B4A;">Directory Map</a>
+<a href="/directory/leelanau" class="trail-btn secondary" style="color:#3A6B4A;border-color:#3A6B4A;">Leelanau wineries</a>
 <a href="/wineries-near/suttons-bay" class="trail-btn secondary" style="color:#3A6B4A;border-color:#3A6B4A;">Wineries near Suttons Bay</a>
 </div>
 </div>
@@ -335,7 +364,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#3A5A7A;">Lake Michigan Shore</div>
-<h2 class="trail-name">Lake Michigan Shore Wine Trail</h2>
+<h2 class="trail-name"><a href="/wine-trails/lake-michigan-shore">Lake Michigan Shore Wine Trail</a></h2>
 <p class="trail-tagline">Michigan's Red Wine Country</p>
 <p class="trail-desc">Stretching along the southwestern shore from St. Joseph to Paw Paw, the Lake Michigan Shore Wine Trail sits at the same latitude as Rome and Tuscany. This is where 90% of Michigan's vineyards are planted, and the warmer, longer growing season means red grapes truly thrive here: something rare in the Great Lakes. St. Julian Winery, the state's oldest (est. 1921), anchors a trail that includes 14 official member wineries dedicated to using locally grown grapes.</p>
 <div class="trail-meta">
@@ -346,7 +375,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>St. Julian Winery</li><li>Domaine Berrien Cellars</li><li>Round Barn Winery</li><li>Tabor Hill</li><li>Hickory Creek</li></ul>
+<ul><li><a href="/wineries/st-julian-winery">St. Julian Winery</a></li><li><a href="/wineries/domaine-berrien-cellars">Domaine Berrien Cellars</a></li><li><a href="/wineries/round-barn-winery">Round Barn Winery</a></li><li><a href="/wineries/tabor-hill-winery-and-restaurant">Tabor Hill</a></li><li><a href="/wineries/hickory-creek-winery">Hickory Creek</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/wine-trails/lake-michigan-shore" class="trail-btn primary" style="background:#3A5A7A;">LMS / Southwest Trail Page</a>
@@ -354,6 +383,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 <a href="/wineries-near/st-joseph" class="trail-btn secondary" style="color:#3A5A7A;border-color:#3A5A7A;">Wineries near St. Joseph</a>
 <a href="/wineries-near/baroda" class="trail-btn secondary" style="color:#3A5A7A;border-color:#3A5A7A;">Wineries near Baroda</a>
 <a href="/wineries-near/paw-paw" class="trail-btn secondary" style="color:#3A5A7A;border-color:#3A5A7A;">Wineries near Paw Paw</a>
+<a href="/directory/lake-michigan-shore" class="trail-btn secondary" style="color:#3A5A7A;border-color:#3A5A7A;">Lake Michigan Shore wineries</a>
 </div>
 </div>
 </div>
@@ -373,7 +403,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#6A4A7A;">Fennville</div>
-<h2 class="trail-name">Fennville Wine Trail</h2>
+<h2 class="trail-name"><a href="/fennville">Fennville Wine Trail</a></h2>
 <p class="trail-tagline">Michigan's First Wine Region</p>
 <p class="trail-desc">Established in 1981, Fennville was Michigan's first federally recognized wine region and only the third in the entire United States. Nestled within the larger Lake Michigan Shore area, this compact trail combines classic estate wineries like Fenn Valley Vineyards (growing grapes since 1973) with newer arrivals and acclaimed cideries. The nearby beach towns of Saugatuck, Douglas, and Holland make it easy to pair wine tasting with a lakeside getaway.</p>
 <div class="trail-meta">
@@ -384,13 +414,14 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>Fenn Valley Vineyards</li><li>Virtue Cider</li><li>Modales Wines</li><li>Crane's Winery</li><li>Cogdal Vineyards</li></ul>
+<ul><li><a href="/wineries/fenn-valley-vineyards">Fenn Valley Vineyards</a></li><li><a href="/wineries/virtue-cider">Virtue Cider</a></li><li><a href="/wineries/modales-wines">Modales Wines</a></li><li><a href="/wineries/cranes-winery">Crane's Winery</a></li><li><a href="/wineries/cogdal-vineyards">Cogdal Vineyards</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/fennville" class="trail-btn primary" style="background:#6A4A7A;">Fennville Region Guide</a>
 <a href="/wine-trails/lake-michigan-shore" class="trail-btn secondary" style="color:#6A4A7A;border-color:#6A4A7A;">LMS Wine Trail</a>
 <a href="/wineries-near/fennville" class="trail-btn secondary" style="color:#6A4A7A;border-color:#6A4A7A;">Wineries near Fennville</a>
 <a href="/wineries-near/saugatuck" class="trail-btn secondary" style="color:#6A4A7A;border-color:#6A4A7A;">Wineries near Saugatuck</a>
+<a href="/directory/fennville" class="trail-btn secondary" style="color:#6A4A7A;border-color:#6A4A7A;">Fennville wineries</a>
 </div>
 </div>
 </div>
@@ -410,7 +441,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#5A7A5A;">Tip of the Mitt</div>
-<h2 class="trail-name">Petoskey Wine Region</h2>
+<h2 class="trail-name"><a href="/wine-trails/petoskey">Petoskey Wine Region</a></h2>
 <p class="trail-tagline">Michigan's Northern Frontier</p>
 <p class="trail-desc">The Petoskey Wine Region encompasses 14 wineries within the Tip of the Mitt, Michigan's newest officially designated wine region (est. 2016). This is frontier winemaking: cold-hardy hybrid grapes like Marquette and La Crescent thrive where traditional varieties can't survive the harsh winters. The result is wines you won't find anywhere else in the state. Between tastings, explore Little Traverse Bay, the Tunnel of Trees scenic drive, and the charming resort town of Petoskey.</p>
 <div class="trail-meta">
@@ -421,11 +452,11 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>Mackinaw Trail Winery</li><li>Petoskey Farms</li><li>Walloon Lake Winery</li><li>Pond Hill Farm</li><li>Bee Well Meadery</li></ul>
+<ul><li><a href="/wineries/mackinaw-trail-winery">Mackinaw Trail Winery</a></li><li><a href="/wineries/petoskey-farms-vineyard-and-winery">Petoskey Farms</a></li><li><a href="/wineries/walloon-lake-winery">Walloon Lake Winery</a></li><li><a href="/wineries/pond-hill-farm">Pond Hill Farm</a></li><li><a href="/wineries/bee-well-meadery">Bee Well Meadery</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/wine-trails/petoskey" class="trail-btn primary" style="background:#5A7A5A;">Petoskey Trail Page</a>
-<a href="/directory?region=tip-of-the-mitt" class="trail-btn secondary" style="color:#5A7A5A;border-color:#5A7A5A;">Directory Map</a>
+<a href="/directory/tip-of-the-mitt" class="trail-btn secondary" style="color:#5A7A5A;border-color:#5A7A5A;">Tip of the Mitt wineries</a>
 <a href="/wineries-near/petoskey" class="trail-btn secondary" style="color:#5A7A5A;border-color:#5A7A5A;">Wineries near Petoskey</a>
 </div>
 </div>
@@ -446,7 +477,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#7A5A3A;">Southeast Michigan</div>
-<h2 class="trail-name">River Raisin Wine Trail</h2>
+<h2 class="trail-name"><a href="/wine-trails/river-raisin">River Raisin Wine Trail</a></h2>
 <p class="trail-tagline">Southeast Michigan wine trail</p>
 <p class="trail-desc">Launched in 2023, the River Raisin Wine Trail is Michigan's newest wine trail, uniting four wineries in the rolling Irish Hills region of southeastern Michigan. Named after the River Raisin: itself named by French settlers for the abundant wild grapes along its banks: this trail offers a quieter, more personal tasting experience. It's an easy drive from Detroit, Ann Arbor, or Toledo, making it ideal for a spontaneous afternoon of tasting.</p>
 <div class="trail-meta">
@@ -457,11 +488,11 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>Cherry Creek Cellars</li><li>Pentamere Winery</li><li>Chateau Aeronautique</li><li>Flying Otter Winery</li></ul>
+<ul><li><a href="/wineries/cherry-creek-cellars">Cherry Creek Cellars</a></li><li><a href="/wineries/pentamere-winery">Pentamere Winery</a></li><li><a href="/wineries/chateau-aeronautique-winery">Chateau Aeronautique</a></li><li><a href="/wineries/flying-otter-winery">Flying Otter Winery</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/wine-trails/river-raisin" class="trail-btn primary" style="background:#7A5A3A;">River Raisin Trail Page</a>
-<a href="/directory?region=southeast" class="trail-btn secondary" style="color:#7A5A3A;border-color:#7A5A3A;">Directory Map</a>
+<a href="/directory/southeast-michigan" class="trail-btn secondary" style="color:#7A5A3A;border-color:#7A5A3A;">Southeast Michigan wineries</a>
 <a href="/wineries-near/tecumseh" class="trail-btn secondary" style="color:#7A5A3A;border-color:#7A5A3A;">Wineries near Tecumseh</a>
 <a href="/wineries-near/adrian" class="trail-btn secondary" style="color:#7A5A3A;border-color:#7A5A3A;">Wineries near Adrian</a>
 </div>
@@ -483,7 +514,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-content">
 <div class="trail-tag" style="color:#4A6A6A;">Upper Peninsula</div>
-<h2 class="trail-name">Upper Peninsula Wine Trail</h2>
+<h2 class="trail-name"><a href="/wine-trails/upper-peninsula">Upper Peninsula Wine Trail</a></h2>
 <p class="trail-tagline">Uncork the North</p>
 <p class="trail-desc">The U.P. Wine Trail connects seven wineries spread across Michigan's rugged Upper Peninsula: making it less of a traditional wine trail and more of an epic Great Lakes road trip. Between stops, you'll pass through forests, along Lake Michigan and Lake Superior shorelines, past waterfalls, and through small towns known for pasties and Petoskey stones. These wineries specialize in cold-climate wines, fruit wines, and craft cider, often paired with local food.</p>
 <div class="trail-meta">
@@ -494,11 +525,11 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 </div>
 <div class="trail-stops">
 <h4>Don't-Miss Stops</h4>
-<ul><li>1668 Winery & Soo Brewing</li><li>Yooper Winery</li><li>Mackinac Trail: St. Ignace</li><li>Northern Sun Winery</li></ul>
+<ul><li><a href="/wineries/1668-winery-and-soo-brewing">1668 Winery &amp; Soo Brewing</a></li><li><a href="/wineries/yooper-winery">Yooper Winery</a></li><li><a href="/wineries/mackinac-trail-winery-st-ignace">Mackinac Trail: St. Ignace</a></li><li><a href="/wineries/northern-sun-winery">Northern Sun Winery</a></li></ul>
 </div>
 <div class="trail-actions">
 <a href="/wine-trails/upper-peninsula" class="trail-btn primary" style="background:#4A6A6A;">U.P. Trail Page</a>
-<a href="/directory?region=upper-peninsula" class="trail-btn secondary" style="color:#4A6A6A;border-color:#4A6A6A;">Directory Map</a>
+<a href="/directory/upper-peninsula" class="trail-btn secondary" style="color:#4A6A6A;border-color:#4A6A6A;">UP wineries</a>
 <a href="/wineries-near/bark-river" class="trail-btn secondary" style="color:#4A6A6A;border-color:#4A6A6A;">Wineries near Bark River</a>
 </div>
 </div>

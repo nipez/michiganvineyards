@@ -46,7 +46,7 @@ AVAS = [
         "best_time": "Summer and early fall are peak patio season; book ahead on weekends. Spring brings quieter tasting rooms and new releases; winter is slower but many rooms stay open — confirm hours before you go.",
         "trail_href": "/wine-trails/lake-michigan-shore",
         "trail_label": "Lake Michigan Shore Wine Trail",
-        "directory_href": "/directory?region=Lake%20Michigan%20Shore",
+        "directory_href": "/directory/lake-michigan-shore",
         "map_href": "/michigan-wineries-map?region=Lake%20Michigan%20Shore",
         "town_links": [
             ("Baroda", "/wineries-near/baroda"),
@@ -108,7 +108,7 @@ AVAS = [
         "best_time": "Summer and early fall for patios and orchard country; spring for quieter rooms and new releases. Confirm seasonal hours, especially midweek in the shoulder seasons.",
         "trail_href": "/wine-trails/lake-michigan-shore",
         "trail_label": "Lake Michigan Shore Wine Trail",
-        "directory_href": "/directory?region=Fennville",
+        "directory_href": "/directory/fennville",
         "map_href": "/michigan-wineries-map?region=Fennville",
         "town_links": [
             ("Fennville", "/wineries-near/fennville"),
@@ -161,7 +161,7 @@ AVAS = [
         "best_time": "Summer and harvest-season fall are busiest and most scenic. Spring is quieter; winter tasting rooms often stay open with shorter hours — confirm before you drive out the peninsula.",
         "trail_href": "/wine-trails/old-mission",
         "trail_label": "Old Mission Peninsula Wine Trail",
-        "directory_href": "/directory?region=Old%20Mission",
+        "directory_href": "/directory/old-mission",
         "map_href": "/michigan-wineries-map?region=Old%20Mission",
         "town_links": [
             ("Traverse City", "/wineries-near/traverse-city"),
@@ -212,7 +212,7 @@ AVAS = [
         "best_time": "June through October for full hours and lake weather; September–October for harvest color. Shoulder seasons are quieter. Check winter hours if you visit off-peak.",
         "trail_href": "/wine-trails/leelanau",
         "trail_label": "Leelanau Peninsula Wine Trail",
-        "directory_href": "/directory?region=Leelanau",
+        "directory_href": "/directory/leelanau",
         "map_href": "/michigan-wineries-map?region=Leelanau",
         "town_links": [
             ("Suttons Bay", "/wineries-near/suttons-bay"),
@@ -264,7 +264,7 @@ AVAS = [
         "best_time": "Summer peak season aligns with Up North vacations. Fall color season is beautiful but cooler. Winter hours vary widely — call ahead, especially midweek.",
         "trail_href": "/wine-trails/petoskey",
         "trail_label": "Petoskey Wine Region trail",
-        "directory_href": "/directory?region=Tip%20of%20the%20Mitt",
+        "directory_href": "/directory/tip-of-the-mitt",
         "map_href": "/michigan-wineries-map?region=Tip%20of%20the%20Mitt",
         "town_links": [
             ("Petoskey", "/wineries-near/petoskey"),
@@ -731,6 +731,7 @@ footer{{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232
   <div class="story-grid reveal">
     <div class="story-copy">
       {''.join(f'<p>{esc(p)}</p>' for p in ava['intro_paras'])}
+      {ava.get('sister_html') or ''}
       <p><strong>Best time to visit:</strong> {esc(ava['best_time'])}</p>
     </div>
     <aside class="meta-panel">
@@ -739,7 +740,7 @@ footer{{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232
         <li><span class="ml">Wineries listed</span><span class="mv">{count} tasting rooms</span></li>
         <li><span class="ml">Signature styles</span><span class="mv">{esc(', '.join(ava['grapes'][:4]))}</span></li>
         <li><span class="ml">Wine trail</span><span class="mv"><a href="{esc(ava['trail_href'])}" style="color:var(--forest);font-weight:600;text-decoration:none;">{esc(ava['trail_label'])}</a></span></li>
-        <li><span class="ml">Directory filter</span><span class="mv"><a href="{esc(ava['directory_href'])}" style="color:var(--forest);font-weight:600;text-decoration:none;">Open {esc(ava['short_name'])} in directory</a></span></li>
+        <li><span class="ml">Directory list</span><span class="mv"><a href="{esc(ava['directory_href'])}" style="color:var(--forest);font-weight:600;text-decoration:none;">Open {esc(ava['short_name'])} in directory</a></span></li>
       </ul>
       <div class="grape-tags">
 {grape_tags}
@@ -757,7 +758,7 @@ footer{{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232
   <div class="plan-strip reveal">
     <a href="{esc(ava['map_href'])}">Region map</a>
     <a href="{esc(ava['trail_href'])}">{esc(ava['trail_label'])}</a>
-    <a href="{esc(ava['directory_href'])}">Directory filter</a>
+    <a href="{esc(ava['directory_href'])}">Directory list</a>
     <a href="/plan-your-visit">Plan your visit</a>
     <a href="/events">Events</a>
 {town_chips}
@@ -773,7 +774,7 @@ footer{{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232
   </div>
 {towns_html}
   <div class="plan-strip reveal" style="margin-top:8px;">
-    <a href="{esc(ava['directory_href'])}">Filter this region in the directory</a>
+    <a href="{esc(ava['directory_href'])}">See this region in the directory</a>
     <a href="{esc(ava['map_href'])}">See these pins on the map</a>
   </div>
 </section>

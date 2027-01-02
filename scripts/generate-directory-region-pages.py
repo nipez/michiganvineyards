@@ -69,6 +69,7 @@ REGIONS = [
         "h1_em": "Michigan wineries",
         "meta": "Browse every Old Mission Peninsula winery in the Michigan Vineyards directory — Traverse City tasting rooms along the peninsula, with hours and winery pages.",
         "intro": "Old Mission is a short peninsula drive north of Traverse City. This directory list covers every Old Mission tasting room on the site, so you can pick stops before you head up M-37.",
+        "sister_html": 'If you would rather not drive the peninsula yourself, <a href="https://traversecitywinetour.com" target="_blank" rel="noopener">Traverse City wine tours</a> cover Old Mission tasting days from town.',
         "ava_href": "/regions/old-mission",
         "ava_label": "Old Mission Peninsula AVA guide",
         "map_region": "Old Mission",
@@ -86,6 +87,7 @@ REGIONS = [
         "h1_em": "Michigan wineries",
         "meta": "Browse every Leelanau Peninsula winery in the Michigan Vineyards directory — Suttons Bay, Lake Leelanau, Traverse City, and nearby towns.",
         "intro": "Leelanau has more tasting rooms than Old Mission, spread from Traverse City and Suttons Bay toward Northport and Glen Arbor. This page lists every Leelanau winery in the directory.",
+        "sister_html": 'For a planned tasting day on Leelanau, see <a href="https://traversecitywinetour.com" target="_blank" rel="noopener">Traverse City wine tours</a>. After you are back in town, <a href="https://michiganhappyhour.com/regions/traverse-city" target="_blank" rel="noopener">Traverse City happy hour</a> listings can help with the evening.',
         "ava_href": "/regions/leelanau",
         "ava_label": "Leelanau Peninsula AVA guide",
         "map_region": "Leelanau",
@@ -103,6 +105,7 @@ REGIONS = [
         "h1_em": "Michigan wineries",
         "meta": "Browse every Tip of the Mitt winery in the Michigan Vineyards directory — Petoskey, Harbor Springs, Charlevoix, and nearby northern Michigan towns.",
         "intro": "Tip of the Mitt tasting rooms sit around Petoskey, Harbor Springs, Charlevoix, and nearby lake towns. This directory list is the full set of Tip of the Mitt wineries on the site.",
+        "sister_html": 'If you are pairing tastings with a night in Petoskey or Charlevoix, <a href="https://michiganhappyhour.com/regions/charlevoix-petoskey" target="_blank" rel="noopener">Charlevoix and Petoskey happy hour</a> listings cover nearby bars and restaurants.',
         "ava_href": "/regions/tip-of-the-mitt",
         "ava_label": "Tip of the Mitt AVA guide",
         "map_region": "Tip of the Mitt",
@@ -304,6 +307,9 @@ def render(region: dict) -> str:
             f'    <p class="intro-copy">For grapes, timing, and trip notes, read the '
             f'<a href="{esc(region["ava_href"])}">{esc(region["ava_label"])}</a>.</p>\n'
         )
+    sister_block = ""
+    if region.get("sister_html"):
+        sister_block = f'  <p class="intro-copy">{region["sister_html"]}</p>\n'
 
     item_list = {
         "@context": "https://schema.org",
@@ -508,7 +514,7 @@ footer{{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232
 
 <section class="section">
   <p class="intro-copy">{esc(region['intro'])}</p>
-{ava_line}  <div class="plan-strip">
+{ava_line}{sister_block}  <div class="plan-strip">
 {chr(10).join(plan_bits)}
   </div>
   <div class="plan-strip">

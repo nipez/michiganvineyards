@@ -103,7 +103,7 @@ nav.scrolled { box-shadow: 0 2px 30px rgba(27,58,45,0.08); }
   letter-spacing: 0.28em; text-transform: uppercase;
   color: var(--gold-warm); margin-top: 2px;
 }
-.nav-links { display: flex; gap: 32px; list-style: none; align-items: center; }
+.nav-links { display: flex; gap: 22px; list-style: none; align-items: center; }
 .nav-links a {
   text-decoration: none; font-size: 0.8rem; font-weight: 500;
   letter-spacing: 0.04em; text-transform: uppercase;
@@ -752,6 +752,9 @@ footer {
   .comparison-table { font-size: 0.8rem; }
   .comparison-table th, .comparison-table td { padding: 12px 14px; }
 }
+
+.browse-by-town a{padding:10px 16px;border:1px solid rgba(27,58,45,0.12);text-decoration:none;color:var(--forest);font-size:0.84rem;font-weight:500;border-radius:4px;background:var(--white);}
+.browse-by-town a:hover{border-color:var(--gold);}
 </style>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="MichiganVineyards.com"/>
@@ -813,7 +816,7 @@ footer {
   </a>
   <ul class="nav-links">
     <li><a href="/regions" class="active">Regions</a></li>
-    <li><a href="/directory">Wineries</a></li>
+    <li><a href="/directory">Wineries</a></li><li><a href="/wineries-near">Near Cities</a></li>
     <li><a href="/wine-trails">Wine Trails</a></li>
     <li><a href="/the-vine">The Vine</a></li>
     <li><a href="/events">Events</a></li>
@@ -1227,6 +1230,27 @@ footer {
 </div>
 </section>
 
+
+<!-- ===================== NEARBY TOWN GUIDES ===================== -->
+<section class="section" id="nearby-towns" style="max-width:1100px;margin:0 auto;padding:48px 40px 20px;">
+  <div class="section-header" style="margin-bottom:18px;">
+    <div class="section-tag">Town guides</div>
+    <h2 class="section-title">Wineries near towns in each region</h2>
+    <p class="section-desc">Start from the town you are staying in, then open the matching region hub.</p>
+  </div>
+  <div class="browse-by-town" style="display:flex;flex-wrap:wrap;gap:10px;">
+    <a href="/wineries-near/traverse-city">Old Mission · Traverse City</a>
+    <a href="/wineries-near/suttons-bay">Leelanau · Suttons Bay</a>
+    <a href="/wineries-near/st-joseph">Lake Michigan Shore · St. Joseph</a>
+    <a href="/wineries-near/baroda">Lake Michigan Shore · Baroda</a>
+    <a href="/wineries-near/paw-paw">Lake Michigan Shore · Paw Paw</a>
+    <a href="/wineries-near/fennville">Fennville</a>
+    <a href="/wineries-near/saugatuck">Fennville · Saugatuck</a>
+    <a href="/wineries-near/petoskey">Tip of the Mitt · Petoskey</a>
+    <a href="/wineries-near">All towns</a>
+  </div>
+</section>
+
 <!-- ===================== COMPARISON TABLE ===================== -->
 <section class="comparison">
 <div class="comparison-inner">
@@ -1518,7 +1542,7 @@ footer {
     <div class="footer-col">
       <h4>Explore</h4>
       <ul>
-        <li><a href="/directory">All Wineries</a></li><li><a href="/michigan-wineries-map">Michigan Wineries Map</a></li>
+        <li><a href="/directory">All Wineries</a></li><li><a href="/wineries-near">Wineries by Town</a></li><li><a href="/michigan-wineries-map">Michigan Wineries Map</a></li>
         <li><a href="/wine-trails">Wine Trails</a></li>
         <li><a href="/the-vine">The Vine</a></li>
         <li><a href="/events">Events Calendar</a></li>

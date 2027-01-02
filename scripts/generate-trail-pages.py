@@ -45,6 +45,9 @@ TRAILS = [
         ],
         "member_note": "Official River Raisin Wine Trail members (Visit Lenawee / member winery listings).",
         "extra_links": [
+            ("Wineries near Tecumseh", "/wineries-near/tecumseh"),
+            ("Wineries near Adrian", "/wineries-near/adrian"),
+            ("Wineries near Brooklyn", "/wineries-near/brooklyn"),
             ("All Southeast Michigan wineries", "/directory?region=southeast"),
             ("Southeast Michigan guide", "/the-vine/southeast-michigan-wineries"),
             ("Plan your visit", "/plan-your-visit"),
@@ -92,6 +95,9 @@ TRAILS = [
         ],
         "member_note": "Current Lake Michigan Shore Wine Trail members (miwinetrail.com member directory).",
         "extra_links": [
+            ("Wineries near St. Joseph", "/wineries-near/st-joseph"),
+            ("Wineries near Baroda", "/wineries-near/baroda"),
+            ("Wineries near Paw Paw", "/wineries-near/paw-paw"),
             ("Lake Michigan Shore wineries", "/regions/lake-michigan-shore"),
             ("Fennville region guide", "/fennville"),
             ("All Lake Michigan Shore directory", "/directory?region=Lake%20Michigan%20Shore"),
@@ -136,6 +142,7 @@ TRAILS = [
         ],
         "member_note": "Old Mission Peninsula Wine Trail members (ompwinetrail.com).",
         "extra_links": [
+            ("Wineries near Traverse City", "/wineries-near/traverse-city"),
             ("All Old Mission wineries", "/directory?region=old-mission"),
             ("Old Mission vs Leelanau guide", "/the-vine/old-mission-vs-leelanau"),
             ("Plan your visit", "/plan-your-visit?trail=old-mission"),
@@ -187,6 +194,8 @@ TRAILS = [
         ],
         "member_note": "Leelanau Peninsula Wine Trail members (lpwines.com/wineries). Not every Leelanau tasting room is a formal trail member.",
         "extra_links": [
+            ("Wineries near Suttons Bay", "/wineries-near/suttons-bay"),
+            ("Wineries near Traverse City", "/wineries-near/traverse-city"),
             ("All Leelanau wineries", "/directory?region=leelanau"),
             ("Old Mission vs Leelanau guide", "/the-vine/old-mission-vs-leelanau"),
             ("Plan your visit", "/plan-your-visit?trail=leelanau"),
@@ -230,6 +239,7 @@ TRAILS = [
         ],
         "member_note": "Petoskey Wine Region wineries (petoskey.wine). Other Tip of the Mitt AVA tasting rooms may appear in the directory without formal region membership.",
         "extra_links": [
+            ("Wineries near Petoskey", "/wineries-near/petoskey"),
             ("All Tip of the Mitt wineries", "/directory?region=tip-of-the-mitt"),
             ("Plan your visit", "/plan-your-visit?trail=petoskey"),
         ],
@@ -269,6 +279,7 @@ TRAILS = [
         ],
         "member_note": "Upper Peninsula tasting rooms associated with U.P. Wine Trail coverage. Membership can change — confirm before you go.",
         "extra_links": [
+            ("Wineries near Bark River", "/wineries-near/bark-river"),
             ("All Upper Peninsula wineries", "/directory?region=upper-peninsula"),
             ("Plan your visit", "/plan-your-visit?trail=upper-peninsula"),
         ],

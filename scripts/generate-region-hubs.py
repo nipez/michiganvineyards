@@ -414,7 +414,7 @@ def render(ava: dict) -> str:
     grape_tags = "\n".join(
         f'        <span class="grape-tag">{esc(g)}</span>' for g in ava["grapes"]
     )
-    town_chips = "\n".join(
+    town_chips = '      <a href="/wineries-near">All town guides</a>\n' + "\n".join(
         f'      <a href="{esc(href)}">{esc(label)}</a>' for label, href in ava["town_links"]
     )
     related = "\n".join(

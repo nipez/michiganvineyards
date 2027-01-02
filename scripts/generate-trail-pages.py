@@ -124,6 +124,8 @@ TRAILS = [
         "intro_paras": [
             "The trail is short enough that many visitors taste four or five rooms in one day, then return for the rest. Base downtown Traverse City or overnight on the peninsula — Mission Point Lighthouse marks the north tip.",
             "The list below follows the Old Mission Peninsula Wine Trail (ompwinetrail.com). Always confirm hours before you drive.",
+            '<p>If you would rather not drive, <a href="https://traversecitywinetour.com" target="_blank" rel="noopener">Traverse City wine tours</a> run guided Old Mission days from town. For dinner after tastings, <a href="https://michiganhappyhour.com/regions/old-mission" target="_blank" rel="noopener">Old Mission happy hour</a> listings and downtown Traverse City spots are an easy next stop. Check <a href="https://traverse.news" target="_blank" rel="noopener">Traverse City news</a> if you want weekend events around the bay.</p>',
+
         ],
         "best_for": "First-time Traverse City visitors, couples weekends, Riesling lovers",
         "base_city": "Traverse City",
@@ -168,6 +170,8 @@ TRAILS = [
         "intro_paras": [
             "Plan at least two days if you want more than a highlight reel. Base in Traverse City, Suttons Bay, or Glen Arbor, and leave room for Sleeping Bear Dunes National Lakeshore between flights.",
             "Members listed here appear on the Leelanau Peninsula Wine Trail site (lpwines.com). The peninsula has more tasting rooms beyond formal trail membership — open the Leelanau directory for the full map.",
+            '<p>Guided Leelanau days are listed with <a href="https://traversecitywinetour.com" target="_blank" rel="noopener">Traverse City wine tours</a>. If you are staying in Suttons Bay or Traverse City, <a href="https://michiganhappyhour.com/regions/leelanau" target="_blank" rel="noopener">Leelanau happy hour</a> listings can help after the last tasting.</p>',
+
         ],
         "best_for": "Multi-day wine trips, groups, dune-and-vineyard weekends",
         "base_city": "Traverse City / Suttons Bay",

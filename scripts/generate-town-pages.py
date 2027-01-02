@@ -37,6 +37,11 @@ SKIP_TOWNS = {
     "Sanilac County",
 }
 
+# Towns outside Michigan. Chicago is the only current out-of-state guide.
+OUT_OF_STATE_TOWNS = {
+    "Chicago",
+}
+
 # Always include these search towns when coords + nearby wineries exist.
 PRIORITY_TOWNS = [
     "St. Joseph",
@@ -516,7 +521,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .logo-text{display:flex;flex-direction:column;line-height:1;}
 .logo-main{font-family:'Inter',sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);letter-spacing:-0.01em;}
 .logo-sub{font-family:'Inter',sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:22px;list-style:none;align-items:center;}
 .nav-links a{text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);position:relative;padding:4px 0;transition:color 0.3s;}
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--gold);transition:width 0.3s;}
 .nav-links a:hover{color:var(--forest);}.nav-links a:hover::after{width:100%;}
@@ -613,6 +618,12 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .town-index-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 24px rgba(27,58,45,0.08);}
 .town-index-card .tn{font-family:'Inter',sans-serif;font-size:1.05rem;font-weight:600;color:var(--forest);}
 .town-index-card .tc{font-size:.78rem;color:var(--text-light);}
+.hub-jumps{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+.hub-jumps a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:4px;border:1px solid rgba(27,58,45,0.14);color:var(--forest);font-size:0.8rem;font-weight:600;text-decoration:none;background:var(--white);}
+.hub-jumps a:hover{border-color:var(--gold);background:rgba(27,58,45,0.03);}
+.town-group{margin-bottom:48px;}
+.town-group:last-child{margin-bottom:0;}
+.town-group .section-header{margin-bottom:22px;}
 
 footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,0.6);}
 .footer-inner{max-width:1340px;margin:0 auto;}
@@ -663,9 +674,14 @@ FOOTER = """<footer><div class="footer-inner">
 <div class="footer-bottom"><span>© 2026 MichiganVineyards.com · All Rights Reserved</span><div style="display:flex;gap:20px;"><a href="/sitemap">Sitemap</a><a href="https://traversecitywinetour.com">Traverse City Wine Tours</a></div></div>
 </div></footer>"""
 
-NAV = """<nav id="mainNav"><div class="nav-inner">
+def nav_html(active: str = "near") -> str:
+    def item(href: str, label: str, key: str) -> str:
+        cls = ' class="active"' if active == key else ""
+        return f'<li><a href="{href}"{cls}>{label}</a></li>'
+
+    return f"""<nav id="mainNav"><div class="nav-inner">
 <a class="logo" href="/"><div class="logo-icon"></div><div class="logo-text"><span class="logo-main">Michigan Vineyards</span><span class="logo-sub">Wine Country Guide</span></div></a>
-<ul class="nav-links"><li><a href="/regions">Regions</a></li><li><a href="/directory" class="active">Wineries</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/the-vine">The Vine</a></li><li><a href="/events">Events</a></li><li><a class="nav-cta" href="/plan-your-visit">Plan Your Visit</a></li></ul>
+<ul class="nav-links">{item("/regions", "Regions", "regions")}{item("/directory", "Wineries", "wineries")}{item("/wineries-near", "Near Cities", "near")}{item("/wine-trails", "Wine Trails", "trails")}{item("/the-vine", "The Vine", "vine")}{item("/events", "Events", "events")}<li><a class="nav-cta" href="/plan-your-visit">Plan Your Visit</a></li></ul>
 <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')" aria-label="Menu"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
 </div></nav>"""
 
@@ -788,7 +804,7 @@ def render_town_page(town: dict, all_towns: list[dict]) -> str:
 </head>
 <body>
 <div class="top-bar">7 Wine Trails · 192 Wineries · <a href="/directory">Explore the Full Directory →</a></div>
-{NAV}
+{nav_html("near")}
 
 <section class="page-hero">
   <div class="page-hero-bg" style="background-image:url('{esc(hero_img)}');"></div>
@@ -879,21 +895,49 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 """
 
 
-def render_index(towns: list[dict]) -> str:
-    url = "https://michiganvineyards.com/wineries-near"
-    title = "Wineries Near Michigan Towns — Browse by City | MichiganVineyards.com"
-    meta = (
-        f"Browse {len(towns)} Michigan town guides with nearby wineries and tasting rooms — "
-        "St. Joseph, Traverse City, Fennville, South Haven, and more — sorted by distance."
-    )
-    cards = "\n".join(
+def town_card_html(t: dict) -> str:
+    extra = f' · {t["in_town"]} in town' if t["in_town"] else ""
+    if t["name"] in OUT_OF_STATE_TOWNS:
+        detail = (
+            f'{len(t["nearby"])} Michigan tasting rooms within {int(t["radius"])} miles'
+        )
+    else:
+        detail = (
+            f'{len(t["nearby"])} tasting rooms within {int(t["radius"])} miles{extra}'
+        )
+    return (
         f'<a class="town-index-card" href="/wineries-near/{esc(t["slug"])}">'
         f'<span class="tn">{esc(t["name"])}</span>'
-        f'<span class="tc">{len(t["nearby"])} tasting rooms within {int(t["radius"])} miles'
-        + (f' · {t["in_town"]} in town' if t["in_town"] else "")
-        + "</span></a>"
-        for t in towns
+        f'<span class="tc">{detail}</span></a>'
     )
+
+
+def render_index(towns: list[dict]) -> str:
+    url = "https://michiganvineyards.com/wineries-near"
+    mi_towns = [t for t in towns if t["name"] not in OUT_OF_STATE_TOWNS]
+    midwest_towns = [t for t in towns if t["name"] in OUT_OF_STATE_TOWNS]
+    title = "Wineries Near Michigan Cities and Towns | MichiganVineyards.com"
+    meta = (
+        f"Find tasting rooms near {len(mi_towns)} Michigan towns, plus Chicago. "
+        "Pick a city for nearby wineries sorted by distance — Traverse City, "
+        "St. Joseph, Fennville, Suttons Bay, Petoskey, and more."
+    )
+    mi_cards = "\n".join(town_card_html(t) for t in mi_towns)
+    midwest_cards = "\n".join(town_card_html(t) for t in midwest_towns)
+    midwest_section = ""
+    if midwest_towns:
+        midwest_section = f"""
+<section class="section town-group" id="midwest">
+  <div class="section-header">
+    <div class="section-tag">Out of state</div>
+    <h2 class="section-title">Coming from Chicago and the Midwest</h2>
+    <p class="section-subtitle">Chicago is the out-of-state starting point on this list. These pages show Michigan tasting rooms within driving distance, mostly along the southwest shore.</p>
+  </div>
+  <div class="town-index-grid">
+{midwest_cards}
+  </div>
+</section>
+"""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -932,7 +976,7 @@ def render_index(towns: list[dict]) -> str:
 {{
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Wineries Near Michigan Towns",
+  "name": "Wineries Near Michigan Cities and Towns",
   "description": {json.dumps(meta)},
   "url": "{esc(url)}",
   "isPartOf": {{"@id": "https://michiganvineyards.com/#website"}},
@@ -941,7 +985,7 @@ def render_index(towns: list[dict]) -> str:
     "itemListElement": [
       {{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://michiganvineyards.com"}},
       {{"@type": "ListItem", "position": 2, "name": "Wineries", "item": "https://michiganvineyards.com/directory"}},
-      {{"@type": "ListItem", "position": 3, "name": "Wineries Near Towns"}}
+      {{"@type": "ListItem", "position": 3, "name": "Near Cities"}}
     ]
   }}
 }}
@@ -949,38 +993,61 @@ def render_index(towns: list[dict]) -> str:
 </head>
 <body>
 <div class="top-bar">7 Wine Trails · 192 Wineries · <a href="/directory">Explore the Full Directory →</a></div>
-{NAV}
+{nav_html("near")}
 
 <section class="index-hero">
   <div class="index-hero-inner">
-    <h1>Wineries near Michigan towns</h1>
-    <p>Pick a town to see tasting rooms nearby — sorted by distance, with hours and links to each winery page. {len(towns)} town guides from Traverse City to St. Joseph and beyond.</p>
+    <h1>Find wineries near Michigan cities and towns</h1>
+    <p>Choose a town to see tasting rooms nearby, sorted by distance, with hours and a link to each winery. {len(mi_towns)} Michigan towns, plus Chicago for visitors driving in from Illinois.</p>
   </div>
 </section>
 
 <div class="breadcrumbs">
   <a href="/">Home</a><span class="sep">›</span>
   <a href="/directory">Wineries</a><span class="sep">›</span>
-  <span class="current">Near Towns</span>
+  <span class="current">Near Cities</span>
 </div>
 
-<section class="section">
+<section class="section intro-copy">
   <div class="section-header">
-    <div class="section-tag">Browse by town</div>
-    <h2 class="section-title">All town guides</h2>
-    <p class="section-subtitle">Each page lists wineries within about 20 miles (80 miles for Chicago), using the same directory data as the rest of the site.</p>
+    <div class="section-tag">Start here</div>
+    <h2 class="section-title">Pick a city, then plan the rest of the day</h2>
   </div>
-  <div class="town-index-grid">
-{cards}
+  <p>These town pages use the same winery list as the rest of the site. Most Michigan towns show tasting rooms within about 20 miles. Chicago uses a wider 80-mile radius because the closest rooms sit across the state line in southwest Michigan.</p>
+  <p>Want the full picture? Browse the <a href="/directory">winery directory</a>, follow a <a href="/wine-trails">wine trail</a>, or open a region guide for <a href="/regions">all Michigan wine regions</a>. Region guides: <a href="/regions/old-mission">Old Mission Peninsula</a>, <a href="/regions/leelanau">Leelanau Peninsula</a>, <a href="/regions/lake-michigan-shore">Lake Michigan Shore</a>, <a href="/regions/fennville">Fennville</a>, and <a href="/regions/tip-of-the-mitt">Tip of the Mitt</a>.</p>
+  <div class="hub-jumps">
+    <a href="/directory">Winery directory</a>
+    <a href="/wine-trails">Wine trails</a>
+    <a href="/regions">Wine regions</a>
+    <a href="/regions/old-mission">Old Mission</a>
+    <a href="/regions/leelanau">Leelanau</a>
+    <a href="/regions/lake-michigan-shore">Lake Michigan Shore</a>
+    <a href="/regions/fennville">Fennville</a>
+    <a href="/regions/tip-of-the-mitt">Tip of the Mitt</a>
+    <a href="#michigan-towns">Michigan towns</a>
+    <a href="#midwest">Chicago and the Midwest</a>
   </div>
 </section>
 
+<section class="section town-group" id="michigan-towns">
+  <div class="section-header">
+    <div class="section-tag">Michigan towns</div>
+    <h2 class="section-title">Wineries near Michigan cities and towns</h2>
+    <p class="section-subtitle">Each page lists tasting rooms within about 20 miles, using the same directory as the rest of the site.</p>
+  </div>
+  <div class="town-index-grid">
+{mi_cards}
+  </div>
+</section>
+{midwest_section}
 <section class="cta-band">
   <div class="cta-inner">
     <h2>Prefer filters or a map?</h2>
     <p>The full directory lets you filter by region and city. The statewide map shows every pin at once.</p>
     <div class="cta-actions">
       <a class="btn-primary" href="/directory">Winery directory</a>
+      <a class="btn-secondary" href="/wine-trails">Wine trails</a>
+      <a class="btn-secondary" href="/regions">Wine regions</a>
       <a class="btn-secondary" href="/michigan-wineries-map">Michigan wineries map</a>
     </div>
   </div>
@@ -1089,7 +1156,11 @@ def main() -> None:
     n_winery = patch_winery_pages(towns)
     update_sitemap(towns)
 
+    n_mi = sum(1 for t in towns if t["name"] not in OUT_OF_STATE_TOWNS)
+    n_midwest = sum(1 for t in towns if t["name"] in OUT_OF_STATE_TOWNS)
     print(f"Generated {len(towns)} town pages + index in {OUT.relative_to(ROOT)}/")
+    print(f"  Michigan towns: {n_mi}")
+    print(f"  Out-of-state / Midwest: {n_midwest}")
     for t in towns:
         print(f"  {t['slug']:28} {t['name']:22} {len(t['nearby']):3} within {int(t['radius'])}mi (in_town={t['in_town']})")
     print(f"Patched {n_winery} winery detail pages")

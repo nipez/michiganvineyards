@@ -48,7 +48,7 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .logo-text{display:flex;flex-direction:column;line-height:1;}
 .logo-main{font-family:'Inter',sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);letter-spacing:-0.01em;}
 .logo-sub{font-family:'Inter',sans-serif;font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:22px;list-style:none;align-items:center;}
 .nav-links a{text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);position:relative;padding:4px 0;transition:color 0.3s;}
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--gold);transition:width 0.3s;}
 .nav-links a:hover{color:var(--forest);}.nav-links a:hover::after{width:100%;}
@@ -145,6 +145,12 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .town-index-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 24px rgba(27,58,45,0.08);}
 .town-index-card .tn{font-family:'Inter',sans-serif;font-size:1.05rem;font-weight:600;color:var(--forest);}
 .town-index-card .tc{font-size:.78rem;color:var(--text-light);}
+.hub-jumps{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+.hub-jumps a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:4px;border:1px solid rgba(27,58,45,0.14);color:var(--forest);font-size:0.8rem;font-weight:600;text-decoration:none;background:var(--white);}
+.hub-jumps a:hover{border-color:var(--gold);background:rgba(27,58,45,0.03);}
+.town-group{margin-bottom:48px;}
+.town-group:last-child{margin-bottom:0;}
+.town-group .section-header{margin-bottom:22px;}
 
 footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,0.6);}
 .footer-inner{max-width:1340px;margin:0 auto;}
@@ -229,7 +235,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 <div class="top-bar">7 Wine Trails · 192 Wineries · <a href="/directory">Explore the Full Directory →</a></div>
 <nav id="mainNav"><div class="nav-inner">
 <a class="logo" href="/"><div class="logo-icon"></div><div class="logo-text"><span class="logo-main">Michigan Vineyards</span><span class="logo-sub">Wine Country Guide</span></div></a>
-<ul class="nav-links"><li><a href="/regions">Regions</a></li><li><a href="/directory" class="active">Wineries</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/the-vine">The Vine</a></li><li><a href="/events">Events</a></li><li><a class="nav-cta" href="/plan-your-visit">Plan Your Visit</a></li></ul>
+<ul class="nav-links"><li><a href="/regions">Regions</a></li><li><a href="/directory">Wineries</a></li><li><a href="/wineries-near" class="active">Near Cities</a></li><li><a href="/wine-trails">Wine Trails</a></li><li><a href="/the-vine">The Vine</a></li><li><a href="/events">Events</a></li><li><a class="nav-cta" href="/plan-your-visit">Plan Your Visit</a></li></ul>
 <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')" aria-label="Menu"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
 </div></nav>
 

@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGRE0QBWPF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JGRE0QBWPF');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="stylesheet" href="/fonts/inter.css"/>
+<title>Central, Northeast &amp; Thumb Michigan Wineries Directory | MichiganVineyards.com</title>
+<meta content="Browse Central Michigan, Northeast Michigan, and Thumb &amp; Sunrise Coast wineries in one directory list, matching the Central/NE filter on the main winery directory." name="description"/>
+<link rel="canonical" href="https://michiganvineyards.com/directory/central-michigan"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --forest:#1B3A2D;--forest-deep:#0F2419;--forest-light:#2A5040;
+  --gold:#C9A96E;--gold-light:#D4BC8B;--gold-warm:#B8943F;
+  --cream:#F5F0E8;--cream-dark:#EDE6D8;
+  --sage:#8FA68F;--sage-light:#B8CCB0;
+  --charcoal:#2C2420;--text:#3A3330;--text-light:#7A7068;--white:#FEFCF9;
+  --region:#5A5A3A;
+}
+html{scroll-behavior:smooth;font-size:17px;}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
+.top-bar{background:var(--forest-deep);color:var(--sage-light);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;padding:9px 0;text-align:center;}
+.top-bar a{color:var(--gold-light);text-decoration:none;}
+nav{position:sticky;top:0;z-index:100;background:rgba(254,252,249,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(27,58,45,0.06);}
+.nav-inner{max-width:1340px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:72px;}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-icon{width:36px;height:36px;background:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.logo-icon::after{content:'';width:10px;height:10px;border:2px solid var(--gold);border-radius:50% 0 50% 50%;transform:rotate(-45deg);display:block;}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-main{font-family:'Inter',sans-serif;font-size:1.35rem;font-weight:600;color:var(--forest);}
+.logo-sub{font-size:0.56rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold-warm);margin-top:2px;}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
+.nav-links a{text-decoration:none;font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);}
+.nav-links a.active{color:var(--forest);}
+.nav-cta{background:var(--forest)!important;color:var(--cream)!important;padding:10px 22px!important;border-radius:4px;}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px;}
+.page-hero{position:relative;min-height:38vh;display:flex;align-items:flex-end;overflow:hidden;}
+.page-hero-bg{position:absolute;inset:0;background:url('/images/regions/central-michigan-1.webp') center/cover no-repeat;background-color:var(--region);}
+.page-hero-bg::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,36,25,0.35) 0%,rgba(15,36,25,0.88) 100%);}
+.page-hero-content{position:relative;z-index:2;max-width:1340px;width:100%;margin:0 auto;padding:80px 40px 48px;}
+.page-hero-tag{font-size:0.66rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
+.page-hero h1{font-family:'Inter',sans-serif;font-size:clamp(2rem,4.4vw,3.1rem);font-weight:800;line-height:1.12;color:var(--cream);}
+.page-hero h1 em{font-style:normal;font-weight:700;color:var(--gold-light);}
+.page-hero-desc{font-size:1.05rem;line-height:1.7;color:rgba(245,240,232,0.72);margin-top:12px;max-width:640px;}
+.breadcrumbs{max-width:1340px;margin:0 auto;padding:14px 40px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:0.76rem;color:var(--text-light);}
+.breadcrumbs a{color:var(--text-light);text-decoration:none;}
+.breadcrumbs .current{color:var(--forest);font-weight:500;}
+.section{max-width:1340px;margin:0 auto;padding:28px 40px 12px;}
+.intro-copy{font-size:0.98rem;line-height:1.8;color:var(--text);margin-bottom:14px;max-width:760px;}
+.intro-copy a{color:var(--forest);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(27,58,45,0.2);}
+.plan-strip{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px;}
+.plan-strip a{display:inline-flex;padding:10px 16px;border:1px solid rgba(27,58,45,0.12);text-decoration:none;color:var(--forest);font-size:0.82rem;font-weight:500;}
+.plan-strip a:hover{border-color:var(--region);}
+.town-block{margin:28px 0 8px;}
+.town-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 18px;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid rgba(27,58,45,0.1);}
+.town-heading h2{font-size:1.25rem;color:var(--forest);font-weight:700;}
+.town-count{font-size:0.78rem;color:var(--text-light);}
+.town-near{font-size:0.78rem;font-weight:600;color:var(--region);text-decoration:none;}
+.winery-list{list-style:none;display:flex;flex-direction:column;}
+.winery-row{display:grid;grid-template-columns:minmax(180px,1.3fr) minmax(140px,0.8fr) 1.4fr minmax(140px,0.9fr);gap:8px 16px;padding:14px 0;border-bottom:1px solid rgba(27,58,45,0.08);}
+.winery-row a{color:var(--forest);font-weight:600;text-decoration:none;}
+.winery-row a:hover{text-decoration:underline;}
+.wr-meta,.wr-known,.wr-hours{font-size:0.84rem;color:var(--text-light);line-height:1.45;}
+.wr-known{color:var(--text);}
+.other-regions{max-width:1340px;margin:0 auto;padding:36px 40px 64px;}
+.other-regions h2{font-size:1.25rem;color:var(--forest);margin-bottom:14px;}
+.other-grid{display:flex;flex-wrap:wrap;gap:10px;}
+.other-grid a{padding:10px 16px;border:1px solid rgba(27,58,45,0.1);text-decoration:none;color:var(--forest);font-size:0.82rem;font-weight:500;}
+footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,0.6);}
+.footer-inner{max-width:1340px;margin:0 auto;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:50px;margin-bottom:50px;}
+.footer-brand p{font-size:.86rem;line-height:1.7;margin-top:14px;color:rgba(245,240,232,0.4);}
+.footer-col h4{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;}
+.footer-col ul{list-style:none;}.footer-col li{margin-bottom:9px;}
+.footer-col a{font-size:.86rem;color:rgba(245,240,232,0.4);text-decoration:none;}
+.footer-bottom{border-top:1px solid rgba(245,240,232,0.07);padding-top:28px;display:flex;justify-content:space-between;align-items:center;font-size:.76rem;}
+.footer-bottom a{color:rgba(245,240,232,0.35);text-decoration:none;}
+@media(max-width:900px){
+  .winery-row{grid-template-columns:1fr;gap:4px;}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--white);flex-direction:column;padding:20px 40px;gap:14px;}
+  .nav-links.show{display:flex;}.nav-toggle{display:block;}
+  .page-hero-content,.section,.other-regions,.breadcrumbs{padding-left:20px;padding-right:20px;}
+  .footer-grid{grid-template-columns:1fr;gap:28px;}
+  .footer-bottom{flex-direction:column;gap:10px;text-align:center;}
+}
+</style>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="MichiganVineyards.com"/>
+<meta property="og:title" content="Central, Northeast &amp; Thumb Michigan Wineries Directory"/>
+<meta property="og:description" content="Browse Central Michigan, Northeast Michigan, and Thumb &amp; Sunrise Coast wineries in one directory list, matching the Central/NE filter on the main winery directory."/>
+<meta property="og:url" content="https://michiganvineyards.com/directory/central-michigan"/>
+<meta property="og:image" content="https://michiganvineyards.com/images/regions/central-michigan-1.webp"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Central, Northeast &amp; Thumb Michigan Wineries Directory"/>
+<meta name="twitter:description" content="Browse Central Michigan, Northeast Michigan, and Thumb &amp; Sunrise Coast wineries in one directory list, matching the Central/NE filter on the main winery directory."/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Central, Northeast & Thumb Michigan Wineries Directory",
+  "description": "Browse Central Michigan, Northeast Michigan, and Thumb & Sunrise Coast wineries in one directory list, matching the Central/NE filter on the main winery directory.",
+  "url": "https://michiganvineyards.com/directory/central-michigan",
+  "isPartOf": {
+    "@id": "https://michiganvineyards.com/#website"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 33,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://michiganvineyards.com/wineries/modern-craft-winery",
+        "name": "Modern Craft Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://michiganvineyards.com/wineries/young-farms",
+        "name": "Young Farms"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://michiganvineyards.com/wineries/blue-water-winery",
+        "name": "Blue Water Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://michiganvineyards.com/wineries/country-mill-orchard-and-cider-mill",
+        "name": "Country Mill Orchard & Cider Mill"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://michiganvineyards.com/wineries/coons-berry-farm-and-winery",
+        "name": "Coon's Berry Farm & Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://michiganvineyards.com/wineries/the-agitated-grape",
+        "name": "The Agitated Grape"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://michiganvineyards.com/wineries/jks-farmhouse-ciders",
+        "name": "JK's Farmhouse Ciders"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://michiganvineyards.com/wineries/nathaniel-rose-wines",
+        "name": "Nathaniel Rose Wines"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "url": "https://michiganvineyards.com/wineries/merry-hearted-cidery",
+        "name": "Merry-Hearted Cidery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "url": "https://michiganvineyards.com/wineries/peats-cider-social",
+        "name": "Peat's Cider Social"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "url": "https://michiganvineyards.com/wineries/pink-barrel-cellars",
+        "name": "Pink Barrel Cellars"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "url": "https://michiganvineyards.com/wineries/robinettes-apple-haus-and-winery",
+        "name": "Robinette's Apple Haus & Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "url": "https://michiganvineyards.com/wineries/lone-oak-vineyard-estate",
+        "name": "Lone Oak Vineyard Estate"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "url": "https://michiganvineyards.com/wineries/howells-mainstreet-winery",
+        "name": "Howell's MainStreet Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "url": "https://michiganvineyards.com/wineries/farmhaus-cider-co",
+        "name": "Farmhaus Cider Co."
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "url": "https://michiganvineyards.com/wineries/graham-vineyard-and-winery",
+        "name": "Graham Vineyard and Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "url": "https://michiganvineyards.com/wineries/verterra-cellars",
+        "name": "Verterra Cellars"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "url": "https://michiganvineyards.com/wineries/boss-cider-company",
+        "name": "Boss Cider Company"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "url": "https://michiganvineyards.com/wineries/painted-turtle-hard-cider",
+        "name": "Painted Turtle Hard Cider"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "url": "https://michiganvineyards.com/wineries/sage-creek-winery",
+        "name": "Sage Creek Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "url": "https://michiganvineyards.com/wineries/crazy-vines-winery",
+        "name": "Crazy Vines Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "url": "https://michiganvineyards.com/wineries/northern-natural-winery",
+        "name": "Northern Natural Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "url": "https://michiganvineyards.com/wineries/jomagrha-vineyards",
+        "name": "Jomagrha Vineyards"
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "url": "https://michiganvineyards.com/wineries/gwin-girls-winery",
+        "name": "Gwin Girls Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "url": "https://michiganvineyards.com/wineries/kayla-rae-cellars",
+        "name": "Kayla Rae Cellars"
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "url": "https://michiganvineyards.com/wineries/country-corner-winery",
+        "name": "Country Corner Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "url": "https://michiganvineyards.com/wineries/rose-valley-winery",
+        "name": "Rose Valley Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 28,
+        "url": "https://michiganvineyards.com/wineries/north-branch-winery",
+        "name": "North Branch Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
+        "url": "https://michiganvineyards.com/wineries/currant-mist-winery",
+        "name": "Currant Mist Winery"
+      },
+      {
+        "@type": "ListItem",
+        "position": 30,
+        "url": "https://michiganvineyards.com/wineries/meckleys-flavor-fruit-farm",
+        "name": "Meckley's Flavor Fruit Farm"
+      },
+      {
+        "@type": "ListItem",
+        "position": 31,
+        "url": "https://michiganvineyards.com/wineries/pux-cider",
+        "name": "Pux Cider"
+      },
+      {
+        "@type": "ListItem",
+        "position": 32,
+        "url": "https://michiganvineyards.com/wineries/corey-lake-orchards",
+        "name": "Corey Lake Orchards"
+      },
+      {
+        "@type": "ListItem",
+        "position": 33,
+        "url": "https://michiganvineyards.com/wineries/burgdorfs-winery",
+        "name": "Burgdorf's Winery"
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://michiganvineyards.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wineries",
+      "item": "https://michiganvineyards.com/directory"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Central, Northeast & Thumb",
+      "item": "https://michiganvineyards.com/directory/central-michigan"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="top-bar">33 Central, Northeast &amp; Thumb wineries · <a href="/directory">Full directory</a> · <a href="/plan-your-visit">Plan your visit</a></div>
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a class="logo" href="/">
+      <div class="logo-icon"></div>
+      <div class="logo-text">
+        <span class="logo-main">Michigan Vineyards</span>
+        <span class="logo-sub">Wine Country Guide</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+      <svg width="22" height="22" fill="none" stroke="#1B3A2D" stroke-width="2"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a class="active" href="/directory">Wineries</a></li>
+      <li><a href="/regions">Regions</a></li>
+      <li><a href="/wine-trails">Wine Trails</a></li>
+      <li><a href="/the-vine">The Vine</a></li>
+      <li><a href="/events">Events</a></li>
+      <li><a class="nav-cta" href="/plan-your-visit">Plan Your Visit</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg" aria-hidden="true"></div>
+  <div class="page-hero-content">
+    <div class="page-hero-tag">Winery directory · Central, Northeast &amp; Thumb</div>
+    <h1>Central, Northeast &amp; Thumb<br/><em>Michigan wineries</em></h1>
+    <p class="page-hero-desc">33 tasting rooms in this part of Michigan. Open a winery for hours, then use the map or nearby towns to plan the rest of the day.</p>
+  </div>
+</section>
+
+<div class="breadcrumbs">
+  <a href="/">Home</a><span>›</span>
+  <a href="/directory">Wineries</a><span>›</span>
+  <span class="current">Central, Northeast &amp; Thumb</span>
+</div>
+
+<section class="section">
+  <p class="intro-copy">The main directory groups Central Michigan with Northeast Michigan and the Thumb &amp; Sunrise Coast. This page uses the same grouping, so you can browse those tasting rooms in one list.</p>
+  <div class="plan-strip">
+      <a href="/michigan-wineries-map?region=Central%20Michigan">See this region on the map</a>
+      <a href="/wine-trails">Michigan wine trails</a>
+      <a href="/directory">Full winery directory</a>
+      <a href="/wineries-near">Wineries by town</a>
+  </div>
+  <div class="plan-strip">
+      <a href="/wineries-near/carsonville">Carsonville</a>
+      <a href="/wineries-near/coleman">Coleman</a>
+      <a href="/wineries-near/davison">Davison</a>
+      <a href="/wineries-near/flushing">Flushing</a>
+      <a href="/wineries-near/grand-rapids">Grand Rapids</a>
+      <a href="/wineries-near/grass-lake">Grass Lake</a>
+      <a href="/wineries-near/howell">Howell</a>
+      <a href="/wineries-near/hudsonville">Hudsonville</a>
+      <a href="/wineries-near/leland">Leland</a>
+      <a href="/wineries-near/leslie">Leslie</a>
+  </div>
+</section>
+
+<section class="section" id="wineries">
+    <section class="town-block" id="town-au-gres">
+      <div class="town-heading">
+        <h2>Au Gres</h2>
+        <span class="town-count">2 tasting rooms</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/modern-craft-winery">Modern Craft Winery</a>
+        <span class="wr-meta">Au Gres · Thumb &amp; Sunrise Coast</span>
+        <span class="wr-known">Fruit Wines · Sweet Wines · Lake Huron Views</span>
+        <span class="wr-hours">Daily 11am–8pm</span>
+      </li>
+      <li class="winery-row">
+        <a href="/wineries/young-farms">Young Farms</a>
+        <span class="wr-meta">Au Gres · Thumb &amp; Sunrise Coast</span>
+        <span class="wr-known">Fruit Wines · Farm Market</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-carsonville">
+      <div class="town-heading">
+        <h2>Carsonville</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/carsonville">Wineries near Carsonville</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/blue-water-winery">Blue Water Winery</a>
+        <span class="wr-meta">Carsonville · Thumb &amp; Sunrise Coast</span>
+        <span class="wr-known">Marquette · Frontenac · La Crescent · Estate Wines</span>
+        <span class="wr-hours">Thu–Sun 12–6pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-charlotte">
+      <div class="town-heading">
+        <h2>Charlotte</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/country-mill-orchard-and-cider-mill">Country Mill Orchard &amp; Cider Mill</a>
+        <span class="wr-meta">Charlotte · Central Michigan</span>
+        <span class="wr-known">Apple Wine · Hard Cider · Fruit Wines</span>
+        <span class="wr-hours">Sat–Sun 11am–6pm (seasonal)</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-coleman">
+      <div class="town-heading">
+        <h2>Coleman</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/coleman">Wineries near Coleman</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/coons-berry-farm-and-winery">Coon&#x27;s Berry Farm &amp; Winery</a>
+        <span class="wr-meta">Coleman · Central Michigan</span>
+        <span class="wr-known">Blueberry Wine · Fruit Wines · Berry Wines</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-davison">
+      <div class="town-heading">
+        <h2>Davison</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/davison">Wineries near Davison</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/the-agitated-grape">The Agitated Grape</a>
+        <span class="wr-meta">Davison · Thumb &amp; Sunrise Coast</span>
+        <span class="wr-known">Michigan Wines · Wine Flights · Small Plates</span>
+        <span class="wr-hours">Wed–Sat 3–9pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-flushing">
+      <div class="town-heading">
+        <h2>Flushing</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/flushing">Wineries near Flushing</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/jks-farmhouse-ciders">JK&#x27;s Farmhouse Ciders</a>
+        <span class="wr-meta">Flushing · Central Michigan</span>
+        <span class="wr-known">Heritage Cider · Farmhouse Cider</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-frankenmuth">
+      <div class="town-heading">
+        <h2>Frankenmuth</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/nathaniel-rose-wines">Nathaniel Rose Wines</a>
+        <span class="wr-meta">Frankenmuth · Central Michigan</span>
+        <span class="wr-known">Merlot · Cabernet Sauvignon · Ice Wine · Riesling</span>
+        <span class="wr-hours">Mon–Sat 10am–5pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-gladwin">
+      <div class="town-heading">
+        <h2>Gladwin</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/merry-hearted-cidery">Merry-Hearted Cidery</a>
+        <span class="wr-meta">Gladwin · Central Michigan</span>
+        <span class="wr-known">Hard Cider · Fruit Cider</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-grand-rapids">
+      <div class="town-heading">
+        <h2>Grand Rapids</h2>
+        <span class="town-count">3 tasting rooms</span> <a class="town-near" href="/wineries-near/grand-rapids">Wineries near Grand Rapids</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/peats-cider-social">Peat&#x27;s Cider Social</a>
+        <span class="wr-meta">Grand Rapids · Central Michigan</span>
+        <span class="wr-known">Craft Hard Cider · Michigan Apples</span>
+        <span class="wr-hours">Wed–Sun 12–8pm</span>
+      </li>
+      <li class="winery-row">
+        <a href="/wineries/pink-barrel-cellars">Pink Barrel Cellars</a>
+        <span class="wr-meta">Grand Rapids · Central Michigan</span>
+        <span class="wr-known">Michigan Fruit Wines · Hard Cider</span>
+        <span class="wr-hours">Daily 9am–5pm</span>
+      </li>
+      <li class="winery-row">
+        <a href="/wineries/robinettes-apple-haus-and-winery">Robinette&#x27;s Apple Haus &amp; Winery</a>
+        <span class="wr-meta">Grand Rapids · Central Michigan</span>
+        <span class="wr-known">Apple Wine · Fruit Wines · Hard Cider</span>
+        <span class="wr-hours">Daily 9am–5pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-grass-lake">
+      <div class="town-heading">
+        <h2>Grass Lake</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/grass-lake">Wineries near Grass Lake</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/lone-oak-vineyard-estate">Lone Oak Vineyard Estate</a>
+        <span class="wr-meta">Grass Lake · Central Michigan</span>
+        <span class="wr-known">Estate Wines · Cold-Hardy Varieties · Event Venue</span>
+        <span class="wr-hours">Fri–Sun 12–6pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-howell">
+      <div class="town-heading">
+        <h2>Howell</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/howell">Wineries near Howell</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/howells-mainstreet-winery">Howell&#x27;s MainStreet Winery</a>
+        <span class="wr-meta">Howell · Central Michigan</span>
+        <span class="wr-known">Michigan Wines · Artisan Pizza · Wine Flights</span>
+        <span class="wr-hours">Tue–Sat 11am–9pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-hudsonville">
+      <div class="town-heading">
+        <h2>Hudsonville</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/hudsonville">Wineries near Hudsonville</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/farmhaus-cider-co">Farmhaus Cider Co.</a>
+        <span class="wr-meta">Hudsonville · Central Michigan</span>
+        <span class="wr-known">Hard Cider · Heritage Apple Cider</span>
+        <span class="wr-hours">Thu-Sat 12-8pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-laingsburg">
+      <div class="town-heading">
+        <h2>Laingsburg</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/graham-vineyard-and-winery">Graham Vineyard and Winery</a>
+        <span class="wr-meta">Laingsburg · Central Michigan</span>
+        <span class="wr-known">Marquette · Frontenac · La Crescent · Cold-Hardy Hybrids</span>
+        <span class="wr-hours">Fri–Sat 12–6pm · Sun 12–5pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-leland">
+      <div class="town-heading">
+        <h2>Leland</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/leland">Wineries near Leland</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/verterra-cellars">Verterra Cellars</a>
+        <span class="wr-meta">Leland · Central Michigan</span>
+        <span class="wr-known">Pinot Noir · Riesling · Orange Wine</span>
+        <span class="wr-hours">Fri–Sun 12–5pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-leslie">
+      <div class="town-heading">
+        <h2>Leslie</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/leslie">Wineries near Leslie</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/boss-cider-company">Boss Cider Company</a>
+        <span class="wr-meta">Leslie · Central Michigan</span>
+        <span class="wr-known">Hard Cider · Apple Wine · Fruit Ciders</span>
+        <span class="wr-hours">Thu–Sat 12–8pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-lowell">
+      <div class="town-heading">
+        <h2>Lowell</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/lowell">Wineries near Lowell</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/painted-turtle-hard-cider">Painted Turtle Hard Cider</a>
+        <span class="wr-meta">Lowell · Central Michigan</span>
+        <span class="wr-known">Hard Cider · Michigan Apple Cider</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-memphis">
+      <div class="town-heading">
+        <h2>Memphis</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/memphis">Wineries near Memphis</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/sage-creek-winery">Sage Creek Winery</a>
+        <span class="wr-meta">Memphis · Thumb &amp; Sunrise Coast</span>
+        <span class="wr-known">Fruit Wines · Grape Wines · Hard Cider</span>
+        <span class="wr-hours">Thu–Sun 12–6pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-midland">
+      <div class="town-heading">
+        <h2>Midland</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/crazy-vines-winery">Crazy Vines Winery</a>
+        <span class="wr-meta">Midland · Central Michigan</span>
+        <span class="wr-known">Traminette · Chardonel · Malbec · Marquette</span>
+        <span class="wr-hours">Thu-Sat 12-7pm · Sun 12-5pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-omena">
+      <div class="town-heading">
+        <h2>Omena</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/omena">Wineries near Omena</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/northern-natural-winery">Northern Natural Winery</a>
+        <span class="wr-meta">Omena · Northeast Michigan</span>
+        <span class="wr-known">Natural Wine · Organic Hard Cider</span>
+        <span class="wr-hours">Seasonal</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-pentwater">
+      <div class="town-heading">
+        <h2>Pentwater</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/pentwater">Wineries near Pentwater</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/jomagrha-vineyards">Jomagrha Vineyards</a>
+        <span class="wr-meta">Pentwater · Central Michigan</span>
+        <span class="wr-known">Handcrafted Wines · Estate Wines</span>
+        <span class="wr-hours">Fri-Sun 12-6pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-remus">
+      <div class="town-heading">
+        <h2>Remus</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/gwin-girls-winery">Gwin Girls Winery</a>
+        <span class="wr-meta">Remus · Central Michigan</span>
+        <span class="wr-known">Wines · Sangria · Hard Cider</span>
+        <span class="wr-hours">Apr-Oct: Thu-Sun 12-6pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-rockford">
+      <div class="town-heading">
+        <h2>Rockford</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/rockford">Wineries near Rockford</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/kayla-rae-cellars">Kayla Rae Cellars</a>
+        <span class="wr-meta">Rockford · Central Michigan</span>
+        <span class="wr-known">Wine · Beer · Cider</span>
+        <span class="wr-hours">Thu-Sun 12-7pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-rose-city">
+      <div class="town-heading">
+        <h2>Rose City</h2>
+        <span class="town-count">2 tasting rooms</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/country-corner-winery">Country Corner Winery</a>
+        <span class="wr-meta">Rose City · Northeast Michigan</span>
+        <span class="wr-known">Maple Wine · Rhubarb Wine · Fruit Wines</span>
+        <span class="wr-hours">Seasonal</span>
+      </li>
+      <li class="winery-row">
+        <a href="/wineries/rose-valley-winery">Rose Valley Winery</a>
+        <span class="wr-meta">Rose City · Northeast Michigan</span>
+        <span class="wr-known">Maple Wine · Rhubarb Wine · Fruit Wines</span>
+        <span class="wr-hours">Seasonal</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-scottville">
+      <div class="town-heading">
+        <h2>Scottville</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/scottville">Wineries near Scottville</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/north-branch-winery">North Branch Winery</a>
+        <span class="wr-meta">Scottville · Central Michigan</span>
+        <span class="wr-known">Wines</span>
+        <span class="wr-hours">Fri-Sun 12-5pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-shepherd">
+      <div class="town-heading">
+        <h2>Shepherd</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/currant-mist-winery">Currant Mist Winery</a>
+        <span class="wr-meta">Shepherd · Central Michigan</span>
+        <span class="wr-known">Currant Wine · Gooseberry Wine · Fruit Wines</span>
+        <span class="wr-hours">Wed–Sun 11am–7pm</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-somerset-center">
+      <div class="town-heading">
+        <h2>Somerset Center</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/somerset-center">Wineries near Somerset Center</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/meckleys-flavor-fruit-farm">Meckley&#x27;s Flavor Fruit Farm</a>
+        <span class="wr-meta">Somerset Center · Central Michigan</span>
+        <span class="wr-known">Fruit Wines · Hard Cider · Farm Market</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-spring-lake">
+      <div class="town-heading">
+        <h2>Spring Lake</h2>
+        <span class="town-count">1 tasting room</span>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/pux-cider">Pux Cider</a>
+        <span class="wr-meta">Spring Lake · Central Michigan</span>
+        <span class="wr-known">Heritage Cider · Heirloom Apple Cider</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-three-rivers">
+      <div class="town-heading">
+        <h2>Three Rivers</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/three-rivers">Wineries near Three Rivers</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/corey-lake-orchards">Corey Lake Orchards</a>
+        <span class="wr-meta">Three Rivers · Central Michigan</span>
+        <span class="wr-known">Fruit Wines · Hard Cider · Apple Wine</span>
+        <span class="wr-hours">Seasonal hours</span>
+      </li>
+      </ul>
+    </section>
+    <section class="town-block" id="town-webberville">
+      <div class="town-heading">
+        <h2>Webberville</h2>
+        <span class="town-count">1 tasting room</span> <a class="town-near" href="/wineries-near/webberville">Wineries near Webberville</a>
+      </div>
+      <ul class="winery-list">
+      <li class="winery-row">
+        <a href="/wineries/burgdorfs-winery">Burgdorf&#x27;s Winery</a>
+        <span class="wr-meta">Webberville · Central Michigan</span>
+        <span class="wr-known">Cabernet Franc · Marquette · Vidal Blanc · Pinot Gris</span>
+        <span class="wr-hours">Wed–Sat 12–6pm · Sun 12–5pm</span>
+      </li>
+      </ul>
+    </section>
+</section>
+
+<section class="other-regions">
+  <h2>More regional winery lists</h2>
+  <div class="other-grid">
+      <a href="/directory/lake-michigan-shore">Lake Michigan Shore</a>
+      <a href="/directory/fennville">Fennville</a>
+      <a href="/directory/old-mission">Old Mission Peninsula</a>
+      <a href="/directory/leelanau">Leelanau Peninsula</a>
+      <a href="/directory/tip-of-the-mitt">Tip of the Mitt</a>
+      <a href="/directory/southeast-michigan">Southeast Michigan</a>
+      <a href="/directory/west-michigan">West Michigan</a>
+      <a href="/directory/upper-peninsula">Upper Peninsula</a>
+    <a href="/directory">All Michigan wineries</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;flex-direction:column;">
+          <span class="logo-main" style="color:var(--cream);">Michigan Vineyards</span>
+          <span class="logo-sub" style="color:var(--gold);">Wine Country Guide</span>
+        </div>
+        <p>Your complete guide to Michigan wine country — wineries, regions, wine trails, and trip planning across the state.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Directory lists</h4>
+        <ul>
+          <li><a href="/directory/old-mission">Old Mission Peninsula</a></li>
+          <li><a href="/directory/leelanau">Leelanau Peninsula</a></li>
+          <li><a href="/directory/lake-michigan-shore">Lake Michigan Shore</a></li>
+          <li><a href="/directory/fennville">Fennville</a></li>
+          <li><a href="/directory/tip-of-the-mitt">Tip of the Mitt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/directory">All Wineries</a></li>
+          <li><a href="/michigan-wineries-map">Wineries Map</a></li>
+          <li><a href="/wine-trails">Wine Trails</a></li>
+          <li><a href="/the-vine">The Vine</a></li>
+          <li><a href="/plan-your-visit">Plan Your Visit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/advertise">Advertise</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/sitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MichiganVineyards.com · All Rights Reserved</span>
+      <div style="display:flex;gap:24px;">
+        <a href="/sitemap">Sitemap</a>
+        <a href="https://traversecitywinetour.com">Traverse City Wine Tours</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

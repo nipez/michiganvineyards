@@ -98,6 +98,16 @@ nav.scrolled{box-shadow:0 2px 30px rgba(27,58,45,0.08);}
 .browse-by-town a:hover{border-bottom-color:var(--gold);color:var(--forest-deep);}
 .browse-by-town .bbt-all{font-weight:600;border-bottom-color:var(--gold);}
 
+/* DIRECTORY INTRO */
+.directory-intro{max-width:1340px;margin:0 auto;padding:8px 40px 18px;}
+.directory-intro p{font-size:0.98rem;line-height:1.75;color:var(--text);max-width:780px;margin-bottom:12px;}
+.directory-intro p:last-child{margin-bottom:0;}
+.directory-intro a{color:var(--forest);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(27,58,45,0.18);}
+.directory-intro a:hover{border-bottom-color:var(--gold);}
+.region-page-links{max-width:1340px;margin:0 auto;padding:0 40px 18px;display:flex;flex-wrap:wrap;gap:10px;}
+.region-page-links a{display:inline-flex;align-items:center;padding:10px 14px;border:1px solid rgba(27,58,45,0.12);text-decoration:none;color:var(--forest);font-size:0.82rem;font-weight:600;background:var(--white);}
+.region-page-links a:hover{border-color:var(--gold);background:var(--cream);}
+
 /* TOOLBAR */
 .toolbar{position:sticky;top:72px;z-index:90;background:var(--cream-dark);border-bottom:1px solid rgba(27,58,45,0.08);padding:0 40px;}
 .toolbar-inner{max-width:1340px;margin:0 auto;display:flex;align-items:center;gap:0;min-height:52px;}
@@ -235,6 +245,7 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
   .footer-grid{grid-template-columns:1fr;gap:28px;}.footer-bottom{flex-direction:column;gap:10px;text-align:center;}
   .page-hero-content{padding:45px 20px 35px;}.breadcrumbs{padding:10px 16px;}
   .browse-by-town{padding:0 16px 12px;gap:6px 10px;}
+  .directory-intro,.region-page-links{padding-left:16px;padding-right:16px;}
   .filter-btn{padding:12px 10px;font-size:.64rem;}
   .map-popup{padding:12px 14px 14px;}.map-popup-name{font-size:.98rem;}
 }
@@ -292,11 +303,28 @@ footer{background:var(--charcoal);padding:70px 40px 36px;color:rgba(245,240,232,
 <section class="page-hero"><div class="page-hero-bg"></div>
 <div class="page-hero-content">
 <div class="page-hero-tag">Complete Winery Directory</div>
-<h1>Wineries Near Me in <em>Michigan</em></h1>
-<p class="page-hero-desc">160+ tasting rooms by city and region — filter Old Mission, Leelanau, <a href="/regions/lake-michigan-shore" style="color:var(--gold-light);">Lake Michigan Shore</a>, Fennville, and more, or search by name and grape. Prefer pins first? Open the <a href="/michigan-wineries-map" style="color:var(--gold-light);">Michigan wineries map</a>.</p>
+<h1>Michigan <em>Wineries</em></h1>
+<p class="page-hero-desc">A statewide list of tasting rooms — Old Mission, Leelanau, <a href="/directory/lake-michigan-shore" style="color:var(--gold-light);">Lake Michigan Shore</a>, Fennville, and more. Search by name or grape, or open a region list. Prefer pins first? Use the <a href="/michigan-wineries-map" style="color:var(--gold-light);">Michigan wineries map</a>.</p>
 </div></section>
 
 <div class="breadcrumbs"><a href="/">Home</a><span class="sep">›</span><span class="current">All Wineries</span></div>
+
+<div class="directory-intro">
+  <p>If you are looking for Michigan wineries, this directory is the full list. Filter by region, city, or grape, or open a regional list of tasting rooms. Each winery name goes to its own page with hours and what it is known for.</p>
+  <p>Start with a region below, browse <a href="/wineries-near">wineries by town</a>, or follow a <a href="/wine-trails">Michigan wine trail</a> if you already know the route you want.</p>
+</div>
+
+<nav class="region-page-links" aria-label="Regional winery lists">
+  <a href="/directory/lake-michigan-shore">Lake Michigan Shore wineries</a>
+  <a href="/directory/fennville">Fennville wineries</a>
+  <a href="/directory/old-mission">Old Mission wineries</a>
+  <a href="/directory/leelanau">Leelanau wineries</a>
+  <a href="/directory/tip-of-the-mitt">Tip of the Mitt wineries</a>
+  <a href="/directory/southeast-michigan">Southeast Michigan wineries</a>
+  <a href="/directory/west-michigan">West Michigan wineries</a>
+  <a href="/directory/central-michigan">Central, Northeast &amp; Thumb wineries</a>
+  <a href="/directory/upper-peninsula">Upper Peninsula wineries</a>
+</nav>
 
 <div class="browse-by-town" aria-label="Browse Michigan AVA hubs">
   <span class="bbt-label">AVA hubs</span>

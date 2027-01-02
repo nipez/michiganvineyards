@@ -352,6 +352,7 @@ def intro_copy(town: dict) -> tuple[str, str]:
         )
         return hero, body
 
+
     if name == "Fennville":
         hero = (
             f"{n} tasting rooms within {int(radius)} miles of Fennville"
